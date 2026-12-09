@@ -140,8 +140,9 @@ function highlightCard(label) {
 }
 
 function revealLevel(hash) {
-  const toggle = document.getElementById(hash.slice(1))?.querySelector('.level-toggle[aria-expanded="false"]');
-  toggle?.click();
+  const row = document.getElementById(hash.slice(1));
+  if (!row?.classList.contains('level-row')) return;
+  row.querySelector('.level-toggle[aria-expanded="false"]')?.click();
 }
 
 function renderHighlights(mode) {
