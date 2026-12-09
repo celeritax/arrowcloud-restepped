@@ -281,7 +281,7 @@ function renderRecap(recap, playerData) {
         ctx.font = `800 ${size}px "${family}", sans-serif`;
         ctx.fillText(value, x, y, maximum);
       };
-      write('ARROWCLOUD WRAPPED 2026', 64, 112, 31, '#ff633b', 'IBM Plex Mono');
+      write('ARROWCLOUD RE-STEPPED 2026', 64, 112, 31, '#ff633b', 'IBM Plex Mono');
       write('YOUR YEAR', 62, 236, 130, '#f8f2e7', 'Barlow Condensed', 700);
       write('IN STEP.', 62, 354, 130, '#f8f2e7', 'Barlow Condensed', 700);
       write(recap.player.alias, 64, 423, 39, '#d9f864');
@@ -301,7 +301,7 @@ function renderRecap(recap, playerData) {
       const url = URL.createObjectURL(blob);
       const download = link('', url);
       const alias = recap.player.alias.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-      download.download = `${alias || 'player'}-arrowcloud-wrapped-2026.png`;
+      download.download = `${alias || 'player'}-arrowcloud-re-stepped-2026.png`;
       document.body.append(download);
       download.click();
       download.remove();
@@ -344,7 +344,7 @@ async function startRecap() {
   try {
     const playerData = isDefault ? null : await loadRecapData(selected);
     const recap = playerData?.recap ?? (await import('./data.js')).default;
-    document.title = `ArrowCloud Wrapped 2026 · ${recap.player.alias}`;
+    document.title = `ArrowCloud Re-Stepped 2026 · ${recap.player.alias}`;
     if (!recap.totalPlays) {
       showPlayerStatus(`${recap.player.alias} has no public plays from 9 Dec 2025 to 9 Dec 2026.`, { profile: recap.player });
       return;
