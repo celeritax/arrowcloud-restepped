@@ -164,25 +164,26 @@ for (const play of plays) {
   byLevel.get(play.meter).push(play);
 }
 const levels = Array.from(byLevel, ([meter, attempts]) => {
-  const clears = attempts.filter((play) => modeNames.some((mode) => isScoredClear(play.scores[mode])));
-  const rankedITG = clears.filter((play) => isScoredClear(play.scores.ITG))
-    .sort((a, b) => b.scores.ITG.score - a.scores.ITG.score);
-  const topITG = [];
-  const seenCharts = new Set();
-  for (const play of rankedITG) {
-    if (seenCharts.has(play.hash)) continue;
-    seenCharts.add(play.hash);
-    topITG.push(scoreCard(play, 'ITG'));
-    if (topITG.length === 5) break;
+  const scoring = {};
+  for (const mode of modeNames) {
+    const clears = attempts.filter((play) => isScoredClear(play.scores[mode]));
+    const bestByChart = new Map();
+    for (const play of clears) {
+      const best = bestByChart.get(play.hash);
+      if (!best || play.scores[mode].score > best.scores[mode].score) {
+        bestByChart.set(play.hash, play);
+      }
+    }
+    const topClears = [...bestByChart.values()].sort((a, b) => b.scores[mode].score - a.scores[mode].score)
+      .slice(0, 5).map((play) => scoreCard(play, mode));
+    scoring[mode] = { clears: clears.length, clearedCharts: bestByChart.size, topClears };
   }
   return {
     meter,
     plays: attempts.length,
     charts: new Set(attempts.map(({ hash }) => hash)).size,
-    clears: clears.length,
-    clearedCharts: new Set(clears.map(({ hash }) => hash)).size,
     stepsHit: attempts.reduce((sum, play) => sum + play.stepsHit, 0),
-    topITG,
+    scoring,
   };
 }).sort((a, b) => (b.meter ?? -Infinity) - (a.meter ?? -Infinity));
 

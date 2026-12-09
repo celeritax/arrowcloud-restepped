@@ -91,9 +91,9 @@
       <section id="highlights" class="story-section" aria-labelledby="highlights-title">
         <div class="section-top">
           <div><p class="eyebrow">PERSONAL HIGHLIGHTS</p><h2 id="highlights-title">The scores that stood out</h2></div>
-          <div class="scoring" role="group" aria-label="Scoring system">
-            <button type="button" aria-pressed="true" data-mode="ITG">ITG</button>
-            <button type="button" aria-pressed="false" data-mode="EX">EX</button>
+          <div class="scoring" id="highlight-scoring" role="group" aria-label="Highlights scoring system">
+            <button type="button" aria-pressed="false" data-mode="ITG">ITG</button>
+            <button type="button" aria-pressed="true" data-mode="EX">EX</button>
             <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
           </div>
         </div>
@@ -104,6 +104,11 @@
       <section id="levels" class="story-section" aria-labelledby="levels-title">
         <div class="section-top">
           <div><p class="eyebrow">DIFFICULTY</p><h2 id="levels-title">By difficulty level</h2></div>
+          <div class="scoring" id="level-scoring" role="group" aria-label="Difficulty scoring system">
+            <button type="button" aria-pressed="false" data-mode="ITG">ITG</button>
+            <button type="button" aria-pressed="true" data-mode="EX">EX</button>
+            <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
+          </div>
         </div>
         <div class="panel level-table-panel">
           <table class="level-table" aria-labelledby="levels-title">
@@ -112,7 +117,7 @@
                 <th scope="col">Level</th>
                 <th scope="col">Plays</th>
                 <th scope="col">Charts</th>
-                <th scope="col">Scored clears</th>
+                <th scope="col" id="level-clears-heading">EX clears</th>
                 <th scope="col">Steps hit</th>
               </tr>
             </thead>
@@ -128,7 +133,7 @@
       <p id="reporting-window"></p>
       <p>The recap uses public Arrow Cloud score submissions and counts Quads by the date they were first earned. The top charts rank known charts by submission count, including repeat plays and failed attempts.</p>
       <p>The biggest climb compares the first clear in the reporting window with a later best on charts with at least five eligible clears at 1× speed and all timing windows. The highest-level scored clear includes any recorded speed and breaks level ties by score in the selected system.</p>
-      <p>Difficulty totals group submissions by the chart’s level across play styles. Scored clears count each submission with a passing ITG, EX, or HardEX grade once. Steps hit come from recorded ITG judgments.</p>
+      <p>The difficulty breakdown shows levels with recorded steps across all play styles. Scored clears use the selected scoring system. Steps hit come from recorded ITG judgments across all attempts.</p>
     </details>
     <span>Independent recap · Data from <a href="https://arrowcloud.dance/">Arrow Cloud</a></span>
   </footer>

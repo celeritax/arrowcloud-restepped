@@ -12,6 +12,8 @@ const speed = ({ rate }) => rate ? `${rate}× speed` : null;
 const chartUrl = ({ hash }) => `https://arrowcloud.dance/chart/${encodeURIComponent(hash)}`;
 const playUrl = ({ id }) => `https://arrowcloud.dance/play/${id}`;
 const dateRange = [recap.startDay, recap.endDay].map((day) => dateWithYear.format(new Date(day))).join(' – ');
+const defaultMode = 'EX';
+const visibleLevels = recap.levels.filter(({ stepsHit }) => stepsHit > 0);
 
 function node(tag, className = '', value) {
   const element = document.createElement(tag);
@@ -157,28 +159,60 @@ function renderHighlights(mode) {
   }
   const peak = highlightCard('Highest-level scored clear');
   if (hardest) {
-    const breakdown = link(`Level ${hardest.meter} breakdown`, `#level-${hardest.meter}`, 'level-jump');
-    breakdown.addEventListener('click', () => revealLevel(breakdown.hash));
     peak.append(node('strong', 'highlight-number orange', `Level ${hardest.meter}`), node('h3', '', hardest.title ?? 'Untitled chart'),
       link(`${percent(hardest.score)} ${mode} · ${hardest.grade}`, playUrl(hardest), 'score-link'),
-      node('p', 'muted', [speed(hardest), dateWithYear.format(new Date(hardest.day))].filter(Boolean).join(' · ')),
-      breakdown);
+      node('p', 'muted', [speed(hardest), dateWithYear.format(new Date(hardest.day))].filter(Boolean).join(' · ')));
+    if (visibleLevels.some(({ meter }) => meter === hardest.meter)) {
+      const breakdown = link(`Level ${hardest.meter} breakdown`, `#level-${hardest.meter}`, 'level-jump');
+      breakdown.addEventListener('click', () => revealLevel(breakdown.hash));
+      peak.append(breakdown);
+    }
   } else {
     peak.append(node('p', 'muted', 'No qualifying clear in this scoring system.'));
   }
   $('#highlight-cards').replaceChildren(progress, peak);
 }
 
-for (const button of document.querySelectorAll('[data-mode]')) {
-  button.addEventListener('click', () => {
-    document.querySelectorAll('[data-mode]').forEach((choice) => choice.setAttribute('aria-pressed', String(choice === button)));
-    renderHighlights(button.dataset.mode);
-  });
+function bindScoringControls(selector, render) {
+  const buttons = $(selector).querySelectorAll('[data-mode]');
+  function select(mode) {
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+    }
+    render(mode);
+  }
+  for (const button of buttons) {
+    button.addEventListener('click', () => select(button.dataset.mode));
+  }
+  select(defaultMode);
 }
-renderHighlights('ITG');
 
-const defaultLevel = recap.highlights.ITG.hardest?.meter;
-for (const level of recap.levels) {
+bindScoringControls('#highlight-scoring', renderHighlights);
+
+function renderLevelDetails(content, mode, { clearedCharts, topClears }) {
+  const clears = clearedCharts === 1 ? '1 chart cleared' : `${number.format(clearedCharts)} charts cleared`;
+  content.replaceChildren(node('h3', 'level-detail-title', clears));
+  if (!topClears.length) {
+    content.append(node('p', 'muted', `No ${mode} clear scores recorded at this level.`));
+    return;
+  }
+  const scores = node('ul', 'level-scores');
+  for (const play of topClears) {
+    const item = node('li');
+    const score = link('', playUrl(play), 'level-score');
+    score.append(node('strong', '', play.title ?? 'Untitled chart'),
+      node('span', 'level-score-value', percent(play.score)));
+    const meta = [chartMeta(play), speed(play), shortDate.format(new Date(play.day))].filter(Boolean);
+    score.append(node('small', 'muted', meta.join(' · ')));
+    item.append(score);
+    scores.append(item);
+  }
+  content.append(node('p', 'muted', `Top ${mode} clears by chart`), scores);
+}
+
+const defaultLevel = recap.highlights[defaultMode].hardest?.meter;
+const levelViews = [];
+for (const level of visibleLevels) {
   const id = `level-${level.meter ?? 'unrated'}`;
   const label = level.meter == null ? 'Unrated' : `Level ${level.meter}`;
   const row = node('tr', 'level-row');
@@ -189,35 +223,15 @@ for (const level of recap.levels) {
   toggle.type = 'button';
   toggle.setAttribute('aria-controls', `${id}-details`);
   heading.append(toggle);
-  row.append(heading);
-  for (const value of [level.plays, level.charts, level.clears, level.stepsHit]) {
-    row.append(node('td', '', number.format(value)));
-  }
+  const clearCount = node('td');
+  row.append(heading, node('td', '', number.format(level.plays)),
+    node('td', '', number.format(level.charts)), clearCount, node('td', '', number.format(level.stepsHit)));
 
   const details = node('tr', 'level-details');
   details.id = `${id}-details`;
   const cell = node('td');
   cell.colSpan = 5;
   const content = node('div', 'level-details-content');
-  const clears = level.clearedCharts === 1 ? '1 chart cleared' : `${number.format(level.clearedCharts)} charts cleared`;
-  content.append(node('h3', 'level-detail-title', clears));
-  if (level.topITG.length) {
-    content.append(node('p', 'muted', 'Top ITG clears by chart'));
-    const scores = node('ul', 'level-scores');
-    for (const play of level.topITG) {
-      const item = node('li');
-      const score = link('', playUrl(play), 'level-score');
-      score.append(node('strong', '', play.title ?? 'Untitled chart'),
-        node('span', 'level-score-value', percent(play.score)));
-      const meta = [chartMeta(play), speed(play), shortDate.format(new Date(play.day))].filter(Boolean);
-      score.append(node('small', 'muted', meta.join(' · ')));
-      item.append(score);
-      scores.append(item);
-    }
-    content.append(scores);
-  } else {
-    content.append(node('p', 'muted', 'No ITG clear scores recorded at this level.'));
-  }
   cell.append(content);
   details.append(cell);
 
@@ -228,7 +242,16 @@ for (const level of recap.levels) {
   setExpanded(level.meter === defaultLevel);
   toggle.addEventListener('click', () => setExpanded(details.hidden));
   $('#level-rows').append(row, details);
+  levelViews.push({ level, clearCount, content });
 }
+bindScoringControls('#level-scoring', (mode) => {
+  $('#level-clears-heading').textContent = `${mode} clears`;
+  for (const { level, clearCount, content } of levelViews) {
+    const scores = level.scoring[mode];
+    clearCount.textContent = number.format(scores.clears);
+    renderLevelDetails(content, mode, scores);
+  }
+});
 window.addEventListener('hashchange', () => revealLevel(location.hash));
 revealLevel(location.hash);
 
