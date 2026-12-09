@@ -3,6 +3,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { getChartDescriptions } from './chart-descriptions.mjs';
 import { isScoredClear, modeNames, rankedGains, scoreCard } from './score-summary.mjs';
 import { buildTechRecap } from './tech-recap.mjs';
+import { buildPackRecap } from './pack-recap.mjs';
 
 const startDay = '2025-12-09';
 const endDay = '2026-12-09';
@@ -16,13 +17,13 @@ const inPeriod = (day) => day >= startDay && day < endDay;
 const api = 'https://api.arrowcloud.dance';
 const validRate = (rate) => Number(rate) > 0 && Number.isFinite(Number(rate));
 
-async function getPlayerData(path, params) {
-  const url = new URL(`/user/${playerId}${path}`, api);
-  url.search = new URLSearchParams({ limit: 100, ...params });
+async function request(path, params = {}) {
+  const url = new URL(path, api);
+  url.search = new URLSearchParams(params);
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(25000) });
-      if (!response.ok) throw new Error(`Arrow Cloud returned HTTP ${response.status} for ${url.pathname}, page ${params.page}`);
+      if (!response.ok) throw new Error(`Arrow Cloud returned HTTP ${response.status} for ${url.pathname}${url.search}`);
       return await response.json();
     } catch (error) {
       if (attempt === 2) throw error;
@@ -31,6 +32,7 @@ async function getPlayerData(path, params) {
   }
 }
 
+const getPlayerData = (path, params) => request(`/user/${playerId}${path}`, { limit: 100, ...params });
 const page = (number) => getPlayerData('', {
   page: number, includeUnknown: true, orderBy: 'date', orderDirection: 'desc',
 });
@@ -102,7 +104,10 @@ if (new Set(quads.map(({ chartHash }) => chartHash)).size !== firstQuads.meta.to
 }
 
 const chartCounts = countBy(plays, ({ hash }) => hash);
-const descriptions = await getChartDescriptions(api, [...chartCounts.keys()]);
+const [descriptions, packs] = await Promise.all([
+  getChartDescriptions(api, [...chartCounts.keys()]),
+  buildPackRecap(request, all, inPeriod, playerId),
+]);
 const dayCounts = countBy(plays, ({ day }) => day);
 const monthCounts = countBy(plays, ({ day }) => day.slice(0, 7));
 const monthCursor = new Date(`${startDay.slice(0, 7)}-01T00:00:00Z`);
@@ -175,7 +180,7 @@ const recap = {
   totalPlays: plays.length, stepsHit: plays.reduce((sum, { stepsHit }) => sum + stepsHit, 0), charts: chartCounts.size,
   quads: quads.filter(({ achievedAt }) => inPeriod(dayOf(achievedAt))).length, activeDays: dayCounts.size,
   months, busiestDay, busiestDayCount, streak, favorites, highlights, levels,
-  tech: buildTechRecap(plays, descriptions),
+  tech: buildTechRecap(plays, descriptions), packs,
   firstPlay: scoreCard(plays[0], 'ITG'),
   trophies: user.trophies.filter(({ createdAt }) => inPeriod(dayOf(createdAt)))
     .map(({ name, description, imageUrl, createdAt }) => ({ name, description, imageUrl, day: dayOf(createdAt) })),

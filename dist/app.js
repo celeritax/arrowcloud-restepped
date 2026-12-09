@@ -1,6 +1,7 @@
 import recap from './data.js';
 import { $, bindScoringControls, chartMeta, chartUrl, defaultMode, image, link, node, number, percent, playUrl, speed } from './recap-ui.js';
 import { renderTechSection } from './tech.js';
+import { renderPackSection } from './packs.js';
 
 const shortDate = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC' });
@@ -209,6 +210,7 @@ bindScoringControls('#level-scoring', (mode) => {
 window.addEventListener('hashchange', () => revealLevel(location.hash));
 revealLevel(location.hash);
 renderTechSection(recap.tech);
+renderPackSection(recap.packs);
 
 const first = recap.firstPlay;
 const milestones = [

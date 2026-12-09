@@ -221,6 +221,38 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .tech-type-card .tech-result-value { font-size: clamp(1.7rem, 3.5vw, 3.1rem); }
 .tech-type-card .muted { font-size: .875rem; }
 
+.pack-highlights, .pack-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+.pack-highlight, .pack-browser { padding: clamp(1rem, 2.65vw, 1.65rem); }
+.pack-highlight .eyebrow, .pack-best-chart .eyebrow { color: var(--muted); }
+.pack-highlight-value { display: block; color: var(--lime); font: 800 clamp(2rem, 4vw, 3.75rem)/.98 var(--display); margin: .35rem 0 .45rem; }
+.pack-highlight:nth-child(2) .pack-highlight-value { color: var(--orange); }
+.pack-highlight .muted, .pack-source-date { font-size: .875rem; }
+.pack-browser { margin-top: .75rem; }
+.pack-browser-top { display: flex; justify-content: space-between; align-items: end; gap: .75rem 1rem; flex-wrap: wrap; }
+.pack-browser-top h3 { font: 800 clamp(1.75rem, 3.2vw, 2.65rem)/1.1 var(--display); }
+.pack-picker { position: relative; display: grid; gap: .28rem; max-width: 100%; color: var(--muted); font: 500 .875rem var(--mono); }
+.pack-picker select { appearance: none; width: min(100%, 28rem); border: 1px solid #554b41; border-radius: 4px; background: var(--bg); color: var(--paper); font: 600 .9375rem Inter, Arial, sans-serif; min-height: 43px; padding: .55rem 2rem .55rem .68rem; text-overflow: ellipsis; }
+.pack-picker::after { content: ""; pointer-events: none; position: absolute; right: .95rem; bottom: 1.16rem; width: .44rem; height: .44rem; border: 1.5px solid var(--lime); border-top: 0; border-left: 0; transform: rotate(45deg); }
+#pack-detail { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; }
+.pack-division-title { font: 800 clamp(1.6rem, 3vw, 2.5rem)/1.12 var(--display); margin: 0; }
+.pack-facts { margin: .9rem 0 .45rem; }
+.pack-facts div { min-width: 0; padding: .6rem .8rem; background: #191714; border: 1px solid var(--line); }
+.pack-facts dt { color: var(--muted); font: 600 .85rem var(--mono); }
+.pack-facts dd { margin: .14rem 0 0; font: 800 clamp(1.45rem, 3.15vw, 2.65rem)/1.12 var(--display); }
+.pack-graph { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.pack-graph-title { margin: 0 0 .5rem; font-size: 1.1rem; }
+.pack-chart { display: block; width: 100%; height: clamp(155px, 24vw, 250px); background: #1a1815; }
+.pack-graph > .muted { margin-top: .45rem; }
+.pack-history { margin-top: .75rem; }
+.pack-history summary { cursor: pointer; color: var(--lime); width: fit-content; font-weight: 600; }
+.pack-table-wrap { overflow-x: auto; margin-top: .5rem; }
+.pack-history-table { width: 100%; min-width: 335px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.pack-history-table th, .pack-history-table td { text-align: right; padding: .46rem .65rem; border-bottom: 1px solid var(--line); font: 500 .875rem var(--mono); }
+.pack-history-table th:first-child { text-align: left; }
+.pack-history-table thead th { color: var(--muted); font-weight: 600; background: #2a2520; }
+.pack-best-chart { margin-top: 1rem; padding: .85rem; border: 1px solid var(--line); }
+.pack-best-chart h5 { margin: 0; }
+
 .footer { margin-top: 4rem; padding: 1.3rem 0 2.5rem; border-top: 1px solid var(--line); display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
 .footer details { max-width: 48rem; }
 .footer summary { cursor: pointer; }
@@ -229,6 +261,8 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .toast { position: fixed; right: 1rem; bottom: 1rem; padding: .8rem 1rem; background: var(--lime); color: var(--bg); border-radius: 4px; box-shadow: 0 6px 24px #0007; font-weight: 700; z-index: 10; }
 
 @media (max-width: 850px) {
+  .site-header nav { gap: .7rem; font-size: .8rem; }
+  .pack-highlights, .pack-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
   .hero-art { inset-inline-start: 43%; }
   .art-motion { top: 15%; left: 11%; width: 72%; height: 65%; }

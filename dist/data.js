@@ -6233,6 +6233,3157 @@ export default {
       }
     ]
   },
+  "packs": {
+    "boards": [
+      {
+        "key": "389-medium",
+        "packId": 389,
+        "name": "altruism2",
+        "difficulty": "Medium",
+        "availableCharts": 25,
+        "scoring": {
+          "ITG": {
+            "plays": 36,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 984.0000000000003,
+              "charts": 1,
+              "rank": 104
+            },
+            "end": {
+              "day": "2026-11-04",
+              "points": 23418.5,
+              "charts": 25,
+              "rank": 7
+            },
+            "current": {
+              "rank": 7,
+              "participants": 130,
+              "points": 23418.5,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 2843.000000000001,
+                "charts": 3,
+                "rank": 76
+              },
+              {
+                "day": "2026-10-26",
+                "points": 12580.5,
+                "charts": 14,
+                "rank": 27
+              },
+              {
+                "day": "2026-10-28",
+                "points": 23191.5,
+                "charts": 25,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-03",
+                "points": 23257.5,
+                "charts": 25,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-04",
+                "points": 23418.5,
+                "charts": 25,
+                "rank": 7
+              }
+            ],
+            "pointsGained": 22434.5,
+            "estimatedPlacesGained": 97,
+            "mostImproved": {
+              "id": 559984,
+              "day": "2026-10-26",
+              "title": "White Noise",
+              "artist": "Disclosure & AlunaGeorge",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/white_noise/banner.png",
+              "meter": 8,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "15ac467ab8e0e6a2",
+              "score": 97,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 91.69,
+              "points": 265.5000000000001
+            }
+          },
+          "EX": {
+            "plays": 36,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 878.0000000000001,
+              "charts": 1,
+              "rank": 100
+            },
+            "end": {
+              "day": "2026-11-04",
+              "points": 20355.5,
+              "charts": 25,
+              "rank": 9
+            },
+            "current": {
+              "rank": 9,
+              "participants": 130,
+              "points": 20355.5,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 2431.5,
+                "charts": 3,
+                "rank": 75
+              },
+              {
+                "day": "2026-10-26",
+                "points": 10979,
+                "charts": 14,
+                "rank": 27
+              },
+              {
+                "day": "2026-10-28",
+                "points": 20296.5,
+                "charts": 25,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-03",
+                "points": 20307.5,
+                "charts": 25,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-04",
+                "points": 20355.5,
+                "charts": 25,
+                "rank": 9
+              }
+            ],
+            "pointsGained": 19477.5,
+            "estimatedPlacesGained": 91,
+            "mostImproved": {
+              "id": 559984,
+              "day": "2026-10-26",
+              "title": "White Noise",
+              "artist": "Disclosure & AlunaGeorge",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/white_noise/banner.png",
+              "meter": 8,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "15ac467ab8e0e6a2",
+              "score": 95.85,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 92.21,
+              "points": 182.0000000000001
+            }
+          },
+          "HardEX": {
+            "plays": 36,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 711.9999999999998,
+              "charts": 1,
+              "rank": 103
+            },
+            "end": {
+              "day": "2026-11-04",
+              "points": 16528.5,
+              "charts": 25,
+              "rank": 11
+            },
+            "current": {
+              "rank": 11,
+              "participants": 130,
+              "points": 16528.5,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 1955.5,
+                "charts": 3,
+                "rank": 73
+              },
+              {
+                "day": "2026-10-26",
+                "points": 8733.5,
+                "charts": 14,
+                "rank": 27
+              },
+              {
+                "day": "2026-10-28",
+                "points": 16397.5,
+                "charts": 25,
+                "rank": 11
+              },
+              {
+                "day": "2026-11-03",
+                "points": 16458,
+                "charts": 25,
+                "rank": 11
+              },
+              {
+                "day": "2026-11-04",
+                "points": 16528.5,
+                "charts": 25,
+                "rank": 11
+              }
+            ],
+            "pointsGained": 15816.5,
+            "estimatedPlacesGained": 92,
+            "mostImproved": {
+              "id": 559984,
+              "day": "2026-10-26",
+              "title": "White Noise",
+              "artist": "Disclosure & AlunaGeorge",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/white_noise/banner.png",
+              "meter": 8,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "15ac467ab8e0e6a2",
+              "score": 91.92,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 87.95,
+              "points": 137.00000000000006
+            }
+          }
+        }
+      },
+      {
+        "key": "389-hard",
+        "packId": 389,
+        "name": "altruism2",
+        "difficulty": "Hard",
+        "availableCharts": 25,
+        "scoring": {
+          "ITG": {
+            "plays": 32,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 635.0000000000001,
+              "charts": 1,
+              "rank": 119
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 19846,
+              "charts": 25,
+              "rank": 11
+            },
+            "current": {
+              "rank": 11,
+              "participants": 133,
+              "points": 19846,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 635.0000000000001,
+                "charts": 1,
+                "rank": 119
+              },
+              {
+                "day": "2026-10-26",
+                "points": 15927,
+                "charts": 20,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-28",
+                "points": 19800,
+                "charts": 25,
+                "rank": 11
+              },
+              {
+                "day": "2026-12-04",
+                "points": 19846,
+                "charts": 25,
+                "rank": 11
+              }
+            ],
+            "pointsGained": 19211,
+            "estimatedPlacesGained": 108,
+            "mostImproved": {
+              "id": 625476,
+              "day": "2026-12-04",
+              "title": "L'Espoir De Chaque Voyage",
+              "artist": "Raar",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/l-espoir_de_chaque_voyage/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "9208d83bab3aa2af",
+              "score": 99.86,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 99.4,
+              "points": 45.99999999999943
+            }
+          },
+          "EX": {
+            "plays": 32,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 457.5000000000003,
+              "charts": 1,
+              "rank": 118
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 15957.9,
+              "charts": 25,
+              "rank": 13
+            },
+            "current": {
+              "rank": 13,
+              "participants": 133,
+              "points": 15957.9,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 457.5000000000003,
+                "charts": 1,
+                "rank": 118
+              },
+              {
+                "day": "2026-10-26",
+                "points": 12755.9,
+                "charts": 20,
+                "rank": 17
+              },
+              {
+                "day": "2026-10-28",
+                "points": 15877.9,
+                "charts": 25,
+                "rank": 14
+              },
+              {
+                "day": "2026-12-04",
+                "points": 15957.9,
+                "charts": 25,
+                "rank": 13
+              }
+            ],
+            "pointsGained": 15500.4,
+            "estimatedPlacesGained": 105,
+            "mostImproved": {
+              "id": 625476,
+              "day": "2026-12-04",
+              "title": "L'Espoir De Chaque Voyage",
+              "artist": "Raar",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/l-espoir_de_chaque_voyage/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "9208d83bab3aa2af",
+              "score": 98.47,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 97.83,
+              "points": 55.5
+            }
+          },
+          "HardEX": {
+            "plays": 32,
+            "charts": 25,
+            "first": {
+              "day": "2026-10-20",
+              "points": 308.79999999999995,
+              "charts": 1,
+              "rank": 117
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 11601.099999999999,
+              "charts": 25,
+              "rank": 12
+            },
+            "current": {
+              "rank": 12,
+              "participants": 133,
+              "points": 11601.1,
+              "charts": 25,
+              "asOf": "2026-12-09T22:39:16.268Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-20",
+                "points": 308.79999999999995,
+                "charts": 1,
+                "rank": 117
+              },
+              {
+                "day": "2026-10-26",
+                "points": 9287.9,
+                "charts": 20,
+                "rank": 16
+              },
+              {
+                "day": "2026-10-28",
+                "points": 11503.099999999999,
+                "charts": 25,
+                "rank": 13
+              },
+              {
+                "day": "2026-12-04",
+                "points": 11601.099999999999,
+                "charts": 25,
+                "rank": 12
+              }
+            ],
+            "pointsGained": 11292.3,
+            "estimatedPlacesGained": 105,
+            "mostImproved": {
+              "id": 559956,
+              "day": "2026-10-26",
+              "title": "Traces",
+              "artist": "COIDO",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/traces/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "4998b0ebc1847590",
+              "score": 92.89,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 91.53,
+              "points": 67.99999999999994
+            }
+          }
+        }
+      },
+      {
+        "key": "399-medium",
+        "packId": 399,
+        "name": "Snap's Schmooovement Saga 3",
+        "difficulty": "Medium",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 33,
+            "charts": 27,
+            "first": {
+              "day": "2026-11-18",
+              "points": 990.9999999999997,
+              "charts": 1,
+              "rank": 66
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 23950.499999999996,
+              "charts": 27,
+              "rank": 17
+            },
+            "current": {
+              "rank": 17,
+              "participants": 77,
+              "points": 23950.5,
+              "charts": 27,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 1790.5,
+                "charts": 2,
+                "rank": 59
+              },
+              {
+                "day": "2026-11-25",
+                "points": 3867.2999999999993,
+                "charts": 5,
+                "rank": 50
+              },
+              {
+                "day": "2026-11-26",
+                "points": 6624.299999999997,
+                "charts": 8,
+                "rank": 40
+              },
+              {
+                "day": "2026-11-27",
+                "points": 23829.499999999996,
+                "charts": 27,
+                "rank": 17
+              },
+              {
+                "day": "2026-12-04",
+                "points": 23950.499999999996,
+                "charts": 27,
+                "rank": 17
+              }
+            ],
+            "pointsGained": 22959.499999999996,
+            "estimatedPlacesGained": 49,
+            "mostImproved": {
+              "id": 613414,
+              "day": "2026-11-27",
+              "title": "ALL MY LADIES",
+              "artist": "Zachz Winner",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "1527116615ec21df",
+              "score": 98.79,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 86.44,
+              "points": 550.2000000000007
+            }
+          },
+          "EX": {
+            "plays": 33,
+            "charts": 27,
+            "first": {
+              "day": "2026-11-18",
+              "points": 901.0000000000005,
+              "charts": 1,
+              "rank": 64
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 20874.5,
+              "charts": 27,
+              "rank": 14
+            },
+            "current": {
+              "rank": 14,
+              "participants": 77,
+              "points": 20874.5,
+              "charts": 27,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 1705.9999999999995,
+                "charts": 2,
+                "rank": 58
+              },
+              {
+                "day": "2026-11-25",
+                "points": 3449.874999999999,
+                "charts": 5,
+                "rank": 51
+              },
+              {
+                "day": "2026-11-26",
+                "points": 5701.874999999999,
+                "charts": 8,
+                "rank": 41
+              },
+              {
+                "day": "2026-11-27",
+                "points": 20759,
+                "charts": 27,
+                "rank": 14
+              },
+              {
+                "day": "2026-12-04",
+                "points": 20874.5,
+                "charts": 27,
+                "rank": 14
+              }
+            ],
+            "pointsGained": 19973.5,
+            "estimatedPlacesGained": 50,
+            "mostImproved": {
+              "id": 613414,
+              "day": "2026-11-27",
+              "title": "ALL MY LADIES",
+              "artist": "Zachz Winner",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "1527116615ec21df",
+              "score": 97.24,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 76.55,
+              "points": 570.6249999999998
+            }
+          },
+          "HardEX": {
+            "plays": 33,
+            "charts": 27,
+            "first": {
+              "day": "2026-11-18",
+              "points": 739.9999999999999,
+              "charts": 1,
+              "rank": 65
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 16797.8,
+              "charts": 27,
+              "rank": 14
+            },
+            "current": {
+              "rank": 14,
+              "participants": 77,
+              "points": 16797.8,
+              "charts": 27,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 1412.5,
+                "charts": 2,
+                "rank": 57
+              },
+              {
+                "day": "2026-11-25",
+                "points": 2804.6000000000004,
+                "charts": 5,
+                "rank": 47
+              },
+              {
+                "day": "2026-11-26",
+                "points": 4568.6,
+                "charts": 8,
+                "rank": 39
+              },
+              {
+                "day": "2026-11-27",
+                "points": 16648.3,
+                "charts": 27,
+                "rank": 14
+              },
+              {
+                "day": "2026-12-04",
+                "points": 16797.8,
+                "charts": 27,
+                "rank": 14
+              }
+            ],
+            "pointsGained": 16057.8,
+            "estimatedPlacesGained": 51,
+            "mostImproved": {
+              "id": 613414,
+              "day": "2026-11-27",
+              "title": "ALL MY LADIES",
+              "artist": "Zachz Winner",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "1527116615ec21df",
+              "score": 94.26,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 63.44,
+              "points": 454.4000000000002
+            }
+          }
+        }
+      },
+      {
+        "key": "399-hard",
+        "packId": 399,
+        "name": "Snap's Schmooovement Saga 3",
+        "difficulty": "Hard",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 62,
+            "charts": 30,
+            "first": {
+              "day": "2026-11-18",
+              "points": 801.0000000000005,
+              "charts": 1,
+              "rank": 63
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 23201.600000000006,
+              "charts": 30,
+              "rank": 7
+            },
+            "current": {
+              "rank": 7,
+              "participants": 67,
+              "points": 23201.6,
+              "charts": 30,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 918.0000000000007,
+                "charts": 1,
+                "rank": 61
+              },
+              {
+                "day": "2026-11-25",
+                "points": 19566.200000000004,
+                "charts": 27,
+                "rank": 8
+              },
+              {
+                "day": "2026-11-26",
+                "points": 23190.600000000006,
+                "charts": 30,
+                "rank": 7
+              },
+              {
+                "day": "2026-12-04",
+                "points": 23201.600000000006,
+                "charts": 30,
+                "rank": 7
+              }
+            ],
+            "pointsGained": 22400.600000000006,
+            "estimatedPlacesGained": 56,
+            "mostImproved": {
+              "id": 610445,
+              "day": "2026-11-25",
+              "title": "if you wanna love me",
+              "artist": "Nitro Fun, Dnvn & Nito-Onna",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/if_you_wanna_love_me/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "294f2cef59655a1d",
+              "score": 98.98,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 95.58,
+              "points": 219.00000000000057
+            }
+          },
+          "EX": {
+            "plays": 62,
+            "charts": 30,
+            "first": {
+              "day": "2026-11-18",
+              "points": 704.9999999999998,
+              "charts": 1,
+              "rank": 62
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 19062.600000000002,
+              "charts": 30,
+              "rank": 8
+            },
+            "current": {
+              "rank": 8,
+              "participants": 67,
+              "points": 19062.6,
+              "charts": 30,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 779.9999999999998,
+                "charts": 1,
+                "rank": 61
+              },
+              {
+                "day": "2026-11-25",
+                "points": 16141.700000000003,
+                "charts": 27,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-26",
+                "points": 19001.600000000002,
+                "charts": 30,
+                "rank": 8
+              },
+              {
+                "day": "2026-12-04",
+                "points": 19062.600000000002,
+                "charts": 30,
+                "rank": 8
+              }
+            ],
+            "pointsGained": 18357.600000000002,
+            "estimatedPlacesGained": 54,
+            "mostImproved": {
+              "id": 610445,
+              "day": "2026-11-25",
+              "title": "if you wanna love me",
+              "artist": "Nitro Fun, Dnvn & Nito-Onna",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/if_you_wanna_love_me/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "294f2cef59655a1d",
+              "score": 96.24,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 93.99,
+              "points": 112.5
+            }
+          },
+          "HardEX": {
+            "plays": 62,
+            "charts": 30,
+            "first": {
+              "day": "2026-11-18",
+              "points": 554.5000000000002,
+              "charts": 1,
+              "rank": 60
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 13900.4,
+              "charts": 30,
+              "rank": 9
+            },
+            "current": {
+              "rank": 9,
+              "participants": 67,
+              "points": 13900.4,
+              "charts": 30,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 646.9999999999999,
+                "charts": 1,
+                "rank": 59
+              },
+              {
+                "day": "2026-11-25",
+                "points": 11610.925,
+                "charts": 27,
+                "rank": 9
+              },
+              {
+                "day": "2026-11-26",
+                "points": 13829.4,
+                "charts": 30,
+                "rank": 9
+              },
+              {
+                "day": "2026-12-04",
+                "points": 13900.4,
+                "charts": 30,
+                "rank": 9
+              }
+            ],
+            "pointsGained": 13345.9,
+            "estimatedPlacesGained": 51,
+            "mostImproved": {
+              "id": 610445,
+              "day": "2026-11-25",
+              "title": "if you wanna love me",
+              "artist": "Nitro Fun, Dnvn & Nito-Onna",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/if_you_wanna_love_me/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "294f2cef59655a1d",
+              "score": 92.83,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 90.04,
+              "points": 139.49999999999955
+            }
+          }
+        }
+      },
+      {
+        "key": "399-challenge",
+        "packId": 399,
+        "name": "Snap's Schmooovement Saga 3",
+        "difficulty": "Expert",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 2,
+            "charts": 1,
+            "first": {
+              "day": "2026-11-18",
+              "points": 545.4999999999998,
+              "charts": 1,
+              "rank": 76
+            },
+            "end": {
+              "day": "2026-11-18",
+              "points": 638.0000000000002,
+              "charts": 1,
+              "rank": 75
+            },
+            "current": {
+              "rank": 75,
+              "participants": 80,
+              "points": 638,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 638.0000000000002,
+                "charts": 1,
+                "rank": 75
+              }
+            ],
+            "pointsGained": 92.50000000000045,
+            "estimatedPlacesGained": 1,
+            "mostImproved": {
+              "id": 598917,
+              "day": "2026-11-18",
+              "title": "Gloxinia",
+              "artist": "Xomu, Hyurin & Mitsune",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "7e840af9adb154fd",
+              "score": 94.76,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 92.91,
+              "points": 92.50000000000045
+            }
+          },
+          "EX": {
+            "plays": 2,
+            "charts": 1,
+            "first": {
+              "day": "2026-11-18",
+              "points": 531.4999999999998,
+              "charts": 1,
+              "rank": 74
+            },
+            "end": {
+              "day": "2026-11-18",
+              "points": 602.4999999999999,
+              "charts": 1,
+              "rank": 72
+            },
+            "current": {
+              "rank": 72,
+              "participants": 80,
+              "points": 602.5,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 602.4999999999999,
+                "charts": 1,
+                "rank": 72
+              }
+            ],
+            "pointsGained": 71.00000000000011,
+            "estimatedPlacesGained": 2,
+            "mostImproved": {
+              "id": 598917,
+              "day": "2026-11-18",
+              "title": "Gloxinia",
+              "artist": "Xomu, Hyurin & Mitsune",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "7e840af9adb154fd",
+              "score": 94.05,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 92.63,
+              "points": 71.00000000000011
+            }
+          },
+          "HardEX": {
+            "plays": 2,
+            "charts": 1,
+            "first": {
+              "day": "2026-11-18",
+              "points": 362.4000000000001,
+              "charts": 1,
+              "rank": 74
+            },
+            "end": {
+              "day": "2026-11-18",
+              "points": 398.19999999999993,
+              "charts": 1,
+              "rank": 72
+            },
+            "current": {
+              "rank": 72,
+              "participants": 80,
+              "points": 398.2,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:16.245Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-11-18",
+                "points": 398.19999999999993,
+                "charts": 1,
+                "rank": 72
+              }
+            ],
+            "pointsGained": 35.79999999999984,
+            "estimatedPlacesGained": 2,
+            "mostImproved": {
+              "id": 598917,
+              "day": "2026-11-18",
+              "title": "Gloxinia",
+              "artist": "Xomu, Hyurin & Mitsune",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "7e840af9adb154fd",
+              "score": 89.91,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 88.12,
+              "points": 35.79999999999984
+            }
+          }
+        }
+      },
+      {
+        "key": "387-hard",
+        "packId": 387,
+        "name": "Kerpa's Simfiles Playlist 5",
+        "difficulty": "Hard",
+        "availableCharts": 22,
+        "scoring": {
+          "ITG": {
+            "plays": 23,
+            "charts": 22,
+            "first": {
+              "day": "2026-10-10",
+              "points": 928.0000000000001,
+              "charts": 1,
+              "rank": 91
+            },
+            "end": {
+              "day": "2026-10-10",
+              "points": 18085.5,
+              "charts": 22,
+              "rank": 9
+            },
+            "current": {
+              "rank": 9,
+              "participants": 108,
+              "points": 18085.5,
+              "charts": 22,
+              "asOf": "2026-12-09T22:39:16.491Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-10",
+                "points": 18085.5,
+                "charts": 22,
+                "rank": 9
+              }
+            ],
+            "pointsGained": 17157.5,
+            "estimatedPlacesGained": 82,
+            "mostImproved": {
+              "id": 535781,
+              "day": "2026-10-10",
+              "title": "Movin' To The Sun",
+              "artist": "HUGEL",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1790891242672_kerpa-s_simfiles_playlist_5/movin_to_the_sun/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "089dfd44181129ef",
+              "score": 94.93,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 91.5,
+              "points": 171.50000000000034
+            }
+          },
+          "EX": {
+            "plays": 23,
+            "charts": 22,
+            "first": {
+              "day": "2026-10-10",
+              "points": 767.4999999999998,
+              "charts": 1,
+              "rank": 90
+            },
+            "end": {
+              "day": "2026-10-10",
+              "points": 15302.8,
+              "charts": 22,
+              "rank": 10
+            },
+            "current": {
+              "rank": 10,
+              "participants": 108,
+              "points": 15302.8,
+              "charts": 22,
+              "asOf": "2026-12-09T22:39:16.491Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-10",
+                "points": 15302.8,
+                "charts": 22,
+                "rank": 10
+              }
+            ],
+            "pointsGained": 14535.3,
+            "estimatedPlacesGained": 80,
+            "mostImproved": {
+              "id": 535781,
+              "day": "2026-10-10",
+              "title": "Movin' To The Sun",
+              "artist": "HUGEL",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1790891242672_kerpa-s_simfiles_playlist_5/movin_to_the_sun/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "089dfd44181129ef",
+              "score": 93.57,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 92.26,
+              "points": 65.49999999999943
+            }
+          },
+          "HardEX": {
+            "plays": 23,
+            "charts": 22,
+            "first": {
+              "day": "2026-10-10",
+              "points": 614.5000000000003,
+              "charts": 1,
+              "rank": 90
+            },
+            "end": {
+              "day": "2026-10-10",
+              "points": 11659.45,
+              "charts": 22,
+              "rank": 11
+            },
+            "current": {
+              "rank": 11,
+              "participants": 108,
+              "points": 11659.45,
+              "charts": 22,
+              "asOf": "2026-12-09T22:39:16.491Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-10",
+                "points": 11659.45,
+                "charts": 22,
+                "rank": 11
+              }
+            ],
+            "pointsGained": 11044.95,
+            "estimatedPlacesGained": 79,
+            "mostImproved": {
+              "id": 535781,
+              "day": "2026-10-10",
+              "title": "Movin' To The Sun",
+              "artist": "HUGEL",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1790891242672_kerpa-s_simfiles_playlist_5/movin_to_the_sun/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "089dfd44181129ef",
+              "score": 89.09,
+              "rate": 1,
+              "grade": "S+",
+              "fromScore": 87.88,
+              "points": 24.20000000000016
+            }
+          }
+        }
+      },
+      {
+        "key": "371-medium",
+        "packId": 371,
+        "name": "Snap's Schmoovement Saga 2",
+        "difficulty": "Medium",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 199,
+            "charts": 31,
+            "first": {
+              "day": "2026-09-04",
+              "points": 951.0000000000005,
+              "charts": 1,
+              "rank": 140
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 29680.000000000004,
+              "charts": 31,
+              "rank": 12
+            },
+            "current": {
+              "rank": 12,
+              "participants": 195,
+              "points": 29680,
+              "charts": 31,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 27032.000000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-09-11",
+                "points": 27454.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-09-12",
+                "points": 27643.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-09-18",
+                "points": 27784.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-09-25",
+                "points": 27788.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-07",
+                "points": 28220.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-10",
+                "points": 28431.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-11",
+                "points": 28458.500000000004,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-15",
+                "points": 28910.000000000004,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-10-16",
+                "points": 29283.000000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-10-28",
+                "points": 29348.000000000004,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-11-02",
+                "points": 29566.000000000004,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-11-10",
+                "points": 29580.000000000004,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-11-12",
+                "points": 29613.000000000004,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-11-16",
+                "points": 29680.000000000004,
+                "charts": 31,
+                "rank": 12
+              }
+            ],
+            "pointsGained": 28729.000000000004,
+            "estimatedPlacesGained": 128,
+            "mostImproved": {
+              "id": 492916,
+              "day": "2026-09-11",
+              "title": "Kitty_Empire!",
+              "artist": "Wave Meow",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/kitty_empire/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "fa21e67509adda12",
+              "score": 99.37,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 96.93,
+              "points": 190.5000000000001
+            }
+          },
+          "EX": {
+            "plays": 199,
+            "charts": 31,
+            "first": {
+              "day": "2026-09-04",
+              "points": 774.4999999999998,
+              "charts": 1,
+              "rank": 154
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 26264.500000000004,
+              "charts": 31,
+              "rank": 12
+            },
+            "current": {
+              "rank": 12,
+              "participants": 195,
+              "points": 26264.5,
+              "charts": 31,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 23053.500000000004,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-11",
+                "points": 23138.000000000004,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-12",
+                "points": 23226.500000000004,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-18",
+                "points": 23285.000000000004,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-23",
+                "points": 23297.500000000004,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-10-07",
+                "points": 23787.000000000004,
+                "charts": 31,
+                "rank": 17
+              },
+              {
+                "day": "2026-10-10",
+                "points": 24194.000000000004,
+                "charts": 31,
+                "rank": 17
+              },
+              {
+                "day": "2026-10-11",
+                "points": 24212.500000000004,
+                "charts": 31,
+                "rank": 17
+              },
+              {
+                "day": "2026-10-15",
+                "points": 24828.500000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-10-16",
+                "points": 25156.500000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-10-28",
+                "points": 25279.500000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-11-02",
+                "points": 25797.000000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-11-10",
+                "points": 25869.000000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-11-12",
+                "points": 26000.000000000004,
+                "charts": 31,
+                "rank": 14
+              },
+              {
+                "day": "2026-11-16",
+                "points": 26152.500000000004,
+                "charts": 31,
+                "rank": 12
+              },
+              {
+                "day": "2026-12-04",
+                "points": 26177.500000000004,
+                "charts": 31,
+                "rank": 12
+              },
+              {
+                "day": "2026-12-08",
+                "points": 26264.500000000004,
+                "charts": 31,
+                "rank": 12
+              }
+            ],
+            "pointsGained": 25490.000000000004,
+            "estimatedPlacesGained": 142,
+            "mostImproved": {
+              "id": 535907,
+              "day": "2026-10-10",
+              "title": "Wild West",
+              "artist": "Mo Falk",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "4672e202388a5fec",
+              "score": 99.05,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 96.2,
+              "points": 194.99999999999966
+            }
+          },
+          "HardEX": {
+            "plays": 199,
+            "charts": 31,
+            "first": {
+              "day": "2026-09-04",
+              "points": 617.0000000000002,
+              "charts": 1,
+              "rank": 155
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 21502,
+              "charts": 31,
+              "rank": 12
+            },
+            "current": {
+              "rank": 12,
+              "participants": 195,
+              "points": 21502,
+              "charts": 31,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 17874.8,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-11",
+                "points": 17936.3,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-12",
+                "points": 17994.5,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-18",
+                "points": 18090.5,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-23",
+                "points": 18105,
+                "charts": 31,
+                "rank": 19
+              },
+              {
+                "day": "2026-10-07",
+                "points": 18866.8,
+                "charts": 31,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-10",
+                "points": 19288.8,
+                "charts": 31,
+                "rank": 17
+              },
+              {
+                "day": "2026-10-15",
+                "points": 20104,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-10-16",
+                "points": 20390,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-10-28",
+                "points": 20552.5,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-02",
+                "points": 21181.5,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-10",
+                "points": 21250,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-12",
+                "points": 21318.5,
+                "charts": 31,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-16",
+                "points": 21467.5,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-12-04",
+                "points": 21479.5,
+                "charts": 31,
+                "rank": 13
+              },
+              {
+                "day": "2026-12-08",
+                "points": 21502,
+                "charts": 31,
+                "rank": 12
+              }
+            ],
+            "pointsGained": 20885,
+            "estimatedPlacesGained": 143,
+            "mostImproved": {
+              "id": 535907,
+              "day": "2026-10-10",
+              "title": "Wild West",
+              "artist": "Mo Falk",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "medium",
+              "hash": "4672e202388a5fec",
+              "score": 96.82,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 92.69,
+              "points": 206.49999999999977
+            }
+          }
+        }
+      },
+      {
+        "key": "371-hard",
+        "packId": 371,
+        "name": "Snap's Schmoovement Saga 2",
+        "difficulty": "Hard",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 52,
+            "charts": 26,
+            "first": {
+              "day": "2026-09-04",
+              "points": 543.9999999999998,
+              "charts": 1,
+              "rank": 80
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 17039,
+              "charts": 26,
+              "rank": 14
+            },
+            "current": {
+              "rank": 14,
+              "participants": 86,
+              "points": 17039,
+              "charts": 26,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 543.9999999999998,
+                "charts": 1,
+                "rank": 80
+              },
+              {
+                "day": "2026-09-13",
+                "points": 9166.300000000001,
+                "charts": 14,
+                "rank": 20
+              },
+              {
+                "day": "2026-09-14",
+                "points": 10388.099999999999,
+                "charts": 17,
+                "rank": 18
+              },
+              {
+                "day": "2026-09-18",
+                "points": 12248.599999999999,
+                "charts": 20,
+                "rank": 15
+              },
+              {
+                "day": "2026-09-19",
+                "points": 13587.599999999999,
+                "charts": 23,
+                "rank": 15
+              },
+              {
+                "day": "2026-10-20",
+                "points": 14042.099999999999,
+                "charts": 24,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-10",
+                "points": 14389.099999999999,
+                "charts": 24,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-11",
+                "points": 14415.099999999999,
+                "charts": 24,
+                "rank": 15
+              },
+              {
+                "day": "2026-12-04",
+                "points": 17039,
+                "charts": 26,
+                "rank": 14
+              }
+            ],
+            "pointsGained": 16495,
+            "estimatedPlacesGained": 66,
+            "mostImproved": {
+              "id": 625665,
+              "day": "2026-12-04",
+              "title": "Give It To Me",
+              "artist": "KAYLLY",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "95fbb97863f06739",
+              "score": 98.37,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 87.03,
+              "points": 496.40000000000043
+            }
+          },
+          "EX": {
+            "plays": 52,
+            "charts": 26,
+            "first": {
+              "day": "2026-09-04",
+              "points": 403.9999999999999,
+              "charts": 1,
+              "rank": 80
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 14213.8,
+              "charts": 26,
+              "rank": 15
+            },
+            "current": {
+              "rank": 15,
+              "participants": 86,
+              "points": 14213.8,
+              "charts": 26,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 403.9999999999999,
+                "charts": 1,
+                "rank": 80
+              },
+              {
+                "day": "2026-09-13",
+                "points": 7044.4,
+                "charts": 14,
+                "rank": 21
+              },
+              {
+                "day": "2026-09-14",
+                "points": 8182.299999999999,
+                "charts": 17,
+                "rank": 20
+              },
+              {
+                "day": "2026-09-18",
+                "points": 9698.199999999999,
+                "charts": 20,
+                "rank": 16
+              },
+              {
+                "day": "2026-09-19",
+                "points": 10673.999999999998,
+                "charts": 23,
+                "rank": 15
+              },
+              {
+                "day": "2026-10-20",
+                "points": 11087.799999999997,
+                "charts": 24,
+                "rank": 15
+              },
+              {
+                "day": "2026-11-10",
+                "points": 11397.999999999998,
+                "charts": 24,
+                "rank": 15
+              },
+              {
+                "day": "2026-12-04",
+                "points": 14213.8,
+                "charts": 26,
+                "rank": 15
+              }
+            ],
+            "pointsGained": 13809.8,
+            "estimatedPlacesGained": 65,
+            "mostImproved": {
+              "id": 625665,
+              "day": "2026-12-04",
+              "title": "Give It To Me",
+              "artist": "KAYLLY",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "95fbb97863f06739",
+              "score": 94.79,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 84.29,
+              "points": 353.7000000000002
+            }
+          },
+          "HardEX": {
+            "plays": 52,
+            "charts": 26,
+            "first": {
+              "day": "2026-09-04",
+              "points": 271.9999999999999,
+              "charts": 1,
+              "rank": 79
+            },
+            "end": {
+              "day": "2026-12-08",
+              "points": 10226.1,
+              "charts": 26,
+              "rank": 15
+            },
+            "current": {
+              "rank": 15,
+              "participants": 86,
+              "points": 10226.1,
+              "charts": 26,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 271.9999999999999,
+                "charts": 1,
+                "rank": 79
+              },
+              {
+                "day": "2026-09-13",
+                "points": 4796.7249999999985,
+                "charts": 14,
+                "rank": 21
+              },
+              {
+                "day": "2026-09-14",
+                "points": 5635.899999999999,
+                "charts": 17,
+                "rank": 20
+              },
+              {
+                "day": "2026-09-18",
+                "points": 6686.724999999999,
+                "charts": 20,
+                "rank": 19
+              },
+              {
+                "day": "2026-09-19",
+                "points": 7271.799999999999,
+                "charts": 23,
+                "rank": 18
+              },
+              {
+                "day": "2026-10-20",
+                "points": 7552.4,
+                "charts": 24,
+                "rank": 17
+              },
+              {
+                "day": "2026-11-10",
+                "points": 7799.699999999999,
+                "charts": 24,
+                "rank": 16
+              },
+              {
+                "day": "2026-12-04",
+                "points": 10226.1,
+                "charts": 26,
+                "rank": 15
+              }
+            ],
+            "pointsGained": 9954.1,
+            "estimatedPlacesGained": 64,
+            "mostImproved": {
+              "id": 625617,
+              "day": "2026-12-04",
+              "title": "The Difference Between Us And The Aliens",
+              "artist": "Stephen Walking",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "hard",
+              "hash": "5f88d95946154b17",
+              "score": 92.55,
+              "rate": 1,
+              "grade": "Twostar",
+              "fromScore": 83.82,
+              "points": 251.10000000000002
+            }
+          }
+        }
+      },
+      {
+        "key": "371-challenge",
+        "packId": 371,
+        "name": "Snap's Schmoovement Saga 2",
+        "difficulty": "Expert",
+        "availableCharts": 31,
+        "scoring": {
+          "ITG": {
+            "plays": 9,
+            "charts": 4,
+            "first": {
+              "day": "2026-09-04",
+              "points": 726.5,
+              "charts": 1,
+              "rank": 169
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 3141,
+              "charts": 4,
+              "rank": 70
+            },
+            "current": {
+              "rank": 70,
+              "participants": 197,
+              "points": 3141,
+              "charts": 4,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 726.5,
+                "charts": 1,
+                "rank": 169
+              },
+              {
+                "day": "2026-10-20",
+                "points": 1899.0000000000002,
+                "charts": 3,
+                "rank": 96
+              },
+              {
+                "day": "2026-10-28",
+                "points": 2656.5000000000005,
+                "charts": 4,
+                "rank": 74
+              },
+              {
+                "day": "2026-11-10",
+                "points": 2914.5,
+                "charts": 4,
+                "rank": 71
+              },
+              {
+                "day": "2026-12-04",
+                "points": 3141,
+                "charts": 4,
+                "rank": 70
+              }
+            ],
+            "pointsGained": 2414.5,
+            "estimatedPlacesGained": 99,
+            "mostImproved": {
+              "id": 585023,
+              "day": "2026-11-10",
+              "title": "confuse urself",
+              "artist": "runThis, Electric Dad",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "26bf79f57d3fbf49",
+              "score": 96.2,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 91.04,
+              "points": 257.9999999999998
+            }
+          },
+          "EX": {
+            "plays": 9,
+            "charts": 4,
+            "first": {
+              "day": "2026-09-04",
+              "points": 607.5000000000002,
+              "charts": 1,
+              "rank": 166
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 2664.9999999999995,
+              "charts": 4,
+              "rank": 70
+            },
+            "current": {
+              "rank": 70,
+              "participants": 197,
+              "points": 2665,
+              "charts": 4,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 607.5000000000002,
+                "charts": 1,
+                "rank": 166
+              },
+              {
+                "day": "2026-10-20",
+                "points": 1575,
+                "charts": 3,
+                "rank": 96
+              },
+              {
+                "day": "2026-10-28",
+                "points": 2249,
+                "charts": 4,
+                "rank": 76
+              },
+              {
+                "day": "2026-11-10",
+                "points": 2447,
+                "charts": 4,
+                "rank": 73
+              },
+              {
+                "day": "2026-11-11",
+                "points": 2456.5,
+                "charts": 4,
+                "rank": 73
+              },
+              {
+                "day": "2026-12-04",
+                "points": 2664.9999999999995,
+                "charts": 4,
+                "rank": 70
+              }
+            ],
+            "pointsGained": 2057.499999999999,
+            "estimatedPlacesGained": 96,
+            "mostImproved": {
+              "id": 625631,
+              "day": "2026-12-04",
+              "title": "Yozakura",
+              "artist": "RoaNn, Felox",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "9e51fa53972ddadc",
+              "score": 98.16,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 94.15,
+              "points": 208.49999999999943
+            }
+          },
+          "HardEX": {
+            "plays": 9,
+            "charts": 4,
+            "first": {
+              "day": "2026-09-04",
+              "points": 426.50000000000006,
+              "charts": 1,
+              "rank": 162
+            },
+            "end": {
+              "day": "2026-12-04",
+              "points": 1915.1000000000004,
+              "charts": 4,
+              "rank": 72
+            },
+            "current": {
+              "rank": 72,
+              "participants": 197,
+              "points": 1915.1,
+              "charts": 4,
+              "asOf": "2026-12-09T22:39:17.118Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-04",
+                "points": 426.50000000000006,
+                "charts": 1,
+                "rank": 162
+              },
+              {
+                "day": "2026-10-20",
+                "points": 1043.7,
+                "charts": 3,
+                "rank": 100
+              },
+              {
+                "day": "2026-10-28",
+                "points": 1528.7000000000003,
+                "charts": 4,
+                "rank": 85
+              },
+              {
+                "day": "2026-11-10",
+                "points": 1683.6000000000006,
+                "charts": 4,
+                "rank": 78
+              },
+              {
+                "day": "2026-11-11",
+                "points": 1703.6000000000001,
+                "charts": 4,
+                "rank": 78
+              },
+              {
+                "day": "2026-12-04",
+                "points": 1915.1000000000004,
+                "charts": 4,
+                "rank": 72
+              }
+            ],
+            "pointsGained": 1488.6000000000004,
+            "estimatedPlacesGained": 90,
+            "mostImproved": {
+              "id": 625631,
+              "day": "2026-12-04",
+              "title": "Yozakura",
+              "artist": "RoaNn, Felox",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "9e51fa53972ddadc",
+              "score": 94.76,
+              "rate": 1,
+              "grade": "Tristar",
+              "fromScore": 90.53,
+              "points": 211.50000000000017
+            }
+          }
+        }
+      },
+      {
+        "key": "383-hard",
+        "packId": 383,
+        "name": "Tech Heavy Charts 4",
+        "difficulty": "Hard",
+        "availableCharts": 39,
+        "scoring": {
+          "ITG": {
+            "plays": 8,
+            "charts": 6,
+            "first": {
+              "day": "2026-09-19",
+              "points": 876.9999999999995,
+              "charts": 1,
+              "rank": 131
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 4008.5999999999985,
+              "charts": 6,
+              "rank": 40
+            },
+            "current": {
+              "rank": 40,
+              "participants": 185,
+              "points": 4008.6,
+              "charts": 6,
+              "asOf": "2026-12-09T22:39:17.107Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-19",
+                "points": 3276.5999999999985,
+                "charts": 5,
+                "rank": 44
+              },
+              {
+                "day": "2026-11-04",
+                "points": 3706.599999999998,
+                "charts": 6,
+                "rank": 42
+              },
+              {
+                "day": "2026-11-08",
+                "points": 4008.5999999999985,
+                "charts": 6,
+                "rank": 40
+              }
+            ],
+            "pointsGained": 3131.599999999999,
+            "estimatedPlacesGained": 91,
+            "mostImproved": {
+              "id": 581591,
+              "day": "2026-11-08",
+              "title": "Damaio",
+              "artist": "En\\:vy",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/damaio/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "fd8afbbf787e17c7",
+              "score": 96.64,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 90.6,
+              "points": 302.0000000000003
+            }
+          },
+          "EX": {
+            "plays": 8,
+            "charts": 6,
+            "first": {
+              "day": "2026-09-19",
+              "points": 686.9999999999998,
+              "charts": 1,
+              "rank": 137
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 3184.7,
+              "charts": 6,
+              "rank": 39
+            },
+            "current": {
+              "rank": 39,
+              "participants": 185,
+              "points": 3184.7,
+              "charts": 6,
+              "asOf": "2026-12-09T22:39:17.107Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-19",
+                "points": 2631.7,
+                "charts": 5,
+                "rank": 48
+              },
+              {
+                "day": "2026-11-04",
+                "points": 3053.2000000000003,
+                "charts": 6,
+                "rank": 41
+              },
+              {
+                "day": "2026-11-08",
+                "points": 3184.7,
+                "charts": 6,
+                "rank": 39
+              }
+            ],
+            "pointsGained": 2497.7,
+            "estimatedPlacesGained": 98,
+            "mostImproved": {
+              "id": 581591,
+              "day": "2026-11-08",
+              "title": "Damaio",
+              "artist": "En\\:vy",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/damaio/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "fd8afbbf787e17c7",
+              "score": 93.06,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 90.43,
+              "points": 131.49999999999977
+            }
+          },
+          "HardEX": {
+            "plays": 8,
+            "charts": 6,
+            "first": {
+              "day": "2026-09-19",
+              "points": 474.0000000000002,
+              "charts": 1,
+              "rank": 137
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 2187.7750000000005,
+              "charts": 6,
+              "rank": 47
+            },
+            "current": {
+              "rank": 47,
+              "participants": 185,
+              "points": 2187.775,
+              "charts": 6,
+              "asOf": "2026-12-09T22:39:17.107Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-09-19",
+                "points": 1828.775,
+                "charts": 5,
+                "rank": 52
+              },
+              {
+                "day": "2026-11-04",
+                "points": 2115.175,
+                "charts": 6,
+                "rank": 47
+              },
+              {
+                "day": "2026-11-08",
+                "points": 2177.5750000000003,
+                "charts": 6,
+                "rank": 47
+              },
+              {
+                "day": "2026-11-10",
+                "points": 2187.7750000000005,
+                "charts": 6,
+                "rank": 47
+              }
+            ],
+            "pointsGained": 1713.7750000000003,
+            "estimatedPlacesGained": 90,
+            "mostImproved": {
+              "id": 581591,
+              "day": "2026-11-08",
+              "title": "Damaio",
+              "artist": "En\\:vy",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/damaio/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "fd8afbbf787e17c7",
+              "score": 87.44,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 84.32,
+              "points": 62.40000000000009
+            }
+          }
+        }
+      },
+      {
+        "key": "346-medium",
+        "packId": 346,
+        "name": "Flow Actualized 2",
+        "difficulty": "Medium",
+        "availableCharts": 22,
+        "scoring": {
+          "ITG": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 876.9999999999995,
+              "charts": 1,
+              "rank": 168
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 876.9999999999995,
+              "charts": 1,
+              "rank": 168
+            },
+            "current": {
+              "rank": 168,
+              "participants": 200,
+              "points": 877,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.835Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 876.9999999999995,
+                "charts": 1,
+                "rank": 168
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "EX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 716.4999999999999,
+              "charts": 1,
+              "rank": 164
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 716.4999999999999,
+              "charts": 1,
+              "rank": 164
+            },
+            "current": {
+              "rank": 164,
+              "participants": 200,
+              "points": 716.5,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.835Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 716.4999999999999,
+                "charts": 1,
+                "rank": 164
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "HardEX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 503.9999999999999,
+              "charts": 1,
+              "rank": 165
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 503.9999999999999,
+              "charts": 1,
+              "rank": 165
+            },
+            "current": {
+              "rank": 165,
+              "participants": 200,
+              "points": 504,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.835Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 503.9999999999999,
+                "charts": 1,
+                "rank": 165
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          }
+        }
+      },
+      {
+        "key": "348-hard",
+        "packId": 348,
+        "name": "Notice Me Benpai 3",
+        "difficulty": "Hard",
+        "availableCharts": 32,
+        "scoring": {
+          "ITG": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 882.9999999999998,
+              "charts": 1,
+              "rank": 175
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 882.9999999999998,
+              "charts": 1,
+              "rank": 175
+            },
+            "current": {
+              "rank": 175,
+              "participants": 221,
+              "points": 883,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 882.9999999999998,
+                "charts": 1,
+                "rank": 175
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "EX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 781.0000000000002,
+              "charts": 1,
+              "rank": 155
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 781.0000000000002,
+              "charts": 1,
+              "rank": 155
+            },
+            "current": {
+              "rank": 155,
+              "participants": 221,
+              "points": 781,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 781.0000000000002,
+                "charts": 1,
+                "rank": 155
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "HardEX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-10-28",
+              "points": 651.5,
+              "charts": 1,
+              "rank": 150
+            },
+            "end": {
+              "day": "2026-10-28",
+              "points": 651.5,
+              "charts": 1,
+              "rank": 150
+            },
+            "current": {
+              "rank": 150,
+              "participants": 221,
+              "points": 651.5,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-10-28",
+                "points": 651.5,
+                "charts": 1,
+                "rank": 150
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          }
+        }
+      },
+      {
+        "key": "348-challenge",
+        "packId": 348,
+        "name": "Notice Me Benpai 3",
+        "difficulty": "Expert",
+        "availableCharts": 32,
+        "scoring": {
+          "ITG": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-04-30",
+              "points": 636,
+              "charts": 1,
+              "rank": 206
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 636,
+              "charts": 1,
+              "rank": 206
+            },
+            "current": {
+              "rank": 206,
+              "participants": 239,
+              "points": 636,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 636,
+                "charts": 1,
+                "rank": 206
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "EX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-04-30",
+              "points": 484.00000000000034,
+              "charts": 1,
+              "rank": 201
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 484.00000000000034,
+              "charts": 1,
+              "rank": 201
+            },
+            "current": {
+              "rank": 201,
+              "participants": 239,
+              "points": 484,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 484.00000000000034,
+                "charts": 1,
+                "rank": 201
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          },
+          "HardEX": {
+            "plays": 1,
+            "charts": 1,
+            "first": {
+              "day": "2026-04-30",
+              "points": 335.8000000000001,
+              "charts": 1,
+              "rank": 196
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 335.8000000000001,
+              "charts": 1,
+              "rank": 196
+            },
+            "current": {
+              "rank": 196,
+              "participants": 239,
+              "points": 335.8,
+              "charts": 1,
+              "asOf": "2026-12-09T22:39:17.840Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 335.8000000000001,
+                "charts": 1,
+                "rank": 196
+              }
+            ],
+            "pointsGained": 0,
+            "estimatedPlacesGained": 0,
+            "mostImproved": null
+          }
+        }
+      },
+      {
+        "key": "131-medium",
+        "packId": 131,
+        "name": "Everyone Ascended",
+        "difficulty": "Medium",
+        "availableCharts": 50,
+        "scoring": {
+          "ITG": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2025-12-18",
+              "points": 710.0000000000001,
+              "charts": 1,
+              "rank": 235
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 2238,
+              "charts": 3,
+              "rank": 63
+            },
+            "current": {
+              "rank": 63,
+              "participants": 249,
+              "points": 2238,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2025-12-18",
+                "points": 710.0000000000001,
+                "charts": 1,
+                "rank": 235
+              },
+              {
+                "day": "2026-04-30",
+                "points": 2238,
+                "charts": 3,
+                "rank": 63
+              }
+            ],
+            "pointsGained": 1528,
+            "estimatedPlacesGained": 172,
+            "mostImproved": null
+          },
+          "EX": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2025-12-18",
+              "points": 518.9999999999998,
+              "charts": 1,
+              "rank": 232
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 1894,
+              "charts": 3,
+              "rank": 67
+            },
+            "current": {
+              "rank": 67,
+              "participants": 249,
+              "points": 1894,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2025-12-18",
+                "points": 518.9999999999998,
+                "charts": 1,
+                "rank": 232
+              },
+              {
+                "day": "2026-04-30",
+                "points": 1894,
+                "charts": 3,
+                "rank": 67
+              }
+            ],
+            "pointsGained": 1375.0000000000002,
+            "estimatedPlacesGained": 165,
+            "mostImproved": null
+          },
+          "HardEX": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2025-12-18",
+              "points": 346.80000000000007,
+              "charts": 1,
+              "rank": 229
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 1391.0000000000002,
+              "charts": 3,
+              "rank": 73
+            },
+            "current": {
+              "rank": 73,
+              "participants": 249,
+              "points": 1391,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2025-12-18",
+                "points": 346.80000000000007,
+                "charts": 1,
+                "rank": 229
+              },
+              {
+                "day": "2026-04-30",
+                "points": 1391.0000000000002,
+                "charts": 3,
+                "rank": 73
+              }
+            ],
+            "pointsGained": 1044.2000000000003,
+            "estimatedPlacesGained": 156,
+            "mostImproved": null
+          }
+        }
+      },
+      {
+        "key": "131-hard",
+        "packId": 131,
+        "name": "Everyone Ascended",
+        "difficulty": "Hard",
+        "availableCharts": 50,
+        "scoring": {
+          "ITG": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2026-04-30",
+              "points": 765.5000000000001,
+              "charts": 1,
+              "rank": 86
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 2124.5000000000005,
+              "charts": 3,
+              "rank": 48
+            },
+            "current": {
+              "rank": 48,
+              "participants": 102,
+              "points": 2124.5,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 2124.5000000000005,
+                "charts": 3,
+                "rank": 48
+              }
+            ],
+            "pointsGained": 1359.0000000000005,
+            "estimatedPlacesGained": 38,
+            "mostImproved": null
+          },
+          "EX": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2026-04-30",
+              "points": 515.5000000000001,
+              "charts": 1,
+              "rank": 90
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 1618.8000000000002,
+              "charts": 3,
+              "rank": 57
+            },
+            "current": {
+              "rank": 57,
+              "participants": 102,
+              "points": 1618.8,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 1618.8000000000002,
+                "charts": 3,
+                "rank": 57
+              }
+            ],
+            "pointsGained": 1103.3000000000002,
+            "estimatedPlacesGained": 33,
+            "mostImproved": null
+          },
+          "HardEX": {
+            "plays": 3,
+            "charts": 3,
+            "first": {
+              "day": "2026-04-30",
+              "points": 334.00000000000006,
+              "charts": 1,
+              "rank": 90
+            },
+            "end": {
+              "day": "2026-04-30",
+              "points": 1117.6,
+              "charts": 3,
+              "rank": 59
+            },
+            "current": {
+              "rank": 59,
+              "participants": 102,
+              "points": 1117.6,
+              "charts": 3,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 1117.6,
+                "charts": 3,
+                "rank": 59
+              }
+            ],
+            "pointsGained": 783.5999999999999,
+            "estimatedPlacesGained": 31,
+            "mostImproved": null
+          }
+        }
+      },
+      {
+        "key": "131-challenge",
+        "packId": 131,
+        "name": "Everyone Ascended",
+        "difficulty": "Expert",
+        "availableCharts": 51,
+        "scoring": {
+          "ITG": {
+            "plays": 4,
+            "charts": 2,
+            "first": {
+              "day": "2026-04-30",
+              "points": 915.0000000000006,
+              "charts": 1,
+              "rank": 157
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 1696.5000000000005,
+              "charts": 2,
+              "rank": 115
+            },
+            "current": {
+              "rank": 115,
+              "participants": 226,
+              "points": 1696.5,
+              "charts": 2,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 915.0000000000006,
+                "charts": 1,
+                "rank": 157
+              },
+              {
+                "day": "2026-11-04",
+                "points": 1696.5000000000005,
+                "charts": 2,
+                "rank": 115
+              }
+            ],
+            "pointsGained": 781.4999999999999,
+            "estimatedPlacesGained": 42,
+            "mostImproved": {
+              "id": 574575,
+              "day": "2026-11-04",
+              "title": "Do My Thing",
+              "artist": "KNSRK",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "c663d1fc786101b5",
+              "score": 97.63,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 90.82,
+              "points": 340.5000000000001
+            }
+          },
+          "EX": {
+            "plays": 4,
+            "charts": 2,
+            "first": {
+              "day": "2026-04-30",
+              "points": 730.5,
+              "charts": 1,
+              "rank": 166
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 1372,
+              "charts": 2,
+              "rank": 119
+            },
+            "current": {
+              "rank": 119,
+              "participants": 226,
+              "points": 1372,
+              "charts": 2,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 730.5,
+                "charts": 1,
+                "rank": 166
+              },
+              {
+                "day": "2026-11-04",
+                "points": 1338.0000000000002,
+                "charts": 2,
+                "rank": 120
+              },
+              {
+                "day": "2026-11-10",
+                "points": 1372,
+                "charts": 2,
+                "rank": 119
+              }
+            ],
+            "pointsGained": 641.5,
+            "estimatedPlacesGained": 47,
+            "mostImproved": {
+              "id": 574575,
+              "day": "2026-11-04",
+              "title": "Do My Thing",
+              "artist": "KNSRK",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "c663d1fc786101b5",
+              "score": 94.15,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 89.38,
+              "points": 219.90000000000032
+            }
+          },
+          "HardEX": {
+            "plays": 4,
+            "charts": 2,
+            "first": {
+              "day": "2026-04-30",
+              "points": 554.9999999999998,
+              "charts": 1,
+              "rank": 164
+            },
+            "end": {
+              "day": "2026-11-10",
+              "points": 997.4999999999995,
+              "charts": 2,
+              "rank": 118
+            },
+            "current": {
+              "rank": 118,
+              "participants": 226,
+              "points": 997.5,
+              "charts": 2,
+              "asOf": "2026-12-09T22:39:17.861Z"
+            },
+            "matchesSnapshot": true,
+            "history": [
+              {
+                "day": "2026-04-30",
+                "points": 554.9999999999998,
+                "charts": 1,
+                "rank": 164
+              },
+              {
+                "day": "2026-11-04",
+                "points": 943.5999999999999,
+                "charts": 2,
+                "rank": 120
+              },
+              {
+                "day": "2026-11-10",
+                "points": 997.4999999999995,
+                "charts": 2,
+                "rank": 118
+              }
+            ],
+            "pointsGained": 442.4999999999998,
+            "estimatedPlacesGained": 46,
+            "mostImproved": {
+              "id": 574575,
+              "day": "2026-11-04",
+              "title": "Do My Thing",
+              "artist": "KNSRK",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+              "meter": 9,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "c663d1fc786101b5",
+              "score": 89.43,
+              "rate": 1,
+              "grade": "Star",
+              "fromScore": 83.7,
+              "points": 114.60000000000008
+            }
+          }
+        }
+      }
+    ]
+  },
   "firstPlay": {
     "id": 44862,
     "day": "2025-12-18",

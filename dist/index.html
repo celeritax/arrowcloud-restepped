@@ -25,6 +25,7 @@
       <a href="#highlights">Highlights</a>
       <a href="#levels">Levels</a>
       <a href="#tech">Tech</a>
+      <a href="#packs">Packs</a>
     </nav>
     <button class="share-button" id="download" type="button" disabled><span aria-hidden="true" class="download-icon"></span> Save recap card</button>
   </header>
@@ -154,6 +155,27 @@
           <div class="tech-type-detail" id="tech-type-detail" aria-live="polite"></div>
         </div>
       </section>
+
+      <section id="packs" class="story-section" aria-labelledby="packs-title">
+        <div class="section-top">
+          <div><p class="eyebrow">PACK COMPETITION</p><h2 id="packs-title">Pack leaderboards</h2></div>
+          <div class="scoring" id="pack-scoring" role="group" aria-label="Pack scoring system">
+            <button type="button" aria-pressed="false" data-mode="ITG">ITG</button>
+            <button type="button" aria-pressed="true" data-mode="EX">EX</button>
+            <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
+          </div>
+        </div>
+        <div class="pack-highlights" id="pack-highlights"></div>
+        <div class="panel pack-browser" id="pack-browser">
+          <div class="pack-browser-top">
+            <div><h3>Progress by division</h3><p class="muted" id="pack-coverage"></p></div>
+            <label class="pack-picker" for="pack-division">Pack and difficulty
+              <select id="pack-division"></select>
+            </label>
+          </div>
+          <div id="pack-detail" aria-live="polite"></div>
+        </div>
+      </section>
     </div>
   </main>
   <footer class="footer frame">
@@ -166,6 +188,8 @@
       <p>Tech uses the badges on Arrow Cloud chart pages. Listed codes count with or without plus signs. Minus variants and other codes are excluded. Single and multi-tech use the number of distinct qualifying tags, and a multi-tech play counts toward each of its tags. No tech covers blank badges or explicit NoTech labels.</p>
       <p id="tech-coverage" hidden></p>
       <p>Tech improvement compares the first clear on a chart with a later best at 1× speed and all timing windows. Best scores use the highest passing percentage in the selected system.</p>
+      <p>Pack participation counts submissions with a score in the selected system on charts in official Medium, Hard, or Expert divisions. A chart can qualify for several divisions. Points track your best score per chart using Arrow Cloud’s curved points, up to 1,000 per chart.</p>
+      <p>Pack gains start at your opening pack points, or at your first scored entry if you joined during the recap. Published ranks show the dated Arrow Cloud snapshot. Estimated ranks compare your points at each checkpoint against the same published field and count opponents with strictly more points.</p>
     </details>
     <span>Independent recap · Data from <a href="https://arrowcloud.dance/">Arrow Cloud</a></span>
   </footer>
