@@ -8,6 +8,7 @@ const monthYear = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric'
 const dateWithYear = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const fullDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
 const percent = (value) => `${value.toFixed(2)}%`;
+const speed = ({ rate }) => rate ? `${rate}× speed` : null;
 const chartUrl = ({ hash }) => `https://arrowcloud.dance/chart/${encodeURIComponent(hash)}`;
 const playUrl = ({ id }) => `https://arrowcloud.dance/play/${id}`;
 const dateRange = [recap.startDay, recap.endDay].map((day) => dateWithYear.format(new Date(day))).join(' – ');
@@ -136,6 +137,11 @@ function highlightCard(label) {
   return card;
 }
 
+function revealLevel(hash) {
+  const toggle = document.getElementById(hash.slice(1))?.querySelector('.level-toggle[aria-expanded="false"]');
+  toggle?.click();
+}
+
 function renderHighlights(mode) {
   const { gain, hardest } = recap.highlights[mode];
   const progress = highlightCard('Biggest climb');
@@ -149,11 +155,14 @@ function renderHighlights(mode) {
   } else {
     progress.append(node('p', 'muted', 'No qualifying improvement in this scoring system.'));
   }
-  const peak = highlightCard('Highest-level clear');
+  const peak = highlightCard('Highest-level scored clear');
   if (hardest) {
-    peak.append(node('strong', 'highlight-number orange', `Level ${hardest.meter}`), node('h3', '', hardest.title),
+    const breakdown = link(`Level ${hardest.meter} breakdown`, `#level-${hardest.meter}`, 'level-jump');
+    breakdown.addEventListener('click', () => revealLevel(breakdown.hash));
+    peak.append(node('strong', 'highlight-number orange', `Level ${hardest.meter}`), node('h3', '', hardest.title ?? 'Untitled chart'),
       link(`${percent(hardest.score)} ${mode} · ${hardest.grade}`, playUrl(hardest), 'score-link'),
-      node('p', 'muted', `1× speed · ${shortDate.format(new Date(hardest.day))}`));
+      node('p', 'muted', [speed(hardest), dateWithYear.format(new Date(hardest.day))].filter(Boolean).join(' · ')),
+      breakdown);
   } else {
     peak.append(node('p', 'muted', 'No qualifying clear in this scoring system.'));
   }
@@ -167,6 +176,61 @@ for (const button of document.querySelectorAll('[data-mode]')) {
   });
 }
 renderHighlights('ITG');
+
+const defaultLevel = recap.highlights.ITG.hardest?.meter;
+for (const level of recap.levels) {
+  const id = `level-${level.meter ?? 'unrated'}`;
+  const label = level.meter == null ? 'Unrated' : `Level ${level.meter}`;
+  const row = node('tr', 'level-row');
+  row.id = id;
+  const heading = node('th');
+  heading.scope = 'row';
+  const toggle = node('button', 'level-toggle', label);
+  toggle.type = 'button';
+  toggle.setAttribute('aria-controls', `${id}-details`);
+  heading.append(toggle);
+  row.append(heading);
+  for (const value of [level.plays, level.charts, level.clears, level.stepsHit]) {
+    row.append(node('td', '', number.format(value)));
+  }
+
+  const details = node('tr', 'level-details');
+  details.id = `${id}-details`;
+  const cell = node('td');
+  cell.colSpan = 5;
+  const content = node('div', 'level-details-content');
+  const clears = level.clearedCharts === 1 ? '1 chart cleared' : `${number.format(level.clearedCharts)} charts cleared`;
+  content.append(node('h3', 'level-detail-title', clears));
+  if (level.topITG.length) {
+    content.append(node('p', 'muted', 'Top ITG clears by chart'));
+    const scores = node('ul', 'level-scores');
+    for (const play of level.topITG) {
+      const item = node('li');
+      const score = link('', playUrl(play), 'level-score');
+      score.append(node('strong', '', play.title ?? 'Untitled chart'),
+        node('span', 'level-score-value', percent(play.score)));
+      const meta = [chartMeta(play), speed(play), shortDate.format(new Date(play.day))].filter(Boolean);
+      score.append(node('small', 'muted', meta.join(' · ')));
+      item.append(score);
+      scores.append(item);
+    }
+    content.append(scores);
+  } else {
+    content.append(node('p', 'muted', 'No ITG clear scores recorded at this level.'));
+  }
+  cell.append(content);
+  details.append(cell);
+
+  const setExpanded = (expanded) => {
+    toggle.setAttribute('aria-expanded', String(expanded));
+    details.hidden = !expanded;
+  };
+  setExpanded(level.meter === defaultLevel);
+  toggle.addEventListener('click', () => setExpanded(details.hidden));
+  $('#level-rows').append(row, details);
+}
+window.addEventListener('hashchange', () => revealLevel(location.hash));
+revealLevel(location.hash);
 
 const first = recap.firstPlay;
 const milestones = [

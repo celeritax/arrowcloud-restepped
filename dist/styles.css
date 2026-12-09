@@ -153,11 +153,35 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .score-link { display: inline-block; font: 600 1rem var(--mono); text-decoration: underline; text-underline-offset: .22em; padding: .15rem 0; }
 .score-link:hover { color: var(--lime); }
 .highlight-card .muted { margin-top: .4rem; }
+.level-jump { display: inline-block; margin-top: .7rem; font-size: .875rem; color: var(--lime); text-decoration: underline; text-underline-offset: .2em; }
 .milestones { margin-top: .75rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .milestone { position: relative; border: 1px solid var(--line); min-height: 118px; padding: 1rem; overflow: hidden; }
 .milestone h3 { font: 700 1.75rem/1 var(--display); margin: .45rem 0 .3rem; overflow-wrap: anywhere; }
 .milestone h3 a:hover { color: var(--lime); }
 .milestone-trophy { float: right; width: 2.65rem; margin: .2rem 0 .2rem .4rem; }
+
+.level-table-panel { overflow-x: auto; }
+.level-table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.level-table thead { background: #2a2520; }
+.level-table th, .level-table td { text-align: right; padding: .65rem clamp(.45rem, 2.2vw, 1.65rem); }
+.level-table thead th { color: var(--muted); font: 600 .875rem/1.3 var(--mono); }
+.level-table th:first-child { text-align: left; }
+.level-row { border-top: 1px solid var(--line); scroll-margin-top: 1.25rem; }
+.level-row:has(.level-toggle[aria-expanded="true"]) { background: #2a2b1d; }
+.level-row td { font: 500 .95rem var(--mono); }
+.level-toggle { display: inline-flex; gap: .55rem; align-items: center; min-height: 28px; padding: .15rem 0; border: 0; background: transparent; color: var(--paper); font-weight: 700; white-space: nowrap; }
+.level-toggle::after { content: "+"; color: var(--orange); font: 600 1rem/1 var(--mono); }
+.level-toggle[aria-expanded="true"], .level-toggle:hover { color: var(--lime); }
+.level-toggle[aria-expanded="true"]::after { content: "−"; color: currentColor; }
+.level-details td { padding: .75rem clamp(.6rem, 2.2vw, 1.65rem) 1rem; text-align: left; background: #1a1b14; }
+.level-detail-title { font: 800 1.75rem/1.1 var(--display); margin-bottom: .2rem; }
+.level-details .muted { font-size: .875rem; }
+.level-scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .5rem; margin: .75rem 0 0; list-style: none; padding: 0; }
+.level-score { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .25rem .55rem; height: 100%; padding: .65rem .75rem; background: var(--panel); border: 1px solid var(--line); }
+.level-score:hover { border-color: var(--orange); }
+.level-score strong { overflow-wrap: anywhere; }
+.level-score small { grid-column: 1 / -1; }
+.level-score-value { color: var(--lime); font: 600 .875rem var(--mono); }
 
 .footer { margin-top: 4rem; padding: 1.3rem 0 2.5rem; border-top: 1px solid var(--line); display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
 .footer details { max-width: 48rem; }

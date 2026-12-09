@@ -12,6 +12,8 @@ const dayOf = (date) => localDay.format(new Date(date));
 const inPeriod = (day) => day >= startDay && day < endDay;
 const modeNames = ['ITG', 'EX', 'HardEX'];
 const api = 'https://api.arrowcloud.dance';
+const validRate = (rate) => Number(rate) > 0 && Number.isFinite(Number(rate));
+const isScoredClear = (score) => score?.grade && score.grade !== 'F' && Number.isFinite(score.score);
 
 async function getPlayerData(path, params) {
   const url = new URL(`/user/${playerId}${path}`, api);
@@ -34,10 +36,16 @@ const page = (number) => getPlayerData('', {
 
 function compact(play) {
   const { chart, playId, createdAt, disabledWindows } = play;
+  // Legacy scores may only carry the play speed on a rate-eligible leaderboard entry.
+  const recordedRate = [play.musicRate, ...play.leaderboards.map(({ data }) => data?.musicRate)].find(validRate);
   const scores = Object.fromEntries(play.leaderboards
     .filter((entry) => modeNames.includes(entry.leaderboard) && entry.data?.score != null && entry.data.score !== '')
     .map(({ leaderboard, data }) => [
-      leaderboard, { score: Number(data.score), rate: Number(data.musicRate), grade: data.grade },
+      leaderboard, {
+        score: Number(data.score),
+        rate: validRate(data.musicRate) ? Number(data.musicRate) : recordedRate != null ? Number(recordedRate) : null,
+        grade: data.grade,
+      },
     ]));
   const judgments = play.leaderboards.find(({ leaderboard }) => leaderboard === 'ITG')?.data?.judgments ?? {};
   const stepsHit = Object.entries(judgments).reduce((sum, [name, count]) =>
@@ -128,8 +136,9 @@ for (const day of dayCounts.keys()) {
 
 const highlights = {};
 for (const mode of modeNames) {
-  const comparable = plays.filter((play) => play.title && play.scores[mode]?.rate === 1 &&
-    play.disabledWindows === 'None' && play.scores[mode].grade !== 'F' && Number.isFinite(play.scores[mode].score));
+  const clears = plays.filter((play) => isScoredClear(play.scores[mode]));
+  const comparable = clears.filter((play) => play.title && play.scores[mode].rate === 1 &&
+    play.disabledWindows === 'None');
   const byChart = new Map();
   for (const play of comparable) {
     if (!byChart.has(play.hash)) byChart.set(play.hash, []);
@@ -144,17 +153,45 @@ for (const mode of modeNames) {
       count: attempts.length,
     };
   }).filter(({ gain }) => gain > 0).sort((a, b) => b.gain - a.gain || b.best.score - a.best.score);
-  const hardest = comparable.filter(({ meter }) => meter !== null)
+  const hardest = clears.filter(({ meter }) => meter !== null)
     .sort((a, b) => b.meter - a.meter || b.scores[mode].score - a.scores[mode].score)[0];
   highlights[mode] = { gain: gains[0] ?? null, hardest: hardest ? scoreCard(hardest, mode) : null };
 }
+
+const byLevel = new Map();
+for (const play of plays) {
+  if (!byLevel.has(play.meter)) byLevel.set(play.meter, []);
+  byLevel.get(play.meter).push(play);
+}
+const levels = Array.from(byLevel, ([meter, attempts]) => {
+  const clears = attempts.filter((play) => modeNames.some((mode) => isScoredClear(play.scores[mode])));
+  const rankedITG = clears.filter((play) => isScoredClear(play.scores.ITG))
+    .sort((a, b) => b.scores.ITG.score - a.scores.ITG.score);
+  const topITG = [];
+  const seenCharts = new Set();
+  for (const play of rankedITG) {
+    if (seenCharts.has(play.hash)) continue;
+    seenCharts.add(play.hash);
+    topITG.push(scoreCard(play, 'ITG'));
+    if (topITG.length === 5) break;
+  }
+  return {
+    meter,
+    plays: attempts.length,
+    charts: new Set(attempts.map(({ hash }) => hash)).size,
+    clears: clears.length,
+    clearedCharts: new Set(clears.map(({ hash }) => hash)).size,
+    stepsHit: attempts.reduce((sum, play) => sum + play.stepsHit, 0),
+    topITG,
+  };
+}).sort((a, b) => (b.meter ?? -Infinity) - (a.meter ?? -Infinity));
 
 const recap = {
   startDay, endDay, timeZone,
   player: { alias: user.alias, id: playerId, image: user.profileImageUrl },
   totalPlays: plays.length, stepsHit: plays.reduce((sum, { stepsHit }) => sum + stepsHit, 0), charts: chartCounts.size,
   quads: quads.filter(({ achievedAt }) => inPeriod(dayOf(achievedAt))).length, activeDays: dayCounts.size,
-  months, busiestDay, busiestDayCount, streak, favorites, highlights,
+  months, busiestDay, busiestDayCount, streak, favorites, highlights, levels,
   firstPlay: scoreCard(plays[0], 'ITG'),
   trophies: user.trophies.filter(({ createdAt }) => inPeriod(dayOf(createdAt)))
     .map(({ name, description, imageUrl, createdAt }) => ({ name, description, imageUrl, day: dayOf(createdAt) })),

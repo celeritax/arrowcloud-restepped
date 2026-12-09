@@ -23,6 +23,7 @@
       <a href="#activity">Activity</a>
       <a href="#favorites">Top charts</a>
       <a href="#highlights">Highlights</a>
+      <a href="#levels">Levels</a>
     </nav>
     <button class="share-button" id="download" type="button" disabled><span aria-hidden="true" class="download-icon"></span> Save recap card</button>
   </header>
@@ -99,6 +100,26 @@
         <div class="highlights-grid" id="highlight-cards" aria-live="polite"></div>
         <div class="milestones" id="milestones"></div>
       </section>
+
+      <section id="levels" class="story-section" aria-labelledby="levels-title">
+        <div class="section-top">
+          <div><p class="eyebrow">DIFFICULTY</p><h2 id="levels-title">By difficulty level</h2></div>
+        </div>
+        <div class="panel level-table-panel">
+          <table class="level-table" aria-labelledby="levels-title">
+            <thead>
+              <tr>
+                <th scope="col">Level</th>
+                <th scope="col">Plays</th>
+                <th scope="col">Charts</th>
+                <th scope="col">Scored clears</th>
+                <th scope="col">Steps hit</th>
+              </tr>
+            </thead>
+            <tbody id="level-rows"></tbody>
+          </table>
+        </div>
+      </section>
     </div>
   </main>
   <footer class="footer frame">
@@ -106,7 +127,8 @@
       <summary>How the recap was calculated</summary>
       <p id="reporting-window"></p>
       <p>The recap uses public Arrow Cloud score submissions and counts Quads by the date they were first earned. The top charts rank known charts by submission count, including repeat plays and failed attempts.</p>
-      <p>The biggest climb compares the first clear in the reporting window with a later best on charts with at least five eligible clears. The highest-level clear breaks ties by score. Both use 1× speed, all timing windows, and the selected scoring system.</p>
+      <p>The biggest climb compares the first clear in the reporting window with a later best on charts with at least five eligible clears at 1× speed and all timing windows. The highest-level scored clear includes any recorded speed and breaks level ties by score in the selected system.</p>
+      <p>Difficulty totals group submissions by the chart’s level across play styles. Scored clears count each submission with a passing ITG, EX, or HardEX grade once. Steps hit come from recorded ITG judgments.</p>
     </details>
     <span>Independent recap · Data from <a href="https://arrowcloud.dance/">Arrow Cloud</a></span>
   </footer>
