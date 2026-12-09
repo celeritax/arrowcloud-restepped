@@ -1,47 +1,14 @@
 import recap from './data.js';
+import { $, bindScoringControls, chartMeta, chartUrl, defaultMode, image, link, node, number, percent, playUrl, speed } from './recap-ui.js';
+import { renderTechSection } from './tech.js';
 
-const $ = (selector) => document.querySelector(selector);
-const number = new Intl.NumberFormat('en-US');
 const shortDate = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC' });
 const monthYear = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const dateWithYear = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const fullDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
-const percent = (value) => `${value.toFixed(2)}%`;
-const speed = ({ rate }) => rate ? `${rate}× speed` : null;
-const chartUrl = ({ hash }) => `https://arrowcloud.dance/chart/${encodeURIComponent(hash)}`;
-const playUrl = ({ id }) => `https://arrowcloud.dance/play/${id}`;
 const dateRange = [recap.startDay, recap.endDay].map((day) => dateWithYear.format(new Date(day))).join(' – ');
-const defaultMode = 'EX';
 const visibleLevels = recap.levels.filter(({ stepsHit }) => stepsHit > 0);
-
-function node(tag, className = '', value) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (value !== undefined) element.textContent = value;
-  return element;
-}
-
-function link(text, href, className) {
-  const anchor = node('a', className, text);
-  anchor.href = href;
-  return anchor;
-}
-
-function image(source, className) {
-  const img = node('img', className);
-  img.src = source;
-  img.alt = '';
-  img.loading = 'lazy';
-  img.addEventListener('error', () => img.remove(), { once: true });
-  return img;
-}
-
-function chartMeta(chart) {
-  const style = chart.style === 'dance-double' ? 'Double' : chart.style === 'dance-single' ? 'Single' : null;
-  const level = chart.meter ? [style, chart.meter].filter(Boolean).join(' ') : null;
-  return [chart.artist, level].filter(Boolean).join(' · ');
-}
 
 $('#alias').textContent = recap.player.alias;
 if (recap.player.image) $('#player-avatar').append(image(recap.player.image));
@@ -174,20 +141,6 @@ function renderHighlights(mode) {
   $('#highlight-cards').replaceChildren(progress, peak);
 }
 
-function bindScoringControls(selector, render) {
-  const buttons = $(selector).querySelectorAll('[data-mode]');
-  function select(mode) {
-    for (const button of buttons) {
-      button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
-    }
-    render(mode);
-  }
-  for (const button of buttons) {
-    button.addEventListener('click', () => select(button.dataset.mode));
-  }
-  select(defaultMode);
-}
-
 bindScoringControls('#highlight-scoring', renderHighlights);
 
 function renderLevelDetails(content, mode, { clearedCharts, topClears }) {
@@ -255,6 +208,7 @@ bindScoringControls('#level-scoring', (mode) => {
 });
 window.addEventListener('hashchange', () => revealLevel(location.hash));
 revealLevel(location.hash);
+renderTechSection(recap.tech);
 
 const first = recap.firstPlay;
 const milestones = [
