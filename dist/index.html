@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141311">
-  <meta name="description" content="Celeritax’s year on Arrow Cloud from 9 December 2025 to 9 December 2026. Revisit the plays, favorite charts, and breakthrough scores.">
-  <title>ArrowCloud Wrapped 2026 · Celeritax</title>
+  <meta name="description" content="Explore an Arrow Cloud player’s year from 9 December 2025 to 9 December 2026.">
+  <title>ArrowCloud Wrapped 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,7 +29,23 @@
     </nav>
     <button class="share-button" id="download" type="button" disabled><span aria-hidden="true" class="download-icon"></span> Save recap card</button>
   </header>
-  <main class="frame" id="top">
+  <div class="frame player-search-row">
+    <form class="player-search" id="player-search" role="search" aria-label="Find a player">
+      <label class="sr-only" for="player-query">Search Arrow Cloud players</label>
+      <div class="player-search-field">
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="player-query" type="search" role="combobox" autocomplete="off" autocapitalize="off" spellcheck="false"
+          placeholder="Search Arrow Cloud players" aria-autocomplete="list" aria-expanded="false" aria-controls="player-results">
+      </div>
+      <div class="player-matches" id="player-matches" hidden>
+        <p id="player-search-message" class="player-search-message" hidden></p>
+        <ul id="player-results" role="listbox" aria-label="Matching players"></ul>
+      </div>
+      <span class="sr-only" id="player-search-announcement" role="status"></span>
+    </form>
+  </div>
+  <div class="frame" id="player-load" hidden></div>
+  <main class="frame" id="top" hidden>
     <section class="hero" aria-labelledby="main-title">
       <div class="hero-copy">
         <p class="eyebrow hero-label"><span></span> 2026 YEAR IN REVIEW</p>
@@ -48,9 +64,9 @@
         <span class="art-cross cross-bottom">+</span>
         <div class="lanes"><i class="arrow"></i><i class="arrow"></i><i class="arrow"></i><i class="arrow"></i></div>
       </div>
-      <a class="player" id="player-link" href="https://arrowcloud.dance/user/63d99d5c-2ea2-4c15-bfef-67f224c7f3d5">
-        <span class="player-avatar" id="player-avatar" aria-hidden="true">C</span>
-        <span><strong id="alias">Celeritax</strong><small>Arrow Cloud profile</small></span>
+      <a class="player" id="player-link">
+        <span class="player-avatar" id="player-avatar" aria-hidden="true"></span>
+        <span><strong id="alias"></strong><small>Arrow Cloud profile</small></span>
       </a>
     </section>
 
@@ -137,22 +153,25 @@
             <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
           </div>
         </div>
-        <div class="tech-spotlight">
-          <article class="panel tech-feature" id="tech-leader"></article>
-          <article class="panel tech-feature" id="tech-improvement" aria-live="polite"></article>
-        </div>
-        <div class="tech-subsection">
-          <h3 class="tech-subtitle">Most played charts</h3>
-          <div class="tech-categories" id="tech-categories"></div>
-        </div>
-        <div class="tech-multi">
-          <article class="panel tech-card" id="tech-combination"></article>
-          <article class="panel tech-card" id="tech-multi-score" aria-live="polite"></article>
-        </div>
-        <div class="panel tech-breakdown">
-          <h3 class="tech-subtitle">Browse by tech type</h3>
-          <div class="tech-types" id="tech-types" role="group" aria-label="Tech type"></div>
-          <div class="tech-type-detail" id="tech-type-detail" aria-live="polite"></div>
+        <div id="tech-load" hidden></div>
+        <div id="tech-content">
+          <div class="tech-spotlight">
+            <article class="panel tech-feature" id="tech-leader"></article>
+            <article class="panel tech-feature" id="tech-improvement" aria-live="polite"></article>
+          </div>
+          <div class="tech-subsection">
+            <h3 class="tech-subtitle">Most played charts</h3>
+            <div class="tech-categories" id="tech-categories"></div>
+          </div>
+          <div class="tech-multi">
+            <article class="panel tech-card" id="tech-combination"></article>
+            <article class="panel tech-card" id="tech-multi-score" aria-live="polite"></article>
+          </div>
+          <div class="panel tech-breakdown">
+            <h3 class="tech-subtitle">Browse by tech type</h3>
+            <div class="tech-types" id="tech-types" role="group" aria-label="Tech type"></div>
+            <div class="tech-type-detail" id="tech-type-detail" aria-live="polite"></div>
+          </div>
         </div>
       </section>
 
@@ -165,20 +184,23 @@
             <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
           </div>
         </div>
-        <div class="pack-highlights" id="pack-highlights"></div>
-        <div class="panel pack-browser" id="pack-browser">
-          <div class="pack-browser-top">
-            <div><h3>Progress by division</h3><p class="muted" id="pack-coverage"></p></div>
-            <label class="pack-picker" for="pack-division">Pack and difficulty
-              <select id="pack-division"></select>
-            </label>
+        <div id="pack-load" hidden></div>
+        <div id="pack-content">
+          <div class="pack-highlights" id="pack-highlights"></div>
+          <div class="panel pack-browser" id="pack-browser">
+            <div class="pack-browser-top">
+              <div><h3>Progress by division</h3><p class="muted" id="pack-coverage"></p></div>
+              <label class="pack-picker" for="pack-division">Pack and difficulty
+                <select id="pack-division"></select>
+              </label>
+            </div>
+            <div id="pack-detail" aria-live="polite"></div>
           </div>
-          <div id="pack-detail" aria-live="polite"></div>
         </div>
       </section>
     </div>
   </main>
-  <footer class="footer frame">
+  <footer class="footer frame" hidden>
     <details>
       <summary>How the recap was calculated</summary>
       <p id="reporting-window"></p>

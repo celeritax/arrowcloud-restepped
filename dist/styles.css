@@ -17,6 +17,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; cursor: pointer; }
 button:disabled { cursor: wait; opacity: .7; }
@@ -38,6 +40,25 @@ img { display: block; max-width: 100%; }
 .share-button, .start-button { min-height: 43px; display: inline-flex; gap: .55rem; justify-content: center; align-items: center; padding: .68rem .95rem; font-weight: 700; font-size: .875rem; border-radius: 4px; white-space: nowrap; }
 .share-button { border: 1px solid #554b41; color: var(--paper); background: transparent; }
 .share-button:hover { background: #28231e; border-color: var(--muted); }
+.player-search-row { padding-bottom: .85rem; }
+.player-search { position: relative; z-index: 3; width: min(100%, 27rem); }
+.player-search-field { position: relative; display: flex; align-items: center; }
+.player-search-field input { width: 100%; min-height: 43px; padding: .6rem .8rem .6rem 2.45rem; border: 1px solid #554b41; border-radius: 4px; background: var(--panel); color: var(--paper); font: inherit; }
+.player-search-field input::placeholder { color: var(--muted); opacity: 1; }
+.search-icon { position: absolute; z-index: 1; left: .85rem; width: .82rem; height: .82rem; border: 1.6px solid var(--orange); border-radius: 50%; pointer-events: none; }
+.search-icon::after { content: ""; position: absolute; top: .56rem; left: .61rem; width: .38rem; height: 1.6px; background: var(--orange); transform: rotate(45deg); transform-origin: left center; }
+.player-matches { position: absolute; inset: calc(100% + .35rem) 0 auto; border: 1px solid #554b41; border-radius: 4px; background: var(--panel); box-shadow: 0 10px 24px #0008; }
+.player-matches ul { list-style: none; padding: .25rem; margin: 0; }
+.player-matches ul:empty { padding: 0; }
+.player-match { display: flex; align-items: center; gap: .65rem; min-height: 43px; padding: .38rem .55rem; border-radius: 3px; cursor: pointer; }
+.player-match[aria-selected="true"], .player-match:hover { background: #333821; color: var(--lime); }
+.match-avatar { position: relative; display: grid; place-items: center; flex: 0 0 1.85rem; width: 1.85rem; height: 1.85rem; overflow: hidden; border-radius: 50%; background: #534033; color: var(--paper); font-size: .8rem; font-weight: 800; }
+.match-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.match-name { overflow-wrap: anywhere; }
+.player-search-message { padding: .75rem .85rem; color: var(--muted); }
+.recap-load { padding: clamp(1rem, 3vw, 1.6rem); }
+.recap-load .share-button { margin-top: .75rem; }
+.player-load { min-height: 9rem; }
 .download-icon { position: relative; width: .9rem; height: .68rem; border: 1.5px solid currentColor; border-top: 0; margin-top: .13rem; }
 .download-icon::after { content: ""; position: absolute; width: 2px; height: .68rem; background: currentColor; top: -.35rem; left: calc(50% - 1px); }
 

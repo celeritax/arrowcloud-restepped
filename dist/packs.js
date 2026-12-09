@@ -207,7 +207,8 @@ export function renderPackSection({ boards }) {
     const active = boards.filter((board) => board.scoring[mode]).sort((a, b) =>
       b.scoring[mode].plays - a.scoring[mode].plays || a.name.localeCompare(b.name));
     renderHighlights(active, mode);
-    $('#pack-coverage').textContent = `${active.length} divisions across ${new Set(active.map(({ packId }) => packId)).size} leaderboard packs`;
+    const packCount = new Set(active.map(({ packId }) => packId)).size;
+    $('#pack-coverage').textContent = `${active.length} ${active.length === 1 ? 'division' : 'divisions'} across ${packCount} leaderboard ${packCount === 1 ? 'pack' : 'packs'}`;
     select.replaceChildren(...active.map((board) => {
       const option = node('option', '', divisionTitle(board));
       option.value = board.key;
