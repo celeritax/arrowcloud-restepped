@@ -1,25 +1,25 @@
 import { writeFile } from 'node:fs/promises';
 import { setTimeout as delay } from 'node:timers/promises';
 
-const year = 2026;
+const startDay = '2025-12-09';
+const endDay = '2026-12-09';
 const timeZone = 'Europe/Stockholm';
 const playerId = '63d99d5c-2ea2-4c15-bfef-67f224c7f3d5';
 const localDay = new Intl.DateTimeFormat('sv-SE', {
   year: 'numeric', month: '2-digit', day: '2-digit', timeZone,
 });
 const dayOf = (date) => localDay.format(new Date(date));
+const inPeriod = (day) => day >= startDay && day < endDay;
 const modeNames = ['ITG', 'EX', 'HardEX'];
 const api = 'https://api.arrowcloud.dance';
 
-async function page(number) {
-  const url = new URL(`/user/${playerId}`, api);
-  url.search = new URLSearchParams({
-    page: number, limit: 100, includeUnknown: true, orderBy: 'date', orderDirection: 'desc',
-  });
+async function getPlayerData(path, params) {
+  const url = new URL(`/user/${playerId}${path}`, api);
+  url.search = new URLSearchParams({ limit: 100, ...params });
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(25000) });
-      if (!response.ok) throw new Error(`Arrow Cloud returned HTTP ${response.status} for page ${number}`);
+      if (!response.ok) throw new Error(`Arrow Cloud returned HTTP ${response.status} for ${url.pathname}, page ${params.page}`);
       return await response.json();
     } catch (error) {
       if (attempt === 2) throw error;
@@ -28,6 +28,10 @@ async function page(number) {
   }
 }
 
+const page = (number) => getPlayerData('', {
+  page: number, includeUnknown: true, orderBy: 'date', orderDirection: 'desc',
+});
+
 function compact(play) {
   const { chart, playId, createdAt, disabledWindows } = play;
   const scores = Object.fromEntries(play.leaderboards
@@ -35,8 +39,11 @@ function compact(play) {
     .map(({ leaderboard, data }) => [
       leaderboard, { score: Number(data.score), rate: Number(data.musicRate), grade: data.grade },
     ]));
+  const judgments = play.leaderboards.find(({ leaderboard }) => leaderboard === 'ITG')?.data?.judgments ?? {};
+  const stepsHit = Object.entries(judgments).reduce((sum, [name, count]) =>
+    name !== 'Miss' && typeof count === 'number' ? sum + count : sum, 0);
   return {
-    id: playId, time: createdAt, day: dayOf(createdAt), scores, disabledWindows,
+    id: playId, time: createdAt, day: dayOf(createdAt), scores, disabledWindows, stepsHit,
     hash: chart.hash, title: chart.title || null, artist: chart.artist || null,
     banner: chart.mdBannerUrl || chart.smBannerUrl || chart.bannerUrl || null,
     meter: chart.meter || null, style: chart.stepsType || null, difficulty: chart.difficulty || null,
@@ -57,9 +64,11 @@ function scoreCard(play, mode) {
   return { id, day, title, artist, banner, meter, style, difficulty, hash, ...play.scores[mode] };
 }
 
-const first = await page(1);
+const quadPage = (number) => getPlayerData('/perfect-scores', { type: 'quads', page: number });
+const [first, firstQuads] = await Promise.all([page(1), quadPage(1)]);
 const { user, recentPlaysMeta, asOf } = first;
 if (!asOf || user.id !== playerId) throw new Error('Unexpected profile response');
+if (dayOf(asOf) < endDay) throw new Error('The one-year reporting window is still in progress.');
 const all = user.recentPlays.map(compact);
 for (let offset = 2; offset <= recentPlaysMeta.totalPages; offset += 4) {
   const pages = Array.from({ length: Math.min(4, recentPlaysMeta.totalPages - offset + 1) },
@@ -75,17 +84,29 @@ if (new Set(all.map(({ id }) => id)).size !== recentPlaysMeta.total || all.lengt
   throw new Error('The score history contains missing or duplicated records. Run the snapshot again.');
 }
 
-const plays = all.filter((play) => play.day.startsWith(`${year}-`) && Date.parse(play.time) <= Date.parse(asOf));
+const plays = all.filter(({ day }) => inPeriod(day));
 plays.sort((a, b) => Date.parse(a.time) - Date.parse(b.time) || a.id - b.id);
-const official = user.stats.years[String(year)];
-if (!official || !plays.length || official.totalPlays !== plays.length) {
-  throw new Error('The downloaded plays do not match the profile’s published year total.');
+if (!plays.length) throw new Error('No plays found in the reporting window.');
+
+const quads = [...firstQuads.items];
+for (let offset = 2; offset <= firstQuads.meta.totalPages; offset++) {
+  quads.push(...(await quadPage(offset)).items);
+}
+if (new Set(quads.map(({ chartHash }) => chartHash)).size !== firstQuads.meta.total ||
+  quads.length !== firstQuads.meta.total) {
+  throw new Error('Arrow Cloud returned incomplete or duplicate Quad records.');
 }
 
 const chartCounts = countBy(plays, ({ hash }) => hash);
 const dayCounts = countBy(plays, ({ day }) => day);
 const monthCounts = countBy(plays, ({ day }) => day.slice(0, 7));
-const months = Array.from({ length: 12 }, (_, index) => monthCounts.get(`${year}-${String(index + 1).padStart(2, '0')}`) ?? 0);
+const monthCursor = new Date(`${startDay.slice(0, 7)}-01T00:00:00Z`);
+const months = [];
+while (monthCursor.toISOString().slice(0, 10) < endDay) {
+  const month = monthCursor.toISOString().slice(0, 7);
+  months.push({ month, count: monthCounts.get(month) ?? 0 });
+  monthCursor.setUTCMonth(monthCursor.getUTCMonth() + 1);
+}
 const [busiestDay, busiestDayCount] = [...dayCounts].sort((a, b) => b[1] - a[1])[0];
 const namedCharts = new Map(plays.filter((play) => play.title).map((play) => [play.hash, play]));
 const favorites = [...chartCounts].filter(([hash]) => namedCharts.has(hash))
@@ -129,14 +150,17 @@ for (const mode of modeNames) {
 }
 
 const recap = {
-  year, asOf, through: dayOf(asOf), timeZone,
+  startDay, endDay, timeZone,
   player: { alias: user.alias, id: playerId, image: user.profileImageUrl },
-  totalPlays: plays.length, stepsHit: official.stepsHit, charts: official.chartsPlayed,
-  quads: official.quads, activeDays: dayCounts.size,
+  totalPlays: plays.length, stepsHit: plays.reduce((sum, { stepsHit }) => sum + stepsHit, 0), charts: chartCounts.size,
+  quads: quads.filter(({ achievedAt }) => inPeriod(dayOf(achievedAt))).length, activeDays: dayCounts.size,
   months, busiestDay, busiestDayCount, streak, favorites, highlights,
   firstPlay: scoreCard(plays[0], 'ITG'),
-  trophies: user.trophies.filter(({ createdAt }) => dayOf(createdAt).startsWith(`${year}-`))
+  trophies: user.trophies.filter(({ createdAt }) => inPeriod(dayOf(createdAt)))
     .map(({ name, description, imageUrl, createdAt }) => ({ name, description, imageUrl, day: dayOf(createdAt) })),
 };
 await writeFile(new URL('../dist/data.js', import.meta.url), `export default ${JSON.stringify(recap, null, 2)};\n`);
-console.log(`${recap.player.alias}: ${recap.totalPlays} plays, ${recap.charts} charts, ${recap.stepsHit} steps. ${recap.activeDays} active days. Snapshot through ${recap.through}.`);
+console.log(`${recap.player.alias}: ${recap.totalPlays} plays, ${recap.charts} charts, ${recap.stepsHit} steps, ${recap.quads} Quads on ${recap.activeDays} active days, ${startDay} to ${endDay}.`);
+if (all.length === plays.length) {
+  console.log(`Profile totals: ${user.stats.totalPlays} plays, ${user.stats.chartsPlayed} charts, ${user.stats.stepsHit} steps, ${user.stats.quads} Quads.`);
+}

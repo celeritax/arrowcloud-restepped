@@ -1,31 +1,70 @@
 export default {
-  "year": 2026,
-  "asOf": "2026-12-09T21:13:55.269Z",
-  "through": "2026-12-09",
+  "startDay": "2025-12-09",
+  "endDay": "2026-12-09",
   "timeZone": "Europe/Stockholm",
   "player": {
     "alias": "Celeritax",
     "id": "63d99d5c-2ea2-4c15-bfef-67f224c7f3d5",
     "image": "https://assets.arrowcloud.dance/profile-images/63d99d5c-2ea2-4c15-bfef-67f224c7f3d5/1788562500290_SMXfun-small.jpg"
   },
-  "totalPlays": 3117,
-  "stepsHit": 891269,
-  "charts": 871,
+  "totalPlays": 3144,
+  "stepsHit": 900093,
+  "charts": 884,
   "quads": 13,
-  "activeDays": 70,
+  "activeDays": 71,
   "months": [
-    0,
-    58,
-    128,
-    198,
-    287,
-    279,
-    141,
-    209,
-    561,
-    470,
-    628,
-    158
+    {
+      "month": "2025-12",
+      "count": 27
+    },
+    {
+      "month": "2026-01",
+      "count": 0
+    },
+    {
+      "month": "2026-02",
+      "count": 58
+    },
+    {
+      "month": "2026-03",
+      "count": 128
+    },
+    {
+      "month": "2026-04",
+      "count": 198
+    },
+    {
+      "month": "2026-05",
+      "count": 287
+    },
+    {
+      "month": "2026-06",
+      "count": 279
+    },
+    {
+      "month": "2026-07",
+      "count": 141
+    },
+    {
+      "month": "2026-08",
+      "count": 209
+    },
+    {
+      "month": "2026-09",
+      "count": 561
+    },
+    {
+      "month": "2026-10",
+      "count": 470
+    },
+    {
+      "month": "2026-11",
+      "count": 628
+    },
+    {
+      "month": "2026-12",
+      "count": 158
+    }
   ],
   "busiestDay": "2026-11-12",
   "busiestDayCount": 94,
@@ -252,15 +291,18 @@ export default {
     }
   },
   "firstPlay": {
-    "id": 121817,
-    "day": "2026-02-07",
-    "title": "Disco Pop",
-    "artist": "Max Styler",
-    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/disco_pop/banner_md.jpeg",
+    "id": 44862,
+    "day": "2025-12-18",
+    "title": "Mon Chéri",
+    "artist": "FORTELLA, anais",
+    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/mon_cheri/banner.png",
     "meter": 7,
     "style": "dance-single",
-    "difficulty": "hard",
-    "hash": "05cc04f8e57e7dac"
+    "difficulty": "medium",
+    "hash": "5b5b204347108eb7",
+    "score": 96.2,
+    "rate": null,
+    "grade": "Star"
   },
   "trophies": [
     {

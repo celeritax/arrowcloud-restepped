@@ -101,7 +101,7 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .chart-top { display: flex; justify-content: space-between; gap: .8rem; align-items: center; }
 .chart-top h3 { font-weight: 700; font-size: 1.08rem; }
 #month-detail { font: 500 .875rem var(--mono); color: var(--lime); text-align: right; }
-.bars { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(.1rem, 1.1vw, .75rem); margin-top: 1.5rem; }
+.bars { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: clamp(.1rem, 1.1vw, .75rem); margin-top: 1.5rem; }
 .bar-button { display: flex; flex-direction: column; min-width: 0; gap: .55rem; border: 0; padding: 0; background: transparent; color: var(--muted); }
 .bar-track { display: flex; width: 100%; height: clamp(100px, 16vw, 192px); align-items: end; background: repeating-linear-gradient(0deg, #403a34 0 1px, transparent 1px 25%); }
 .bar-fill { width: 100%; height: var(--bar-height); min-height: 2px; background: #96533c; border-radius: 2px 2px 0 0; transition: background .16s; }
@@ -109,6 +109,7 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .bar-button[aria-pressed="true"] { color: var(--lime); }
 .bar-button[aria-pressed="true"] .bar-fill { background: var(--lime); }
 .month-label { width: 100%; font: 500 .75rem var(--mono); text-align: center; }
+.month-year { display: block; font-size: inherit; margin-top: .15rem; }
 .activity-facts { padding: clamp(1rem, 2.7vw, 1.7rem); display: grid; align-content: center; }
 .activity-record + .activity-record { border-top: 1px solid var(--line); margin-top: 1.15rem; padding-top: 1.15rem; }
 .activity-record .eyebrow { color: var(--orange); }

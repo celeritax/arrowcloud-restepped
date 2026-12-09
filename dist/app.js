@@ -4,11 +4,13 @@ const $ = (selector) => document.querySelector(selector);
 const number = new Intl.NumberFormat('en-US');
 const shortDate = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC' });
+const monthYear = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const dateWithYear = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const fullDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
 const percent = (value) => `${value.toFixed(2)}%`;
 const chartUrl = ({ hash }) => `https://arrowcloud.dance/chart/${encodeURIComponent(hash)}`;
 const playUrl = ({ id }) => `https://arrowcloud.dance/play/${id}`;
-const monthDate = (index) => new Date(Date.UTC(recap.year, index, 1));
+const dateRange = [recap.startDay, recap.endDay].map((day) => dateWithYear.format(new Date(day))).join(' – ');
 
 function node(tag, className = '', value) {
   const element = document.createElement(tag);
@@ -40,11 +42,13 @@ function chartMeta(chart) {
 
 $('#alias').textContent = recap.player.alias;
 if (recap.player.image) $('#player-avatar').append(image(recap.player.image));
-$('#date-range').textContent = `1 JAN – ${shortDate.format(new Date(recap.through)).toUpperCase()} ${recap.year}`;
+$('#date-range').textContent = dateRange.toUpperCase();
+$('#reporting-window').textContent =
+  `The window starts at midnight on ${fullDate.format(new Date(recap.startDay))} and ends at midnight on ${fullDate.format(new Date(recap.endDay))}, Stockholm time.`;
 
 const totals = [
   ['Plays logged', recap.totalPlays, 'Every submitted attempt'],
-  ['Steps hit', recap.stepsHit, 'Arrow Cloud annual total'],
+  ['Steps hit', recap.stepsHit, 'From recorded ITG judgments'],
   ['Unique charts', recap.charts, 'Across all difficulty levels'],
   ['Active days', recap.activeDays, 'With a score submission'],
 ];
@@ -55,18 +59,22 @@ for (const [label, value, description] of totals) {
   $('#totals').append(card);
 }
 
-const busiestMonth = Math.max(...recap.months);
-const bars = recap.months.map((count, index) => {
-  const date = monthDate(index);
+const busiestMonth = Math.max(...recap.months.map(({ count }) => count));
+const bars = recap.months.map(({ month, count }, index) => {
+  const date = new Date(`${month}-01T00:00:00Z`);
   const button = node('button', 'bar-button');
   button.type = 'button';
-  button.setAttribute('aria-label', `${monthName.format(date)}: ${number.format(count)} plays`);
+  button.setAttribute('aria-label', `${monthYear.format(date)}: ${number.format(count)} plays`);
   button.setAttribute('aria-pressed', 'false');
   const track = node('span', 'bar-track');
   const fill = node('span', 'bar-fill');
   fill.style.setProperty('--bar-height', `${count / busiestMonth * 100}%`);
   track.append(fill);
-  button.append(track, node('span', 'month-label', monthName.format(date).slice(0, 3)));
+  const label = node('span', 'month-label', monthName.format(date).slice(0, 3));
+  if (index === 0 || index === recap.months.length - 1) {
+    label.append(node('small', 'month-year', `’${month.slice(2, 4)}`));
+  }
+  button.append(track, label);
   button.addEventListener('click', () => selectMonth(index));
   $('#monthly').append(button);
   return button;
@@ -74,10 +82,12 @@ const bars = recap.months.map((count, index) => {
 
 function selectMonth(index) {
   bars.forEach((bar, current) => bar.setAttribute('aria-pressed', String(current === index)));
-  $('#month-detail').textContent = `${monthName.format(monthDate(index))} · ${number.format(recap.months[index])} plays`;
+  const { month, count } = recap.months[index];
+  const label = monthYear.format(new Date(`${month}-01T00:00:00Z`));
+  $('#month-detail').textContent = `${label} · ${number.format(count)} plays`;
 }
 
-selectMonth(recap.months.indexOf(busiestMonth));
+selectMonth(recap.months.findIndex(({ count }) => count === busiestMonth));
 const records = [
   ['Busiest day', `${number.format(recap.busiestDayCount)} plays`, fullDate.format(new Date(recap.busiestDay))],
   ['Longest streak', `${recap.streak.days} days`, `${shortDate.format(new Date(recap.streak.start))} – ${shortDate.format(new Date(recap.streak.end))}`],
@@ -160,7 +170,7 @@ renderHighlights('ITG');
 
 const first = recap.firstPlay;
 const milestones = [
-  { title: first.title ?? 'First play', label: 'First play of 2026', date: first.day, url: playUrl(first) },
+  { title: first.title ?? 'First play', label: 'First play of the recap', date: first.day, url: playUrl(first) },
   { title: `${recap.quads} Quads`, label: 'Perfect ITG charts', date: null },
   ...recap.trophies.map((trophy) => ({ title: trophy.name, label: 'Profile trophy', date: trophy.day, img: trophy.imageUrl })),
 ];
@@ -171,7 +181,7 @@ for (const milestone of milestones) {
   const title = node('h3');
   title.append(milestone.url ? link(milestone.title, milestone.url) : milestone.title);
   card.append(title);
-  if (milestone.date) card.append(node('p', 'muted', shortDate.format(new Date(milestone.date))));
+  if (milestone.date) card.append(node('p', 'muted', dateWithYear.format(new Date(milestone.date))));
   $('#milestones').append(card);
 }
 
@@ -232,7 +242,7 @@ async function downloadCard() {
       write(number.format(total), x + 24, y + 134, 83, '#f8f2e7', 'Barlow Condensed');
     });
     write(`MOST PLAYED  ·  ${favorite.title}`, 64, 936, 34, '#d9f864');
-    write(`1 JAN – ${shortDate.format(new Date(recap.through)).toUpperCase()} 2026`, 64, 1004, 25, '#bdb3a8', 'IBM Plex Mono');
+    write(dateRange.toUpperCase(), 64, 1004, 25, '#bdb3a8', 'IBM Plex Mono');
     const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
     if (!blob) throw new Error('PNG export unavailable');
     const url = URL.createObjectURL(blob);
