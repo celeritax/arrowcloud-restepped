@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141311">
+  <meta name="description" content="Celeritax’s 2026 in Arrow Cloud. Revisit the plays, favorite charts, and scores that defined the year.">
+  <title>ArrowCloud Wrapped 2026 · Celeritax</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#recap">Skip to recap</a>
+  <header class="site-header frame">
+    <a class="wordmark" href="#top" aria-label="ArrowCloud Wrapped home">
+      <span class="mark arrow" aria-hidden="true"></span>
+      <span>ARROWCLOUD<span class="wordmark-sub">WRAPPED</span></span>
+    </a>
+    <nav aria-label="Recap sections">
+      <a href="#activity">Activity</a>
+      <a href="#favorites">Top charts</a>
+      <a href="#highlights">Highlights</a>
+    </nav>
+    <button class="share-button" id="download" type="button" disabled><span aria-hidden="true" class="download-icon"></span> Save recap card</button>
+  </header>
+  <main class="frame" id="top">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-label"><span></span> 2026 YEAR IN REVIEW</p>
+        <h1 id="main-title">YOUR YEAR<br>IN <em>STEP.</em></h1>
+        <p class="hero-description">The plays, repeat favorites, and breakthrough scores that made up your year on Arrow Cloud.</p>
+        <a class="start-button" href="#recap">Explore the recap</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-target"></div>
+        <div class="art-motion">
+          <div class="art-shadow arrow"></div>
+          <div class="art-trail arrow"></div>
+          <div class="art-arrow arrow"></div>
+        </div>
+        <span class="art-cross cross-top">+</span>
+        <span class="art-cross cross-bottom">+</span>
+        <div class="lanes"><i class="arrow"></i><i class="arrow"></i><i class="arrow"></i><i class="arrow"></i></div>
+      </div>
+      <a class="player" id="player-link" href="https://arrowcloud.dance/user/63d99d5c-2ea2-4c15-bfef-67f224c7f3d5">
+        <span class="player-avatar" id="player-avatar" aria-hidden="true">C</span>
+        <span><strong id="alias">Celeritax</strong><small>Arrow Cloud profile</small></span>
+      </a>
+    </section>
+
+    <div id="recap" class="recap">
+      <section aria-labelledby="totals-title">
+        <div class="section-top">
+          <div><p class="eyebrow">THE SCOREBOARD</p><h2 id="totals-title">The year in numbers</h2></div>
+          <p class="date-range" id="date-range"></p>
+        </div>
+        <div class="totals" id="totals"></div>
+      </section>
+
+      <section id="activity" class="story-section" aria-labelledby="activity-title">
+        <div class="section-top">
+          <div><p class="eyebrow">ACTIVITY</p><h2 id="activity-title">Finding your rhythm</h2></div>
+        </div>
+        <div class="activity-layout">
+          <div class="panel activity-panel">
+            <div class="chart-top">
+              <h3>Plays by month</h3>
+              <output id="month-detail" aria-live="polite"></output>
+            </div>
+            <div class="bars" id="monthly"></div>
+          </div>
+          <aside class="panel activity-facts" id="activity-facts" aria-label="Activity records"></aside>
+        </div>
+      </section>
+
+      <section id="favorites" class="story-section" aria-labelledby="favorites-title">
+        <div class="section-top">
+          <div><p class="eyebrow">TOP CHARTS</p><h2 id="favorites-title">You kept coming back</h2></div>
+          <p class="section-aside">Most played charts</p>
+        </div>
+        <div class="favorites-layout">
+          <div id="top-pick"></div>
+          <ol class="favorites-list" id="favorites-list"></ol>
+        </div>
+      </section>
+
+      <section id="highlights" class="story-section" aria-labelledby="highlights-title">
+        <div class="section-top">
+          <div><p class="eyebrow">PERSONAL HIGHLIGHTS</p><h2 id="highlights-title">The scores that stood out</h2></div>
+          <div class="scoring" role="group" aria-label="Scoring system">
+            <button type="button" aria-pressed="true" data-mode="ITG">ITG</button>
+            <button type="button" aria-pressed="false" data-mode="EX">EX</button>
+            <button type="button" aria-pressed="false" data-mode="HardEX">HardEX</button>
+          </div>
+        </div>
+        <div class="highlights-grid" id="highlight-cards" aria-live="polite"></div>
+        <div class="milestones" id="milestones"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer frame">
+    <details>
+      <summary>How the recap was calculated</summary>
+      <p>The recap uses public Arrow Cloud score submissions and the profile’s annual steps, unique charts, and Quad totals. Activity dates use Europe/Stockholm. The top charts rank known charts by submission count, including repeat plays and failed attempts.</p>
+      <p>The biggest climb compares the first clear in 2026 with a later best on charts with at least five eligible clears. The highest-level clear breaks ties by score. Both use 1× speed, all timing windows, and the selected scoring system.</p>
+    </details>
+    <span>Independent recap · Data from <a href="https://arrowcloud.dance/">Arrow Cloud</a></span>
+  </footer>
+  <div class="toast" id="status" role="status" hidden></div>
+</body>
+</html>
