@@ -11,6 +11,31 @@ const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC'
 const monthYear = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const dateWithYear = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const fullDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+function fitScoreboard(scoreboard) {
+  const values = scoreboard.querySelectorAll('.total-value');
+  function fit() {
+    for (const value of values) {
+      value.style.fontSize = '';
+      const available = value.clientWidth;
+      const needed = value.firstElementChild.getBoundingClientRect().width;
+      if (available > 1 && needed > available - 1) {
+        const preferred = parseFloat(getComputedStyle(value).fontSize);
+        value.style.fontSize = `${preferred * (available - 1) / needed}px`;
+      }
+    }
+  }
+  let lastWidth = scoreboard.clientWidth;
+  const observer = new ResizeObserver(() => {
+    const width = scoreboard.clientWidth;
+    if (width === lastWidth) return;
+    lastWidth = width;
+    fit();
+  });
+  fit();
+  observer.observe(scoreboard);
+  document.fonts.ready.then(fit);
+}
+
 function renderRecap(recap, playerData) {
   const dateRange = [recap.startDay, recap.endDay].map((day) => dateWithYear.format(new Date(day))).join(' – ');
   const visibleLevels = recap.levels.filter(({ stepsHit }) => stepsHit > 0);
@@ -29,12 +54,15 @@ function renderRecap(recap, playerData) {
     ['Unique charts', recap.charts, 'Across all difficulty levels'],
     ['Active days', recap.activeDays, 'With a score submission'],
   ];
+  const scoreboard = $('#totals');
   for (const [label, value, description] of totals) {
     const card = node('article', 'total');
-    card.append(node('h3', 'total-label', label), node('strong', 'total-value', number.format(value)),
-      node('p', 'total-caption', description));
-    $('#totals').append(card);
+    const total = node('strong', 'total-value');
+    total.append(node('span', '', number.format(value)));
+    card.append(node('h3', 'total-label', label), total, node('p', 'total-caption', description));
+    scoreboard.append(card);
   }
+  fitScoreboard(scoreboard);
 
   const busiestMonth = Math.max(...recap.months.map(({ count }) => count));
   const bars = recap.months.map(({ month, count }, index) => {

@@ -113,6 +113,7 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .total:first-child { background: var(--orange); color: #1c120d; border-color: var(--orange); }
 .total-label { font: 600 .875rem var(--mono); text-transform: uppercase; letter-spacing: .05em; }
 .total-value { display: block; font: 800 clamp(2.75rem, 6vw, 5.65rem)/1.04 var(--display); letter-spacing: -.025em; margin: .35rem 0 .45rem; }
+.total-value > span { display: block; width: max-content; white-space: nowrap; }
 .total-caption { color: var(--muted); font-size: .86rem; line-height: 1.4; }
 .total:first-child .total-caption { color: #32170e; }
 .story-section { margin-top: clamp(3.35rem, 7vw, 6rem); scroll-margin-top: 1rem; }
