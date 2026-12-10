@@ -319,7 +319,7 @@ function renderRecap(recap, playerData) {
       };
       write('ARROWCLOUD RE-STEPPED 2026', 64, 112, 31, '#ff633b', 'IBM Plex Mono');
       write('YOUR YEAR', 62, 236, 130, '#f8f2e7', 'Barlow Condensed', 700);
-      write('IN STEP.', 62, 354, 130, '#f8f2e7', 'Barlow Condensed', 700);
+      write('IN STEPS.', 62, 354, 130, '#f8f2e7', 'Barlow Condensed', 700);
       write(recap.player.alias, 64, 423, 39, '#d9f864');
       const stats = [['PLAYS', recap.totalPlays], ['STEPS HIT', recap.stepsHit], ['CHARTS', recap.charts], ['QUADS', recap.quads]];
       stats.forEach(([label, total], index) => {
