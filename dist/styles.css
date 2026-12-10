@@ -228,6 +228,18 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .tech-chart-link { display: block; width: fit-content; margin: .23rem 0; font-size: 1.08rem; line-height: 1.35; font-weight: 700; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .17em; text-decoration-color: #a68e7a; }
 .tech-chart-link:hover { color: var(--lime); }
 .tech-play-count { display: block; margin-top: .35rem; color: var(--paper); font: 700 1.5rem/1.1 var(--display); }
+.tech-rankings { margin-top: .8rem; padding-inline-start: 1.45rem; }
+.tech-rankings li { border-top: 1px solid var(--line); padding-block: .46rem; }
+.tech-rankings li:last-child { padding-bottom: 0; }
+.tech-rankings li::marker { color: var(--muted); font: .8rem var(--mono); }
+.tech-rank-line { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .65rem; }
+.tech-rank-line .tech-chart-link { display: flex; align-items: center; gap: .4rem; flex: 1 1 9rem; min-width: 0; margin: 0; font-size: .875rem; }
+.tech-rank-thumbnail { flex: 0 0 2.3rem; width: 2.3rem; height: 1rem; object-fit: cover; border-radius: 2px; }
+.tech-rank-value { flex: 0 0 auto; font-size: .875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tech-rankings .tech-badges { margin-top: .25rem; }
+.tech-rank-line .tech-badges { margin: 0; }
+.tech-rankings .tech-badge { padding: .08rem .3rem; }
+.tech-card .tech-rankings .muted { margin-top: .2rem; font-size: .875rem; }
 .tech-types { display: flex; flex-wrap: wrap; gap: .36rem; }
 .tech-type { min-height: 38px; padding: .36rem .64rem; border: 1px solid var(--line); border-radius: 3px; background: var(--bg); color: var(--paper); font: 600 .875rem var(--mono); }
 .tech-type:hover { border-color: var(--lime); }

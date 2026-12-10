@@ -53,24 +53,30 @@ export function parseTechTags(description) {
   return [...techTypes.keys()].filter((code) => tags.has(code));
 }
 
-function mostPlayed(plays, tagsByChart) {
+function rankPlayedCharts(plays, tagsByChart, limit = 5) {
   const charts = new Map();
   for (const play of plays) {
     const entry = charts.get(play.hash);
     charts.set(play.hash, { play, count: (entry?.count ?? 0) + 1 });
   }
-  const winner = [...charts.values()].sort((a, b) => b.count - a.count ||
-    (a.play.title ?? a.play.hash).localeCompare(b.play.title ?? b.play.hash))[0];
-  if (!winner) return null;
-  return {
-    ...scoreCard(winner.play), count: winner.count, tags: tagsByChart.get(winner.play.hash),
-  };
+  return [...charts.values()]
+    .sort((a, b) => b.count - a.count || (a.play.title ?? a.play.hash).localeCompare(b.play.title ?? b.play.hash))
+    .slice(0, limit)
+    .map(({ play, count }) => ({ ...scoreCard(play), count, tags: tagsByChart.get(play.hash) }));
 }
 
-function bestClear(plays, mode, tagsByChart) {
-  const best = plays.filter((play) => isScoredClear(play.scores[mode]))
-    .sort((a, b) => b.scores[mode].score - a.scores[mode].score || (b.meter ?? 0) - (a.meter ?? 0))[0];
-  return best ? { ...scoreCard(best, mode), tags: tagsByChart.get(best.hash) } : null;
+function rankClearedCharts(plays, mode, tagsByChart, limit = 5) {
+  const clears = plays.filter((play) => isScoredClear(play.scores[mode]))
+    .sort((a, b) => b.scores[mode].score - a.scores[mode].score || (b.meter ?? 0) - (a.meter ?? 0));
+  const seen = new Set();
+  const ranked = [];
+  for (const play of clears) {
+    if (seen.has(play.hash)) continue;
+    seen.add(play.hash);
+    ranked.push({ ...scoreCard(play, mode), tags: tagsByChart.get(play.hash) });
+    if (ranked.length === limit) break;
+  }
+  return ranked;
 }
 
 export function buildTechRecap(plays, descriptions) {
@@ -90,21 +96,23 @@ export function buildTechRecap(plays, descriptions) {
     combo.plays++;
     combo.charts.add(play.hash);
   }
-  const leadingCombo = [...combos.values()].sort((a, b) => b.plays - a.plays ||
-    b.charts.size - a.charts.size || a.tags.join(' ').localeCompare(b.tags.join(' ')))[0];
+  const combinations = [...combos.values()]
+    .sort((a, b) => b.plays - a.plays || b.charts.size - a.charts.size || a.tags.join(' ').localeCompare(b.tags.join(' ')))
+    .slice(0, 5)
+    .map(({ tags, plays, charts }) => ({ tags, plays, charts: charts.size }));
   const gains = Object.fromEntries(modeNames.map((mode) => [mode, rankedGains(plays, mode, 2)]));
   const breakdown = [...techTypes, ['none', 'No tech']].map(([code, name]) => {
     const matching = code === 'none' ? untagged : plays.filter((play) => tagsOf(play).includes(code));
     const matchesGain = ({ best }) => code === 'none' ? noTechCharts.has(best.hash) : tagsOf(best).includes(code);
     const scoring = Object.fromEntries(modeNames.map((mode) => [mode, {
       clears: matching.filter((play) => isScoredClear(play.scores[mode])).length,
-      best: bestClear(matching, mode, tagsByChart),
+      best: rankClearedCharts(matching, mode, tagsByChart, 1)[0] ?? null,
       gain: gains[mode].find(matchesGain) ?? null,
     }]));
     return {
       code, name, plays: matching.length, charts: new Set(matching.map(({ hash }) => hash)).size,
       stepsHit: matching.reduce((sum, play) => sum + play.stepsHit, 0),
-      favorite: mostPlayed(matching, tagsByChart), scoring,
+      favorite: rankPlayedCharts(matching, tagsByChart, 1)[0] ?? null, scoring,
     };
   });
   const mostPlayedType = breakdown.filter(({ code, plays }) => code !== 'none' && plays > 0)
@@ -112,14 +120,14 @@ export function buildTechRecap(plays, descriptions) {
   const scoring = Object.fromEntries(modeNames.map((mode) => {
     const gain = gains[mode].find(({ best }) => tagsOf(best).length);
     return [mode, {
-      bestMulti: bestClear(multi, mode, tagsByChart),
+      topMulti: rankClearedCharts(multi, mode, tagsByChart),
       gain: gain ? { ...gain, tags: tagsOf(gain.best) } : null,
     }];
   }));
   return {
     mostPlayedType: mostPlayedType?.code ?? null,
-    categories: { single: mostPlayed(single, tagsByChart), multi: mostPlayed(multi, tagsByChart), none: mostPlayed(untagged, tagsByChart) },
-    leadingCombo: leadingCombo ? { tags: leadingCombo.tags, plays: leadingCombo.plays, charts: leadingCombo.charts.size } : null,
+    categories: { single: rankPlayedCharts(single, tagsByChart), multi: rankPlayedCharts(multi, tagsByChart), none: rankPlayedCharts(untagged, tagsByChart) },
+    combinations,
     unclassifiedPlays: plays.length - single.length - multi.length - untagged.length,
     scoring, breakdown,
   };

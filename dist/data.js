@@ -2412,65 +2412,153 @@ export default {
   "tech": {
     "mostPlayedType": "FS",
     "categories": {
-      "single": {
-        "id": 526440,
-        "day": "2026-10-04",
-        "title": "Cry For You",
-        "artist": "HYPERKID",
-        "banner": "https://assets.arrowcloud.dance/simfiles/1756903009833_everlasting_memories/cry_for_you/banner_md.jpeg",
-        "meter": 8,
-        "style": "dance-single",
-        "difficulty": "challenge",
-        "hash": "19340945bb980a98",
-        "count": 52,
-        "tags": [
-          "FS"
-        ]
-      },
-      "multi": {
-        "id": 594856,
-        "day": "2026-11-16",
-        "title": "Amaterasu",
-        "artist": "Xomu, Konet & Unari",
-        "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
-        "meter": 9,
-        "style": "dance-single",
-        "difficulty": "medium",
-        "hash": "3e46e133d976948c",
-        "count": 48,
-        "tags": [
-          "FS",
-          "DS"
-        ]
-      },
-      "none": {
-        "id": 535579,
-        "day": "2026-10-10",
-        "title": "Ravergirl",
-        "artist": "Blümchen",
-        "banner": "https://assets.arrowcloud.dance/simfiles/1765248899180_33_rpm/ravergirl/banner.png",
-        "meter": 8,
-        "style": "dance-single",
-        "difficulty": "challenge",
-        "hash": "5bc79b095c4b46df",
-        "count": 30,
-        "tags": []
-      }
-    },
-    "leadingCombo": {
-      "tags": [
-        "FS",
-        "DS"
+      "single": [
+        {
+          "id": 526440,
+          "day": "2026-10-04",
+          "title": "Cry For You",
+          "artist": "HYPERKID",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1756903009833_everlasting_memories/cry_for_you/banner_md.jpeg",
+          "meter": 8,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "19340945bb980a98",
+          "count": 52,
+          "tags": [
+            "FS"
+          ]
+        },
+        {
+          "id": 635066,
+          "day": "2026-12-08",
+          "title": "[5261] [10] SOUR @vrif250 (Medium)",
+          "artist": "vrif",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_sour_vrif250_sm_erictran0/banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "8e16a6aa301e7eff",
+          "count": 43,
+          "tags": [
+            "BR"
+          ]
+        },
+        {
+          "id": 563260,
+          "day": "2026-10-28",
+          "title": "BAD BABY",
+          "artist": "KAYLLY",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/bad_baby/banner.png",
+          "meter": 9,
+          "style": "dance-single",
+          "difficulty": "medium",
+          "hash": "20311226142e551e",
+          "count": 43,
+          "tags": [
+            "FS"
+          ]
+        },
+        {
+          "id": 625394,
+          "day": "2026-12-04",
+          "title": "Cloud Surfing",
+          "artist": "Wave Meow, Zentra",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+          "meter": 7,
+          "style": "dance-single",
+          "difficulty": "medium",
+          "hash": "8355e1fbfbf1cbc0",
+          "count": 35,
+          "tags": [
+            "DS"
+          ]
+        },
+        {
+          "id": 635015,
+          "day": "2026-12-08",
+          "title": "[4419] [10] Hush hush",
+          "artist": "Meira Omar",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_hush_hush_sx_kheirn/banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "dae548b919565f87",
+          "count": 32,
+          "tags": [
+            "XO"
+          ]
+        }
       ],
-      "plays": 263,
-      "charts": 25
-    },
-    "unclassifiedPlays": 347,
-    "scoring": {
-      "ITG": {
-        "bestMulti": {
-          "id": 594939,
+      "multi": [
+        {
+          "id": 594856,
           "day": "2026-11-16",
+          "title": "Amaterasu",
+          "artist": "Xomu, Konet & Unari",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+          "meter": 9,
+          "style": "dance-single",
+          "difficulty": "medium",
+          "hash": "3e46e133d976948c",
+          "count": 48,
+          "tags": [
+            "FS",
+            "DS"
+          ]
+        },
+        {
+          "id": 625410,
+          "day": "2026-12-04",
+          "title": "confuse urself",
+          "artist": "runThis, Electric Dad",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+          "meter": 8,
+          "style": "dance-single",
+          "difficulty": "medium",
+          "hash": "7799e0297b4d3c69",
+          "count": 44,
+          "tags": [
+            "FS",
+            "DS"
+          ]
+        },
+        {
+          "id": 623969,
+          "day": "2026-12-03",
+          "title": "124|BXF|BR+XO+FS[lv.04] Dazzlin' Darlin",
+          "artist": "HHH",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/124-bxf-brxofslv.04_dazzlin-_darlin/banner_md.jpeg",
+          "meter": 9,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "a2419a8235f68482",
+          "count": 41,
+          "tags": [
+            "XO",
+            "BR",
+            "FS"
+          ]
+        },
+        {
+          "id": 634985,
+          "day": "2026-12-08",
+          "title": "Influenceur",
+          "artist": "ascendant vierge",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "8813705a3f328f8d",
+          "count": 39,
+          "tags": [
+            "XO",
+            "FS",
+            "SS"
+          ]
+        },
+        {
+          "id": 634956,
+          "day": "2026-12-08",
           "title": "Wild West",
           "artist": "Mo Falk",
           "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
@@ -2478,14 +2566,221 @@ export default {
           "style": "dance-single",
           "difficulty": "medium",
           "hash": "4672e202388a5fec",
-          "score": 100,
-          "rate": 1,
-          "grade": "Quad",
+          "count": 38,
           "tags": [
             "FS",
             "BT"
           ]
+        }
+      ],
+      "none": [
+        {
+          "id": 535579,
+          "day": "2026-10-10",
+          "title": "Ravergirl",
+          "artist": "Blümchen",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1765248899180_33_rpm/ravergirl/banner.png",
+          "meter": 8,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "5bc79b095c4b46df",
+          "count": 30,
+          "tags": []
         },
+        {
+          "id": 511059,
+          "day": "2026-09-24",
+          "title": "09 - Howling",
+          "artist": "Lupus Nocte",
+          "banner": null,
+          "meter": null,
+          "style": null,
+          "difficulty": null,
+          "hash": "51eff30b77472f7c",
+          "count": 19,
+          "tags": []
+        },
+        {
+          "id": 511128,
+          "day": "2026-09-24",
+          "title": "[1072] [07] XOXO",
+          "artist": "Repezen Foxx",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_xoxo_sx_puyo/banner.png",
+          "meter": 7,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "ca022620bb1ab1d3",
+          "count": 14,
+          "tags": []
+        },
+        {
+          "id": 552362,
+          "day": "2026-10-21",
+          "title": "Disco Pop",
+          "artist": "Max Styler",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/disco_pop/banner_md.jpeg",
+          "meter": 7,
+          "style": "dance-single",
+          "difficulty": "hard",
+          "hash": "05cc04f8e57e7dac",
+          "count": 13,
+          "tags": []
+        },
+        {
+          "id": 492807,
+          "day": "2026-09-11",
+          "title": "FLY",
+          "artist": "SPORTMODE",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/fly/banner_md.jpeg",
+          "meter": 7,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "0092bb246527b2ec",
+          "count": 13,
+          "tags": []
+        }
+      ]
+    },
+    "combinations": [
+      {
+        "tags": [
+          "FS",
+          "DS"
+        ],
+        "plays": 263,
+        "charts": 25
+      },
+      {
+        "tags": [
+          "BR",
+          "FS"
+        ],
+        "plays": 151,
+        "charts": 24
+      },
+      {
+        "tags": [
+          "BR",
+          "FS",
+          "DS"
+        ],
+        "plays": 112,
+        "charts": 15
+      },
+      {
+        "tags": [
+          "FS",
+          "BT"
+        ],
+        "plays": 72,
+        "charts": 6
+      },
+      {
+        "tags": [
+          "XO",
+          "BR",
+          "FS"
+        ],
+        "plays": 56,
+        "charts": 5
+      }
+    ],
+    "unclassifiedPlays": 347,
+    "scoring": {
+      "ITG": {
+        "topMulti": [
+          {
+            "id": 594939,
+            "day": "2026-11-16",
+            "title": "Wild West",
+            "artist": "Mo Falk",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+            "meter": 9,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "4672e202388a5fec",
+            "score": 100,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "BT"
+            ]
+          },
+          {
+            "id": 594909,
+            "day": "2026-11-16",
+            "title": "Vitalize",
+            "artist": "sponzi",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "7387fa52ab9e7340",
+            "score": 100,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "SJ"
+            ]
+          },
+          {
+            "id": 625424,
+            "day": "2026-12-04",
+            "title": "Yozakura",
+            "artist": "RoaNn, Felox",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "hard",
+            "hash": "af354bd5423815d4",
+            "score": 100,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "SJ",
+              "DS"
+            ]
+          },
+          {
+            "id": 598865,
+            "day": "2026-11-18",
+            "title": "Gloxinia",
+            "artist": "Xomu, Hyurin & Mitsune",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+            "meter": 7,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "a41bf6d6b496bd10",
+            "score": 100,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          },
+          {
+            "id": 588258,
+            "day": "2026-11-12",
+            "title": "Splash Island",
+            "artist": "Kroonser",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+            "meter": 9,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "8666c53a46b5c399",
+            "score": 99.96,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          }
+        ],
         "gain": {
           "opening": {
             "id": 311536,
@@ -2523,24 +2818,100 @@ export default {
         }
       },
       "EX": {
-        "bestMulti": {
-          "id": 598865,
-          "day": "2026-11-18",
-          "title": "Gloxinia",
-          "artist": "Xomu, Hyurin & Mitsune",
-          "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
-          "meter": 7,
-          "style": "dance-single",
-          "difficulty": "medium",
-          "hash": "a41bf6d6b496bd10",
-          "score": 99.63,
-          "rate": 1,
-          "grade": "Quad",
-          "tags": [
-            "FS",
-            "DS"
-          ]
-        },
+        "topMulti": [
+          {
+            "id": 598865,
+            "day": "2026-11-18",
+            "title": "Gloxinia",
+            "artist": "Xomu, Hyurin & Mitsune",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+            "meter": 7,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "a41bf6d6b496bd10",
+            "score": 99.63,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          },
+          {
+            "id": 625424,
+            "day": "2026-12-04",
+            "title": "Yozakura",
+            "artist": "RoaNn, Felox",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "hard",
+            "hash": "af354bd5423815d4",
+            "score": 99.47,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "SJ",
+              "DS"
+            ]
+          },
+          {
+            "id": 588258,
+            "day": "2026-11-12",
+            "title": "Splash Island",
+            "artist": "Kroonser",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+            "meter": 9,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "8666c53a46b5c399",
+            "score": 99.42,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          },
+          {
+            "id": 543393,
+            "day": "2026-10-15",
+            "title": "Sunshine",
+            "artist": "Gelow & BPRTS",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "6f9c1321a2e57fe4",
+            "score": 99.38,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "FS",
+              "SJ",
+              "DS"
+            ]
+          },
+          {
+            "id": 594909,
+            "day": "2026-11-16",
+            "title": "Vitalize",
+            "artist": "sponzi",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "7387fa52ab9e7340",
+            "score": 99.33,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "SJ"
+            ]
+          }
+        ],
         "gain": {
           "opening": {
             "id": 610265,
@@ -2579,24 +2950,99 @@ export default {
         }
       },
       "HardEX": {
-        "bestMulti": {
-          "id": 598865,
-          "day": "2026-11-18",
-          "title": "Gloxinia",
-          "artist": "Xomu, Hyurin & Mitsune",
-          "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
-          "meter": 7,
-          "style": "dance-single",
-          "difficulty": "medium",
-          "hash": "a41bf6d6b496bd10",
-          "score": 98.28,
-          "rate": 1,
-          "grade": "Quad",
-          "tags": [
-            "FS",
-            "DS"
-          ]
-        },
+        "topMulti": [
+          {
+            "id": 598865,
+            "day": "2026-11-18",
+            "title": "Gloxinia",
+            "artist": "Xomu, Hyurin & Mitsune",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+            "meter": 7,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "a41bf6d6b496bd10",
+            "score": 98.28,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          },
+          {
+            "id": 625424,
+            "day": "2026-12-04",
+            "title": "Yozakura",
+            "artist": "RoaNn, Felox",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "hard",
+            "hash": "af354bd5423815d4",
+            "score": 98.04,
+            "rate": 1,
+            "grade": "Quad",
+            "tags": [
+              "FS",
+              "SJ",
+              "DS"
+            ]
+          },
+          {
+            "id": 588258,
+            "day": "2026-11-12",
+            "title": "Splash Island",
+            "artist": "Kroonser",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+            "meter": 9,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "8666c53a46b5c399",
+            "score": 97.76,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "FS",
+              "DS"
+            ]
+          },
+          {
+            "id": 585230,
+            "day": "2026-11-10",
+            "title": "let you go",
+            "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+            "meter": 9,
+            "style": "dance-single",
+            "difficulty": "challenge",
+            "hash": "ded54c81a7bd03dc",
+            "score": 97.52,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "BR",
+              "FS"
+            ]
+          },
+          {
+            "id": 571403,
+            "day": "2026-11-02",
+            "title": "Vitalize",
+            "artist": "sponzi",
+            "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+            "meter": 8,
+            "style": "dance-single",
+            "difficulty": "medium",
+            "hash": "7387fa52ab9e7340",
+            "score": 97.45,
+            "rate": 1,
+            "grade": "Tristar",
+            "tags": [
+              "FS",
+              "SJ"
+            ]
+          }
+        ],
         "gain": {
           "opening": {
             "id": 610265,
