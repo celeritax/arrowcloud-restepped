@@ -10107,5 +10107,7 @@ export default {
       "imageUrl": "https://assets.arrowcloud.dance/trophies/blue-shift-participant.png",
       "day": "2026-02-07"
     }
-  ]
+  ],
+  "quints": 0,
+  "hexes": 0
 };

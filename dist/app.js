@@ -253,8 +253,16 @@ function renderRecap(recap, playerData) {
   const milestones = [
     { title: first.title ?? 'First play', label: 'First play of the recap', date: first.day, url: playUrl(first) },
     { title: `${recap.quads} Quads`, label: 'Perfect ITG charts', date: null },
-    ...recap.trophies.map((trophy) => ({ title: trophy.name, label: 'Profile trophy', date: trophy.day, img: trophy.imageUrl })),
   ];
+  if (recap.quints > 0) {
+    milestones.push({ title: `${number.format(recap.quints)} ${recap.quints === 1 ? 'Quint' : 'Quints'}`, label: 'Perfect EX charts' });
+  }
+  if (recap.hexes > 0) {
+    milestones.push({ title: `${number.format(recap.hexes)} ${recap.hexes === 1 ? 'Hex' : 'Hexes'}`, label: 'Perfect amount of H.EX charts' });
+  }
+  for (const trophy of recap.trophies) {
+    milestones.push({ title: trophy.name, label: 'Profile trophy', date: trophy.day, img: trophy.imageUrl });
+  }
   for (const milestone of milestones) {
     const card = node('article', 'milestone');
     if (milestone.img) card.append(image(milestone.img, 'milestone-trophy'));

@@ -44,6 +44,20 @@ function countBy(plays, key) {
   return counts;
 }
 
+async function countPerfectCharts(getPlayerData, type) {
+  const page = (number) => getPlayerData('/perfect-scores', { type, page: number });
+  const first = await page(1);
+  const items = [...first.items];
+  for (let offset = 2; offset <= first.meta.totalPages; offset++) {
+    items.push(...(await page(offset)).items);
+  }
+  if (new Set(items.map(({ chartHash }) => chartHash)).size !== first.meta.total ||
+    items.length !== first.meta.total) {
+    throw new Error(`Arrow Cloud returned incomplete or duplicate ${type} records.`);
+  }
+  return items.filter(({ achievedAt }) => inPeriod(dayOf(achievedAt))).length;
+}
+
 export async function loadRecapData(playerId) {
   if (!isPlayerId(playerId)) throw new Error('Invalid Arrow Cloud player ID.');
   const getPlayerData = (path, params) => request(`/user/${playerId}${path}`, { limit: 100, ...params });
@@ -51,8 +65,10 @@ export async function loadRecapData(playerId) {
     page: number, includeUnknown: true, orderBy: 'date', orderDirection: 'desc',
   });
 
-  const quadPage = (number) => getPlayerData('/perfect-scores', { type: 'quads', page: number });
-  const [first, firstQuads] = await Promise.all([page(1), quadPage(1)]);
+  const [first, quads, quints, hexes] = await Promise.all([
+    page(1),
+    ...['quads', 'quints', 'hexes'].map((type) => countPerfectCharts(getPlayerData, type)),
+  ]);
   const { user, recentPlaysMeta, asOf } = first;
   if (!asOf || user.id !== playerId) throw new Error('Unexpected profile response');
   if (dayOf(asOf) < endDay) throw new Error('The one-year reporting window is still in progress.');
@@ -73,18 +89,11 @@ export async function loadRecapData(playerId) {
 
   const plays = all.filter(({ day }) => inPeriod(day));
   plays.sort((a, b) => Date.parse(a.time) - Date.parse(b.time) || a.id - b.id);
-  const quads = [...firstQuads.items];
-  for (let offset = 2; offset <= firstQuads.meta.totalPages; offset++) {
-    quads.push(...(await quadPage(offset)).items);
-  }
-  if (new Set(quads.map(({ chartHash }) => chartHash)).size !== firstQuads.meta.total ||
-    quads.length !== firstQuads.meta.total) {
-    throw new Error('Arrow Cloud returned incomplete or duplicate Quad records.');
-  }
-  return { recap: summarize(plays, quads, user, playerId), plays, all, officialStats: user.stats };
+  const perfectCharts = { quads, quints, hexes };
+  return { recap: summarize(plays, perfectCharts, user, playerId), plays, all, officialStats: user.stats };
 }
 
-function summarize(plays, quads, user, playerId) {
+function summarize(plays, perfectCharts, user, playerId) {
   const chartCounts = countBy(plays, ({ hash }) => hash);
   const dayCounts = countBy(plays, ({ day }) => day);
   const monthCounts = countBy(plays, ({ day }) => day.slice(0, 7));
@@ -156,7 +165,7 @@ function summarize(plays, quads, user, playerId) {
     startDay, endDay, timeZone,
     player: { alias: user.alias, id: playerId, image: user.profileImageUrl },
     totalPlays: plays.length, stepsHit: plays.reduce((sum, { stepsHit }) => sum + stepsHit, 0), charts: chartCounts.size,
-    quads: quads.filter(({ achievedAt }) => inPeriod(dayOf(achievedAt))).length, activeDays: dayCounts.size,
+    ...perfectCharts, activeDays: dayCounts.size,
     months, busiestDay, busiestDayCount, streak, favorites, highlights, levels,
     firstPlay: plays.length ? scoreCard(plays[0], 'ITG') : null,
     trophies: user.trophies.filter(({ createdAt }) => inPeriod(dayOf(createdAt)))
