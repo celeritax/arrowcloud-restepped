@@ -3262,7 +3262,1795 @@ export default {
               "count": 6
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 16,
+            "charts": 15,
+            "stepsHit": 8737,
+            "scoring": {
+              "ITG": {
+                "clears": 7,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 95.38,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 94.03,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375607,
+                    "day": "2026-06-19",
+                    "title": "[6615] [12] Tunnelling",
+                    "artist": "Kurorak",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tunnelling_sx_itgalex/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d03d69a0bc48fb0a",
+                    "score": 87.62,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 478196,
+                    "day": "2026-08-31",
+                    "title": "[6502] [12] Chronos (walk with you remix)",
+                    "artist": "BEMANI Sound Team \"TAG\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_chronos_walk_with_you_remix_sx_scrypts/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b4b26ed1401ae492",
+                    "score": 87.19,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 441725,
+                    "day": "2026-08-06",
+                    "title": "What A Life",
+                    "artist": "John Summit & GUZ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247894677_tech_heavy_charts_3/what_a_life/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ae34a1e374a1dcad",
+                    "score": 85.74,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 7,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 92.96,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 87.01,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478196,
+                    "day": "2026-08-31",
+                    "title": "[6502] [12] Chronos (walk with you remix)",
+                    "artist": "BEMANI Sound Team \"TAG\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_chronos_walk_with_you_remix_sx_scrypts/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b4b26ed1401ae492",
+                    "score": 82.89,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 375607,
+                    "day": "2026-06-19",
+                    "title": "[6615] [12] Tunnelling",
+                    "artist": "Kurorak",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tunnelling_sx_itgalex/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d03d69a0bc48fb0a",
+                    "score": 81.81,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 441725,
+                    "day": "2026-08-06",
+                    "title": "What A Life",
+                    "artist": "John Summit & GUZ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247894677_tech_heavy_charts_3/what_a_life/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ae34a1e374a1dcad",
+                    "score": 81.33,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 7,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 87.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 78.89,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478196,
+                    "day": "2026-08-31",
+                    "title": "[6502] [12] Chronos (walk with you remix)",
+                    "artist": "BEMANI Sound Team \"TAG\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_chronos_walk_with_you_remix_sx_scrypts/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b4b26ed1401ae492",
+                    "score": 73.74,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 375607,
+                    "day": "2026-06-19",
+                    "title": "[6615] [12] Tunnelling",
+                    "artist": "Kurorak",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tunnelling_sx_itgalex/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d03d69a0bc48fb0a",
+                    "score": 72.43,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 441725,
+                    "day": "2026-08-06",
+                    "title": "What A Life",
+                    "artist": "John Summit & GUZ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247894677_tech_heavy_charts_3/what_a_life/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ae34a1e374a1dcad",
+                    "score": 71.59,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 52,
+            "charts": 25,
+            "stepsHit": 26048,
+            "scoring": {
+              "ITG": {
+                "clears": 38,
+                "clearedCharts": 24,
+                "topClears": [
+                  {
+                    "id": 285171,
+                    "day": "2026-04-30",
+                    "title": "2015",
+                    "artist": "Habstrakt & Elmyx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/2015/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "04baccec4b07019a",
+                    "score": 97.16,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585023,
+                    "day": "2026-11-10",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "26bf79f57d3fbf49",
+                    "score": 96.2,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 563117,
+                    "day": "2026-10-28",
+                    "title": "VIBE_CHECK",
+                    "artist": "Cl04k",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/vibe_check/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "49c5a33d243774d9",
+                    "score": 95.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 502176,
+                    "day": "2026-09-18",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a777b28ab2d99f4e",
+                    "score": 94.99,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635218,
+                    "day": "2026-12-08",
+                    "title": "[5543] [11] Cherry Pop",
+                    "artist": "DECO*27",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a13f2af52160b9b4",
+                    "score": 94.88,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 38,
+                "clearedCharts": 24,
+                "topClears": [
+                  {
+                    "id": 526650,
+                    "day": "2026-10-04",
+                    "title": "2015",
+                    "artist": "Habstrakt & Elmyx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/2015/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "04baccec4b07019a",
+                    "score": 93.54,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 444350,
+                    "day": "2026-08-08",
+                    "title": "The Greatest",
+                    "artist": "NAEMS, Highup",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729543787_shpadoinkle-s_techsterity_2/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "99c4c08f49e4444c",
+                    "score": 93.53,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 585023,
+                    "day": "2026-11-10",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "26bf79f57d3fbf49",
+                    "score": 93.24,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 635218,
+                    "day": "2026-12-08",
+                    "title": "[5543] [11] Cherry Pop",
+                    "artist": "DECO*27",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a13f2af52160b9b4",
+                    "score": 92.81,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625667,
+                    "day": "2026-12-04",
+                    "title": "Amaterasu",
+                    "artist": "Xomu, Konet & Unari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "036453e5bcc1d09f",
+                    "score": 92.12,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 38,
+                "clearedCharts": 24,
+                "topClears": [
+                  {
+                    "id": 444350,
+                    "day": "2026-08-08",
+                    "title": "The Greatest",
+                    "artist": "NAEMS, Highup",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729543787_shpadoinkle-s_techsterity_2/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "99c4c08f49e4444c",
+                    "score": 88.8,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 526650,
+                    "day": "2026-10-04",
+                    "title": "2015",
+                    "artist": "Habstrakt & Elmyx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/2015/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "04baccec4b07019a",
+                    "score": 88.77,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585023,
+                    "day": "2026-11-10",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "26bf79f57d3fbf49",
+                    "score": 88.23,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 635218,
+                    "day": "2026-12-08",
+                    "title": "[5543] [11] Cherry Pop",
+                    "artist": "DECO*27",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a13f2af52160b9b4",
+                    "score": 87.82,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625667,
+                    "day": "2026-12-04",
+                    "title": "Amaterasu",
+                    "artist": "Xomu, Konet & Unari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "036453e5bcc1d09f",
+                    "score": 86.85,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 144,
+            "charts": 22,
+            "stepsHit": 39999,
+            "scoring": {
+              "ITG": {
+                "clears": 70,
+                "clearedCharts": 22,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 99.63,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635015,
+                    "day": "2026-12-08",
+                    "title": "[4419] [10] Hush hush",
+                    "artist": "Meira Omar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_hush_hush_sx_kheirn/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "dae548b919565f87",
+                    "score": 98.72,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 515268,
+                    "day": "2026-09-27",
+                    "title": "[10] FLAMES",
+                    "artist": "Tokyo Machine",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1772308165917_itl_online_2022/10_flames/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "0f576a6bde6b99bb",
+                    "score": 97.88,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 97.83,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 70,
+                "clearedCharts": 22,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 98.16,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635015,
+                    "day": "2026-12-08",
+                    "title": "[4419] [10] Hush hush",
+                    "artist": "Meira Omar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_hush_hush_sx_kheirn/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "dae548b919565f87",
+                    "score": 96.22,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 96.07,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 95.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 586458,
+                    "day": "2026-11-11",
+                    "title": "Nasty",
+                    "artist": "Tinashe remixed by Jane Remover",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766528498063_hard-boiled_eggs_2/nasty_match_my_tweak_remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ab70937938c39775",
+                    "score": 95.77,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 70,
+                "clearedCharts": 22,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 92.35,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635015,
+                    "day": "2026-12-08",
+                    "title": "[4419] [10] Hush hush",
+                    "artist": "Meira Omar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_hush_hush_sx_kheirn/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "dae548b919565f87",
+                    "score": 92.21,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 92.13,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 586458,
+                    "day": "2026-11-11",
+                    "title": "Nasty",
+                    "artist": "Tinashe remixed by Jane Remover",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766528498063_hard-boiled_eggs_2/nasty_match_my_tweak_remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ab70937938c39775",
+                    "score": 92,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 83,
+            "charts": 21,
+            "stepsHit": 21203,
+            "scoring": {
+              "ITG": {
+                "clears": 45,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 339145,
+                    "day": "2026-05-29",
+                    "title": "Training Season",
+                    "artist": "Dua Lipa",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8b01b643572ca6d0",
+                    "score": 98.74,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 563444,
+                    "day": "2026-10-28",
+                    "title": "Uncontrollable",
+                    "artist": "Eleganto & Zadquiel",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/uncontrollable/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c99bd7995c84915",
+                    "score": 98.73,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 353605,
+                    "day": "2026-06-06",
+                    "title": "[3487] [09] Bungee (Fall in Love) (Hard)",
+                    "artist": "OH MY GIRL",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_bungee_fall_in_love_sh_agent_a/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9f969b506ed08a00",
+                    "score": 98.35,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 574575,
+                    "day": "2026-11-04",
+                    "title": "Do My Thing",
+                    "artist": "KNSRK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c663d1fc786101b5",
+                    "score": 97.63,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 623969,
+                    "day": "2026-12-03",
+                    "title": "124|BXF|BR+XO+FS[lv.04] Dazzlin' Darlin",
+                    "artist": "HHH",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/124-bxf-brxofslv.04_dazzlin-_darlin/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a2419a8235f68482",
+                    "score": 97.58,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 45,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 339145,
+                    "day": "2026-05-29",
+                    "title": "Training Season",
+                    "artist": "Dua Lipa",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8b01b643572ca6d0",
+                    "score": 95.81,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 586494,
+                    "day": "2026-11-11",
+                    "title": "Cloud Surfing",
+                    "artist": "Wave Meow, Zentra",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9b4bc7e9928de39b",
+                    "score": 95.67,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 623969,
+                    "day": "2026-12-03",
+                    "title": "124|BXF|BR+XO+FS[lv.04] Dazzlin' Darlin",
+                    "artist": "HHH",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/124-bxf-brxofslv.04_dazzlin-_darlin/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a2419a8235f68482",
+                    "score": 95.29,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 563444,
+                    "day": "2026-10-28",
+                    "title": "Uncontrollable",
+                    "artist": "Eleganto & Zadquiel",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/uncontrollable/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c99bd7995c84915",
+                    "score": 95.12,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 353605,
+                    "day": "2026-06-06",
+                    "title": "[3487] [09] Bungee (Fall in Love) (Hard)",
+                    "artist": "OH MY GIRL",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_bungee_fall_in_love_sh_agent_a/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9f969b506ed08a00",
+                    "score": 94.95,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 45,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 586494,
+                    "day": "2026-11-11",
+                    "title": "Cloud Surfing",
+                    "artist": "Wave Meow, Zentra",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9b4bc7e9928de39b",
+                    "score": 92.1,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 339145,
+                    "day": "2026-05-29",
+                    "title": "Training Season",
+                    "artist": "Dua Lipa",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8b01b643572ca6d0",
+                    "score": 91.89,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 527774,
+                    "day": "2026-10-05",
+                    "title": "124|BXF|BR+XO+FS[lv.04] Dazzlin' Darlin",
+                    "artist": "HHH",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/124-bxf-brxofslv.04_dazzlin-_darlin/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a2419a8235f68482",
+                    "score": 91.5,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 563444,
+                    "day": "2026-10-28",
+                    "title": "Uncontrollable",
+                    "artist": "Eleganto & Zadquiel",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/uncontrollable/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c99bd7995c84915",
+                    "score": 91.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 585238,
+                    "day": "2026-11-10",
+                    "title": "Do My Thing",
+                    "artist": "KNSRK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c663d1fc786101b5",
+                    "score": 90.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 88,
+            "charts": 13,
+            "stepsHit": 19452,
+            "scoring": {
+              "ITG": {
+                "clears": 47,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 441555,
+                    "day": "2026-08-06",
+                    "title": "[T01] Ain't Nobody Else (Hard)",
+                    "artist": "Holl & Rush, Dwight Steven",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771977126307_rip_15_singles/t01_aint_nobody_else_sh/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "33b9ff33c1bb32a1",
+                    "score": 99.77,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 574414,
+                    "day": "2026-11-04",
+                    "title": "Feel The Rush",
+                    "artist": "Jay Eskar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/feel_the_rush/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "790e3755d0a4016f",
+                    "score": 99.52,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 99.32,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 375585,
+                    "day": "2026-06-19",
+                    "title": "[2532] [08] KU-RU-KU-RU Cruller! (Hard)",
+                    "artist": "Aqours",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_ku-ru-ku-ru_cruller_sh_kekkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "df9c19b64d086ba9",
+                    "score": 99.3,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 285314,
+                    "day": "2026-04-30",
+                    "title": "Spot A Fake",
+                    "artist": "Ava Max",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/spot_a_fake_nowhere_dance_club/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3a2c5fb7dc342826",
+                    "score": 99.2,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 47,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 437716,
+                    "day": "2026-08-03",
+                    "title": "[T01] Ain't Nobody Else (Hard)",
+                    "artist": "Holl & Rush, Dwight Steven",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771977126307_rip_15_singles/t01_aint_nobody_else_sh/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "33b9ff33c1bb32a1",
+                    "score": 98.49,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 574414,
+                    "day": "2026-11-04",
+                    "title": "Feel The Rush",
+                    "artist": "Jay Eskar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/feel_the_rush/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "790e3755d0a4016f",
+                    "score": 97.83,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 97.36,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 512527,
+                    "day": "2026-09-25",
+                    "title": "Spot A Fake",
+                    "artist": "Ava Max",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/spot_a_fake_nowhere_dance_club/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3a2c5fb7dc342826",
+                    "score": 96.79,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375585,
+                    "day": "2026-06-19",
+                    "title": "[2532] [08] KU-RU-KU-RU Cruller! (Hard)",
+                    "artist": "Aqours",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_ku-ru-ku-ru_cruller_sh_kekkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "df9c19b64d086ba9",
+                    "score": 96.63,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 47,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 444312,
+                    "day": "2026-08-08",
+                    "title": "[T01] Ain't Nobody Else (Hard)",
+                    "artist": "Holl & Rush, Dwight Steven",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771977126307_rip_15_singles/t01_aint_nobody_else_sh/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "33b9ff33c1bb32a1",
+                    "score": 96.04,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 574414,
+                    "day": "2026-11-04",
+                    "title": "Feel The Rush",
+                    "artist": "Jay Eskar",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/feel_the_rush/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "790e3755d0a4016f",
+                    "score": 95.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 93.81,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 512527,
+                    "day": "2026-09-25",
+                    "title": "Spot A Fake",
+                    "artist": "Ava Max",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/spot_a_fake_nowhere_dance_club/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3a2c5fb7dc342826",
+                    "score": 93.37,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 437588,
+                    "day": "2026-08-03",
+                    "title": "IMA IMA IMA",
+                    "artist": "Perfume",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/ima_ima_ima/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "21b509f437360b60",
+                    "score": 93.35,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 7,
+            "charts": 5,
+            "stepsHit": 1655,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 295248,
+                    "day": "2026-05-05",
+                    "title": "[1235] [07] Aspire (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_aspire_sh_mdx/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a69cc29da406c2c4",
+                    "score": 99.56,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 419698,
+                    "day": "2026-07-21",
+                    "title": "[1398] [07] Love You (Hard)",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0b6762b8ed99e6a8",
+                    "score": 98.25,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419702,
+                    "day": "2026-07-21",
+                    "title": "Marble Garden",
+                    "artist": "GameChops, Faseeh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/marbel_garden/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c0f37fc35767928c",
+                    "score": 98.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 484168,
+                    "day": "2026-09-04",
+                    "title": "Deep Down",
+                    "artist": "Alok, Ella Eyre, Kenny Dope, Never Dull",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729533801_shpadoinkle-s_techsterity/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f051296ad307d816",
+                    "score": 97.6,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 94.11,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 295248,
+                    "day": "2026-05-05",
+                    "title": "[1235] [07] Aspire (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_aspire_sh_mdx/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a69cc29da406c2c4",
+                    "score": 98.03,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 484168,
+                    "day": "2026-09-04",
+                    "title": "Deep Down",
+                    "artist": "Alok, Ella Eyre, Kenny Dope, Never Dull",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729533801_shpadoinkle-s_techsterity/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f051296ad307d816",
+                    "score": 95.64,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 419698,
+                    "day": "2026-07-21",
+                    "title": "[1398] [07] Love You (Hard)",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0b6762b8ed99e6a8",
+                    "score": 94.98,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419702,
+                    "day": "2026-07-21",
+                    "title": "Marble Garden",
+                    "artist": "GameChops, Faseeh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/marbel_garden/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c0f37fc35767928c",
+                    "score": 94.1,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 92.21,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 295248,
+                    "day": "2026-05-05",
+                    "title": "[1235] [07] Aspire (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_aspire_sh_mdx/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a69cc29da406c2c4",
+                    "score": 94.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 484168,
+                    "day": "2026-09-04",
+                    "title": "Deep Down",
+                    "artist": "Alok, Ella Eyre, Kenny Dope, Never Dull",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729533801_shpadoinkle-s_techsterity/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f051296ad307d816",
+                    "score": 91.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 419698,
+                    "day": "2026-07-21",
+                    "title": "[1398] [07] Love You (Hard)",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0b6762b8ed99e6a8",
+                    "score": 90.8,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419702,
+                    "day": "2026-07-21",
+                    "title": "Marble Garden",
+                    "artist": "GameChops, Faseeh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/marbel_garden/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c0f37fc35767928c",
+                    "score": 89.41,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 87.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BR",
@@ -3444,7 +5232,1621 @@ export default {
               "count": 7
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 27,
+            "charts": 8,
+            "stepsHit": 788,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 80.2,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 79.78,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 70.46,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 26,
+            "charts": 17,
+            "stepsHit": 6451,
+            "scoring": {
+              "ITG": {
+                "clears": 7,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 94.63,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 89.74,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 86.33,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 610493,
+                    "day": "2026-11-25",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "eba19e893743ff32",
+                    "score": 83.4,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 497042,
+                    "day": "2026-09-14",
+                    "title": "DA PEOPLE",
+                    "artist": "Hideki Naganuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766365689437_gpop-s_pack_of_original_pad_sims_iv/da_people/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c3237be94df2a702",
+                    "score": 83.35,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 7,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 93.51,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610493,
+                    "day": "2026-11-25",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "eba19e893743ff32",
+                    "score": 85.76,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 84.93,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 83.16,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 81.89,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 7,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 89.07,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610493,
+                    "day": "2026-11-25",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "eba19e893743ff32",
+                    "score": 78.74,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 76.73,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 74.31,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 73.47,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 128,
+            "charts": 37,
+            "stepsHit": 46291,
+            "scoring": {
+              "ITG": {
+                "clears": 72,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 98.37,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 98.21,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 98.13,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 98.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 586468,
+                    "day": "2026-11-11",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 97.92,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 72,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 625622,
+                    "day": "2026-12-04",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 97.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 95.99,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 95.65,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 94.79,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 94.52,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 72,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 625622,
+                    "day": "2026-12-04",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 93.82,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 92.12,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 91.96,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 635105,
+                    "day": "2026-12-08",
+                    "title": "[5612] [11] Aseptiqa",
+                    "artist": "Reku Mochizuki",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_aseptiqa_sx_telperion/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8bdf7ffb7975f2b5",
+                    "score": 90.57,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635114,
+                    "day": "2026-12-08",
+                    "title": "Whipdash",
+                    "artist": "Sixtroke",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/whipdash/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8f93575938869b9d",
+                    "score": 90.41,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 206,
+            "charts": 32,
+            "stepsHit": 47718,
+            "scoring": {
+              "ITG": {
+                "clears": 94,
+                "clearedCharts": 30,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 99.65,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 515314,
+                    "day": "2026-09-27",
+                    "title": "[5261] [10] SOUR @vrif250 (Medium)",
+                    "artist": "vrif",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_sour_vrif250_sm_erictran0/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e16a6aa301e7eff",
+                    "score": 99.36,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 635081,
+                    "day": "2026-12-08",
+                    "title": "049|BR|Bracket[lv.09] MANTIS RITUAL",
+                    "artist": "KAIFU",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/049-br-bracketlv.09_mantis_ritual/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "96b4f38cb45def7e",
+                    "score": 99.29,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 612521,
+                    "day": "2026-11-26",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 99.23,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 563402,
+                    "day": "2026-10-28",
+                    "title": "BIRDS OF A FEATHER (Alohaii Remix)",
+                    "artist": "Billie Eilish",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1783944613975_ritz-s_polaris/birds_of_a_feather_alohaii_remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "88ea9f8af9490151",
+                    "score": 97.97,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 94,
+                "clearedCharts": 30,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 98.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571295,
+                    "day": "2026-11-02",
+                    "title": "[5261] [10] SOUR @vrif250 (Medium)",
+                    "artist": "vrif",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_sour_vrif250_sm_erictran0/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e16a6aa301e7eff",
+                    "score": 97.12,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 635081,
+                    "day": "2026-12-08",
+                    "title": "049|BR|Bracket[lv.09] MANTIS RITUAL",
+                    "artist": "KAIFU",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/049-br-bracketlv.09_mantis_ritual/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "96b4f38cb45def7e",
+                    "score": 96.98,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 598921,
+                    "day": "2026-11-18",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "b7b7d0a63fac6553",
+                    "score": 96.86,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 612521,
+                    "day": "2026-11-26",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 96.75,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 94,
+                "clearedCharts": 30,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571295,
+                    "day": "2026-11-02",
+                    "title": "[5261] [10] SOUR @vrif250 (Medium)",
+                    "artist": "vrif",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_sour_vrif250_sm_erictran0/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e16a6aa301e7eff",
+                    "score": 94.04,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 598921,
+                    "day": "2026-11-18",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "b7b7d0a63fac6553",
+                    "score": 93.69,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 635081,
+                    "day": "2026-12-08",
+                    "title": "049|BR|Bracket[lv.09] MANTIS RITUAL",
+                    "artist": "KAIFU",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/049-br-bracketlv.09_mantis_ritual/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "96b4f38cb45def7e",
+                    "score": 93.46,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 610451,
+                    "day": "2026-11-25",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 93.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 206,
+            "charts": 25,
+            "stepsHit": 41292,
+            "scoring": {
+              "ITG": {
+                "clears": 91,
+                "clearedCharts": 25,
+                "topClears": [
+                  {
+                    "id": 584991,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 99.93,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 595006,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 99.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 99.88,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 559938,
+                    "day": "2026-10-26",
+                    "title": "Seasmoke",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/seasmoke/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3b8c00d5690d68b6",
+                    "score": 99.64,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 612549,
+                    "day": "2026-11-26",
+                    "title": "NightAttack",
+                    "artist": "Para Dot.",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/nightattack/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6b34aab328017178",
+                    "score": 99.6,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 91,
+                "clearedCharts": 25,
+                "topClears": [
+                  {
+                    "id": 584991,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 99.27,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 98.94,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 98.83,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 612549,
+                    "day": "2026-11-26",
+                    "title": "NightAttack",
+                    "artist": "Para Dot.",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/nightattack/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6b34aab328017178",
+                    "score": 98.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625654,
+                    "day": "2026-12-04",
+                    "title": "044|BR|Bracket[lv.04] Sorry Sorry",
+                    "artist": "SUPER JUNIOR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/044-br-bracketlv.04_sorry_sorry/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "959194d9665eb1cf",
+                    "score": 98.01,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 91,
+                "clearedCharts": 25,
+                "topClears": [
+                  {
+                    "id": 585230,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 97.52,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 97.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 96.67,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625654,
+                    "day": "2026-12-04",
+                    "title": "044|BR|Bracket[lv.04] Sorry Sorry",
+                    "artist": "SUPER JUNIOR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/044-br-bracketlv.04_sorry_sorry/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "959194d9665eb1cf",
+                    "score": 95.66,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 613478,
+                    "day": "2026-11-27",
+                    "title": "ULTRA HIGHER",
+                    "artist": "BlackY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/ultra_higher/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4861e85b5fbfb363",
+                    "score": 95.51,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 48,
+            "charts": 4,
+            "stepsHit": 10957,
+            "scoring": {
+              "ITG": {
+                "clears": 23,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 166600,
+                    "day": "2026-03-08",
+                    "title": "[08] 911",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1772308165917_itl_online_2022/08_0908_911/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d0d9b36d53d6711f",
+                    "score": 99.6,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 498645,
+                    "day": "2026-09-15",
+                    "title": "103|BR+FS|[lv.03] Invisible Frenzy",
+                    "artist": "Kobaryo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/103-brfs-lv.03_invisible_frenzy/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7242aa1fe4e14e4a",
+                    "score": 99.06,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 375280,
+                    "day": "2026-06-19",
+                    "title": "043|BR|Bracket[lv.03] Don't Leave Me This Way",
+                    "artist": "Cascada",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/043-br-bracketlv.03_don-t_leave_me_this_way/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c13f18eb5427359c",
+                    "score": 98.9,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311526,
+                    "day": "2026-05-14",
+                    "title": "042|BR|Bracket[lv.02] Dr. Neo Cortex Warped",
+                    "artist": "Vicarious Visions Audio",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629235986_tech_spectrum_super/pack-banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31255d9b9ec7db40",
+                    "score": 92.91,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 23,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 166600,
+                    "day": "2026-03-08",
+                    "title": "[08] 911",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1772308165917_itl_online_2022/08_0908_911/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d0d9b36d53d6711f",
+                    "score": 97.5,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 437593,
+                    "day": "2026-08-03",
+                    "title": "103|BR+FS|[lv.03] Invisible Frenzy",
+                    "artist": "Kobaryo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/103-brfs-lv.03_invisible_frenzy/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7242aa1fe4e14e4a",
+                    "score": 96.73,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 375280,
+                    "day": "2026-06-19",
+                    "title": "043|BR|Bracket[lv.03] Don't Leave Me This Way",
+                    "artist": "Cascada",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/043-br-bracketlv.03_don-t_leave_me_this_way/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c13f18eb5427359c",
+                    "score": 95.88,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311526,
+                    "day": "2026-05-14",
+                    "title": "042|BR|Bracket[lv.02] Dr. Neo Cortex Warped",
+                    "artist": "Vicarious Visions Audio",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629235986_tech_spectrum_super/pack-banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31255d9b9ec7db40",
+                    "score": 92.22,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 23,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 166600,
+                    "day": "2026-03-08",
+                    "title": "[08] 911",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1772308165917_itl_online_2022/08_0908_911/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d0d9b36d53d6711f",
+                    "score": 94.72,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR"
+                    ]
+                  },
+                  {
+                    "id": 437593,
+                    "day": "2026-08-03",
+                    "title": "103|BR+FS|[lv.03] Invisible Frenzy",
+                    "artist": "Kobaryo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/103-brfs-lv.03_invisible_frenzy/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7242aa1fe4e14e4a",
+                    "score": 93.6,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 375280,
+                    "day": "2026-06-19",
+                    "title": "043|BR|Bracket[lv.03] Don't Leave Me This Way",
+                    "artist": "Cascada",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/043-br-bracketlv.03_don-t_leave_me_this_way/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c13f18eb5427359c",
+                    "score": 91.97,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311526,
+                    "day": "2026-05-14",
+                    "title": "042|BR|Bracket[lv.02] Dr. Neo Cortex Warped",
+                    "artist": "Vicarious Visions Audio",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629235986_tech_spectrum_super/pack-banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31255d9b9ec7db40",
+                    "score": 86.9,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 5,
+            "charts": 1,
+            "stepsHit": 1028,
+            "scoring": {
+              "ITG": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 563185,
+                    "day": "2026-10-28",
+                    "title": "Seasmoke",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/seasmoke/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2cff942b457e0e15",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 563185,
+                    "day": "2026-10-28",
+                    "title": "Seasmoke",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/seasmoke/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2cff942b457e0e15",
+                    "score": 98.71,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 563185,
+                    "day": "2026-10-28",
+                    "title": "Seasmoke",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/seasmoke/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2cff942b457e0e15",
+                    "score": 96.5,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "BR"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "FS",
@@ -3627,7 +7029,1895 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 14,
+            "charts": 6,
+            "stepsHit": 788,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 80.2,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 79.78,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 70.46,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 55,
+            "charts": 29,
+            "stepsHit": 23176,
+            "scoring": {
+              "ITG": {
+                "clears": 22,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 95.38,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 94.63,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 91.42,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 89.74,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 437841,
+                    "day": "2026-08-03",
+                    "title": "Great Bay Temple",
+                    "artist": "GameGrooves, The Icarus Kid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/great_bay_temple/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "68e914660834bb0e",
+                    "score": 89.64,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 22,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 93.51,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 92.96,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 89.71,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635169,
+                    "day": "2026-12-08",
+                    "title": "[6520] [12] gimme",
+                    "artist": "Mura Masa",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_gimme_sx_pink_dad/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2ebe40fa000a01ad",
+                    "score": 88.95,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 437841,
+                    "day": "2026-08-03",
+                    "title": "Great Bay Temple",
+                    "artist": "GameGrooves, The Icarus Kid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/great_bay_temple/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "68e914660834bb0e",
+                    "score": 87.37,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 22,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 89.07,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 87.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 635169,
+                    "day": "2026-12-08",
+                    "title": "[6520] [12] gimme",
+                    "artist": "Mura Masa",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_gimme_sx_pink_dad/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2ebe40fa000a01ad",
+                    "score": 83.42,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 83.39,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 437841,
+                    "day": "2026-08-03",
+                    "title": "Great Bay Temple",
+                    "artist": "GameGrooves, The Icarus Kid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/great_bay_temple/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "68e914660834bb0e",
+                    "score": 80.68,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 178,
+            "charts": 57,
+            "stepsHit": 69523,
+            "scoring": {
+              "ITG": {
+                "clears": 104,
+                "clearedCharts": 54,
+                "topClears": [
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 98.37,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 98.13,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 586468,
+                    "day": "2026-11-11",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 97.92,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 560109,
+                    "day": "2026-10-26",
+                    "title": "White Noise",
+                    "artist": "Disclosure & AlunaGeorge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/white_noise/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1abc8ba1e12d8c85",
+                    "score": 97.74,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 610611,
+                    "day": "2026-11-25",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "bea2f8a1459980f8",
+                    "score": 97.18,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 104,
+                "clearedCharts": 54,
+                "topClears": [
+                  {
+                    "id": 625622,
+                    "day": "2026-12-04",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 97.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 94.79,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 625502,
+                    "day": "2026-12-04",
+                    "title": ".conf",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/conf/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "5a8fd01eed1b08d6",
+                    "score": 94.79,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 94.52,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635105,
+                    "day": "2026-12-08",
+                    "title": "[5612] [11] Aseptiqa",
+                    "artist": "Reku Mochizuki",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_aseptiqa_sx_telperion/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8bdf7ffb7975f2b5",
+                    "score": 94.5,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 104,
+                "clearedCharts": 54,
+                "topClears": [
+                  {
+                    "id": 625622,
+                    "day": "2026-12-04",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95e54356440b0a99",
+                    "score": 93.82,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 625502,
+                    "day": "2026-12-04",
+                    "title": ".conf",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/conf/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "5a8fd01eed1b08d6",
+                    "score": 90.63,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 635105,
+                    "day": "2026-12-08",
+                    "title": "[5612] [11] Aseptiqa",
+                    "artist": "Reku Mochizuki",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_aseptiqa_sx_telperion/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8bdf7ffb7975f2b5",
+                    "score": 90.57,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 90.32,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 90.26,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 246,
+            "charts": 52,
+            "stepsHit": 72997,
+            "scoring": {
+              "ITG": {
+                "clears": 113,
+                "clearedCharts": 51,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 99.65,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 99.63,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 99.28,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612521,
+                    "day": "2026-11-26",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 99.23,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 99.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 113,
+                "clearedCharts": 51,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 98.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 98.16,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 97.02,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 96.98,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 598921,
+                    "day": "2026-11-18",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "b7b7d0a63fac6553",
+                    "score": 96.86,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 113,
+                "clearedCharts": 51,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 598921,
+                    "day": "2026-11-18",
+                    "title": "Everybody Is Shuffling",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/everybody_is_shuffling/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "b7b7d0a63fac6553",
+                    "score": 93.69,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 93.68,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 93.67,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 535,
+            "charts": 59,
+            "stepsHit": 110058,
+            "scoring": {
+              "ITG": {
+                "clears": 210,
+                "clearedCharts": 59,
+                "topClears": [
+                  {
+                    "id": 594939,
+                    "day": "2026-11-16",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 584991,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 99.93,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 595006,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 99.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 99.88,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 210,
+                "clearedCharts": 59,
+                "topClears": [
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 99.42,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 584991,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 99.27,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 588143,
+                    "day": "2026-11-12",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 99.25,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 98.94,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 98.83,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 210,
+                "clearedCharts": 59,
+                "topClears": [
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 97.76,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585230,
+                    "day": "2026-11-10",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ded54c81a7bd03dc",
+                    "score": 97.52,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 594939,
+                    "day": "2026-11-16",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 97.29,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 571395,
+                    "day": "2026-11-02",
+                    "title": "Zada",
+                    "artist": "Merino, Amidst",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zada/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "e4366023583dee0d",
+                    "score": 97.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 96.67,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 235,
+            "charts": 18,
+            "stepsHit": 46675,
+            "scoring": {
+              "ITG": {
+                "clears": 96,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 594909,
+                    "day": "2026-11-16",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 544722,
+                    "day": "2026-10-16",
+                    "title": ".conf",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/conf/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "deecfa0d3cad28ec",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 594983,
+                    "day": "2026-11-16",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 99.93,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 96,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 99.47,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.38,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 594909,
+                    "day": "2026-11-16",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 99.33,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 625410,
+                    "day": "2026-12-04",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 99.33,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 544722,
+                    "day": "2026-10-16",
+                    "title": ".conf",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/conf/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "deecfa0d3cad28ec",
+                    "score": 99.22,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 96,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 98.04,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571403,
+                    "day": "2026-11-02",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 97.45,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 97.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625410,
+                    "day": "2026-12-04",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 97.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 588062,
+                    "day": "2026-11-12",
+                    "title": ".conf",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/conf/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "deecfa0d3cad28ec",
+                    "score": 97.18,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 39,
+            "charts": 5,
+            "stepsHit": 6950,
+            "scoring": {
+              "ITG": {
+                "clears": 18,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 526365,
+                    "day": "2026-10-04",
+                    "title": "Tippy Toes",
+                    "artist": "XG",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249002808_highflyer-s_tech_trails_-_korean_air_2/tippy_toes/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eac59d7154293152",
+                    "score": 99.84,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311367,
+                    "day": "2026-05-14",
+                    "title": "Addicted",
+                    "artist": "Redsign",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238949183_egg_carton/addicted/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "18f0bd48500255dc",
+                    "score": 99.37,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311314,
+                    "day": "2026-05-14",
+                    "title": "021|FS|Footswitch[lv.01] Travel to Future",
+                    "artist": "Neutral Moon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/021-fs-footswitch-lv.01_travel_to_future/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca4ee4fc160e442b",
+                    "score": 95.18,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 94.11,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 18,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 99.63,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 526365,
+                    "day": "2026-10-04",
+                    "title": "Tippy Toes",
+                    "artist": "XG",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249002808_highflyer-s_tech_trails_-_korean_air_2/tippy_toes/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eac59d7154293152",
+                    "score": 98.7,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311367,
+                    "day": "2026-05-14",
+                    "title": "Addicted",
+                    "artist": "Redsign",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238949183_egg_carton/addicted/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "18f0bd48500255dc",
+                    "score": 98.01,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311314,
+                    "day": "2026-05-14",
+                    "title": "021|FS|Footswitch[lv.01] Travel to Future",
+                    "artist": "Neutral Moon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/021-fs-footswitch-lv.01_travel_to_future/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca4ee4fc160e442b",
+                    "score": 93.79,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 92.21,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 18,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 98.28,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311612,
+                    "day": "2026-05-14",
+                    "title": "Tippy Toes",
+                    "artist": "XG",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249002808_highflyer-s_tech_trails_-_korean_air_2/tippy_toes/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eac59d7154293152",
+                    "score": 96.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311367,
+                    "day": "2026-05-14",
+                    "title": "Addicted",
+                    "artist": "Redsign",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238949183_egg_carton/addicted/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "18f0bd48500255dc",
+                    "score": 95.46,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 311314,
+                    "day": "2026-05-14",
+                    "title": "021|FS|Footswitch[lv.01] Travel to Future",
+                    "artist": "Neutral Moon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/021-fs-footswitch-lv.01_travel_to_future/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca4ee4fc160e442b",
+                    "score": 89.06,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS"
+                    ]
+                  },
+                  {
+                    "id": 330020,
+                    "day": "2026-05-24",
+                    "title": "[1368] [07] Bad Routine (Medium)",
+                    "artist": "D.J. Spugna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_bad_routine_sm_4p_salt/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1791049dcef28fb",
+                    "score": 87.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "SS",
@@ -3815,7 +9105,994 @@ export default {
               "count": 5
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 4,
+            "charts": 2,
+            "stepsHit": 788,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 80.2,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 79.78,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 70.46,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 15,
+            "charts": 6,
+            "stepsHit": 8742,
+            "scoring": {
+              "ITG": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 95.38,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 91.42,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635164,
+                    "day": "2026-12-08",
+                    "title": "[6404] [12] Antidote",
+                    "artist": "Style Of Eye & Magnus The Magnus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_antidote_sx_gooseguy123/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8ecb275b8cc82acc",
+                    "score": 90.06,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 92.96,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 89.71,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635164,
+                    "day": "2026-12-08",
+                    "title": "[6404] [12] Antidote",
+                    "artist": "Style Of Eye & Magnus The Magnus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_antidote_sx_gooseguy123/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8ecb275b8cc82acc",
+                    "score": 89.49,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 87.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 635164,
+                    "day": "2026-12-08",
+                    "title": "[6404] [12] Antidote",
+                    "artist": "Style Of Eye & Magnus The Magnus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_antidote_sx_gooseguy123/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8ecb275b8cc82acc",
+                    "score": 83.76,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 612585,
+                    "day": "2026-11-26",
+                    "title": "Casting Circuit",
+                    "artist": "FliZ · imukona",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/casting_circuit/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "3a2490fe6ade1879",
+                    "score": 83.39,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 21,
+            "charts": 7,
+            "stepsHit": 11724,
+            "scoring": {
+              "ITG": {
+                "clears": 18,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 550369,
+                    "day": "2026-10-20",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 96.41,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563117,
+                    "day": "2026-10-28",
+                    "title": "VIBE_CHECK",
+                    "artist": "Cl04k",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/vibe_check/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "49c5a33d243774d9",
+                    "score": 95.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 635212,
+                    "day": "2026-12-08",
+                    "title": "Backstage",
+                    "artist": "lapix feat. 水槽",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903584046_whatsacc/backstage/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849e2a790d6d4fac",
+                    "score": 91.89,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 90.83,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 634994,
+                    "day": "2026-12-08",
+                    "title": "BREAK LAW",
+                    "artist": "Dog Blood",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/break_law/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4ee16167beba4731",
+                    "score": 90.06,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 18,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 585053,
+                    "day": "2026-11-10",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 94.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635212,
+                    "day": "2026-12-08",
+                    "title": "Backstage",
+                    "artist": "lapix feat. 水槽",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903584046_whatsacc/backstage/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849e2a790d6d4fac",
+                    "score": 92.15,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563117,
+                    "day": "2026-10-28",
+                    "title": "VIBE_CHECK",
+                    "artist": "Cl04k",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/vibe_check/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "49c5a33d243774d9",
+                    "score": 91.46,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 634994,
+                    "day": "2026-12-08",
+                    "title": "BREAK LAW",
+                    "artist": "Dog Blood",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/break_law/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4ee16167beba4731",
+                    "score": 90.05,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 88.49,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 18,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 585053,
+                    "day": "2026-11-10",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 90.15,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635212,
+                    "day": "2026-12-08",
+                    "title": "Backstage",
+                    "artist": "lapix feat. 水槽",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903584046_whatsacc/backstage/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849e2a790d6d4fac",
+                    "score": 87.42,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563117,
+                    "day": "2026-10-28",
+                    "title": "VIBE_CHECK",
+                    "artist": "Cl04k",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/vibe_check/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "49c5a33d243774d9",
+                    "score": 85.84,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 634994,
+                    "day": "2026-12-08",
+                    "title": "BREAK LAW",
+                    "artist": "Dog Blood",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/break_law/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4ee16167beba4731",
+                    "score": 83.98,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 81.7,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 60,
+            "charts": 11,
+            "stepsHit": 16014,
+            "scoring": {
+              "ITG": {
+                "clears": 29,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 99.63,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 97.83,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 261054,
+                    "day": "2026-04-18",
+                    "title": "[4857] [10] Pardun",
+                    "artist": "Avilon & NyaniKore feat. Usada Pekora",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_pardun_sx_kekkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5c38ba593ce7cd97",
+                    "score": 95.16,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 598917,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7e840af9adb154fd",
+                    "score": 94.76,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 92.31,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 29,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 98.16,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 95.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 598917,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7e840af9adb154fd",
+                    "score": 94.05,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 261054,
+                    "day": "2026-04-18",
+                    "title": "[4857] [10] Pardun",
+                    "artist": "Avilon & NyaniKore feat. Usada Pekora",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_pardun_sx_kekkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5c38ba593ce7cd97",
+                    "score": 91.03,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 89.87,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 29,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 581560,
+                    "day": "2026-11-08",
+                    "title": "Influenceur",
+                    "artist": "ascendant vierge",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/influenceur/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8813705a3f328f8d",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 612578,
+                    "day": "2026-11-26",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c27acb4290ebb1cf",
+                    "score": 92.13,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 598917,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7e840af9adb154fd",
+                    "score": 89.91,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 261054,
+                    "day": "2026-04-18",
+                    "title": "[4857] [10] Pardun",
+                    "artist": "Avilon & NyaniKore feat. Usada Pekora",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_pardun_sx_kekkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5c38ba593ce7cd97",
+                    "score": 84.67,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 83.56,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 4,
+            "charts": 2,
+            "stepsHit": 895,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 99.53,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 98.16,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 94.76,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "RH",
@@ -4002,7 +10279,1222 @@ export default {
               "count": 4
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 9,
+            "charts": 4,
+            "stepsHit": 4088,
+            "scoring": {
+              "ITG": {
+                "clears": 7,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 612485,
+                    "day": "2026-11-26",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b903b5e230d46ac6",
+                    "score": 97.01,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 563098,
+                    "day": "2026-10-28",
+                    "title": "Don't Do It",
+                    "artist": "longstoryshort",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/don-t_do_it/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "24ba077d5970b058",
+                    "score": 96,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 260576,
+                    "day": "2026-04-18",
+                    "title": "CONTROL",
+                    "artist": ".NET RUN & bauti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/control/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "45b4db226e416264",
+                    "score": 88.61,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 86.26,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 7,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 563098,
+                    "day": "2026-10-28",
+                    "title": "Don't Do It",
+                    "artist": "longstoryshort",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/don-t_do_it/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "24ba077d5970b058",
+                    "score": 93.24,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 610533,
+                    "day": "2026-11-25",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b903b5e230d46ac6",
+                    "score": 92.9,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 635225,
+                    "day": "2026-12-08",
+                    "title": "CONTROL",
+                    "artist": ".NET RUN & bauti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/control/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "45b4db226e416264",
+                    "score": 84.87,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 82.45,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 7,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 563098,
+                    "day": "2026-10-28",
+                    "title": "Don't Do It",
+                    "artist": "longstoryshort",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/don-t_do_it/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "24ba077d5970b058",
+                    "score": 88.47,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 610533,
+                    "day": "2026-11-25",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b903b5e230d46ac6",
+                    "score": 87.72,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 635225,
+                    "day": "2026-12-08",
+                    "title": "CONTROL",
+                    "artist": ".NET RUN & bauti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/control/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "45b4db226e416264",
+                    "score": 77.15,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 72.88,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 22,
+            "charts": 6,
+            "stepsHit": 4759,
+            "scoring": {
+              "ITG": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 284982,
+                    "day": "2026-04-30",
+                    "title": "Burger",
+                    "artist": "Lanova & Xtinctor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/burger_synthtonix_remix/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "46662aa79ed3de86",
+                    "score": 95.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 379839,
+                    "day": "2026-06-21",
+                    "title": "drnfctn",
+                    "artist": "Frums",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753021285276_15gays1pack/drnfctn_cering/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f513fd06729325b4",
+                    "score": 95.73,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 93.71,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 121967,
+                    "day": "2026-02-07",
+                    "title": "214|RH|Rhythm[lv.04] Offbeat Freedom",
+                    "artist": "BeutNoise",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/214-rh-rhythmlv.04_offbeat_freedom/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a0e4e3e1048ec364",
+                    "score": 91.08,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "RH",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 87.39,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 284982,
+                    "day": "2026-04-30",
+                    "title": "Burger",
+                    "artist": "Lanova & Xtinctor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/burger_synthtonix_remix/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "46662aa79ed3de86",
+                    "score": 92.84,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 90.45,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 379839,
+                    "day": "2026-06-21",
+                    "title": "drnfctn",
+                    "artist": "Frums",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753021285276_15gays1pack/drnfctn_cering/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f513fd06729325b4",
+                    "score": 89.62,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 121967,
+                    "day": "2026-02-07",
+                    "title": "214|RH|Rhythm[lv.04] Offbeat Freedom",
+                    "artist": "BeutNoise",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/214-rh-rhythmlv.04_offbeat_freedom/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a0e4e3e1048ec364",
+                    "score": 85.5,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "RH",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 84.64,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 284982,
+                    "day": "2026-04-30",
+                    "title": "Burger",
+                    "artist": "Lanova & Xtinctor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/burger_synthtonix_remix/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "46662aa79ed3de86",
+                    "score": 88.22,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 84.31,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 379839,
+                    "day": "2026-06-21",
+                    "title": "drnfctn",
+                    "artist": "Frums",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753021285276_15gays1pack/drnfctn_cering/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f513fd06729325b4",
+                    "score": 82.76,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 121967,
+                    "day": "2026-02-07",
+                    "title": "214|RH|Rhythm[lv.04] Offbeat Freedom",
+                    "artist": "BeutNoise",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/214-rh-rhythmlv.04_offbeat_freedom/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a0e4e3e1048ec364",
+                    "score": 76.61,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "RH",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 76.18,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 9,
+            "charts": 5,
+            "stepsHit": 4215,
+            "scoring": {
+              "ITG": {
+                "clears": 9,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 560006,
+                    "day": "2026-10-26",
+                    "title": "JA MAN!",
+                    "artist": "Arya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ja_man/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "4e7ecd7aa014b5f3",
+                    "score": 99.03,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 613458,
+                    "day": "2026-11-27",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6a9a0a579512f0c0",
+                    "score": 98.21,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 560024,
+                    "day": "2026-10-26",
+                    "title": "Syrah",
+                    "artist": "IMANU, The Caracal Project & Maria-Lea",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/syrah/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "2c814837b2c3ba0d",
+                    "score": 97.88,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 285306,
+                    "day": "2026-04-30",
+                    "title": "Activate",
+                    "artist": "Deeper Purpose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/activate/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d3a68a1e5e6c7143",
+                    "score": 97.31,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 339114,
+                    "day": "2026-05-29",
+                    "title": "Lose Our Minds",
+                    "artist": "Curbi & Jess Ball",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/lose_our_minds/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ab76a0f8534425ff",
+                    "score": 96.5,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 9,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 560006,
+                    "day": "2026-10-26",
+                    "title": "JA MAN!",
+                    "artist": "Arya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ja_man/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "4e7ecd7aa014b5f3",
+                    "score": 96.35,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 613458,
+                    "day": "2026-11-27",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6a9a0a579512f0c0",
+                    "score": 95.2,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 339314,
+                    "day": "2026-05-29",
+                    "title": "Lose Our Minds",
+                    "artist": "Curbi & Jess Ball",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/lose_our_minds/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ab76a0f8534425ff",
+                    "score": 93.1,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 560024,
+                    "day": "2026-10-26",
+                    "title": "Syrah",
+                    "artist": "IMANU, The Caracal Project & Maria-Lea",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/syrah/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "2c814837b2c3ba0d",
+                    "score": 92.76,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 285306,
+                    "day": "2026-04-30",
+                    "title": "Activate",
+                    "artist": "Deeper Purpose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/activate/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d3a68a1e5e6c7143",
+                    "score": 92.31,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 9,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 560006,
+                    "day": "2026-10-26",
+                    "title": "JA MAN!",
+                    "artist": "Arya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ja_man/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "4e7ecd7aa014b5f3",
+                    "score": 93.21,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 613458,
+                    "day": "2026-11-27",
+                    "title": "HOT DOG CART",
+                    "artist": "Car Sounds",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/hot_dog_cart/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6a9a0a579512f0c0",
+                    "score": 90.95,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 560024,
+                    "day": "2026-10-26",
+                    "title": "Syrah",
+                    "artist": "IMANU, The Caracal Project & Maria-Lea",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/syrah/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "2c814837b2c3ba0d",
+                    "score": 88.18,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 339314,
+                    "day": "2026-05-29",
+                    "title": "Lose Our Minds",
+                    "artist": "Curbi & Jess Ball",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/lose_our_minds/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ab76a0f8534425ff",
+                    "score": 88.15,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 285306,
+                    "day": "2026-04-30",
+                    "title": "Activate",
+                    "artist": "Deeper Purpose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/activate/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d3a68a1e5e6c7143",
+                    "score": 86.7,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 10,
+            "charts": 5,
+            "stepsHit": 3404,
+            "scoring": {
+              "ITG": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 99.32,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 330057,
+                    "day": "2026-05-24",
+                    "title": "222|SWING|[lv.02] MONODY",
+                    "artist": "TheFatRat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/222-swing-lv.02_monody/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a2d99ebf7375c22",
+                    "score": 98.97,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311584,
+                    "day": "2026-05-14",
+                    "title": "File Select",
+                    "artist": "Mykah",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/file_select/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2df066aef2cdeb58",
+                    "score": 98.09,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 243242,
+                    "day": "2026-04-11",
+                    "title": "[2288] [08] Butterflies (Medium)",
+                    "artist": "Skrillex, Starrah, & Four Tet",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_butterflies_sm_dimo/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd20fa5462ea1345",
+                    "score": 97.96,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 559907,
+                    "day": "2026-10-26",
+                    "title": "Slow Down",
+                    "artist": "Whats Gud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/slow_down/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b38eb32a817ba778",
+                    "score": 97.64,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 97.36,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 559907,
+                    "day": "2026-10-26",
+                    "title": "Slow Down",
+                    "artist": "Whats Gud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/slow_down/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b38eb32a817ba778",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 330057,
+                    "day": "2026-05-24",
+                    "title": "222|SWING|[lv.02] MONODY",
+                    "artist": "TheFatRat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/222-swing-lv.02_monody/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a2d99ebf7375c22",
+                    "score": 95.18,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311584,
+                    "day": "2026-05-14",
+                    "title": "File Select",
+                    "artist": "Mykah",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/file_select/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2df066aef2cdeb58",
+                    "score": 94.34,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 243242,
+                    "day": "2026-04-11",
+                    "title": "[2288] [08] Butterflies (Medium)",
+                    "artist": "Skrillex, Starrah, & Four Tet",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_butterflies_sm_dimo/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd20fa5462ea1345",
+                    "score": 92.58,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 8,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 330040,
+                    "day": "2026-05-24",
+                    "title": "[2348] [08] Suit Up (Medium)",
+                    "artist": "Distayne, Exobolt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_suit_up_sm_shpadoinkle/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "9d568ff9fa0bd946",
+                    "score": 93.81,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 559907,
+                    "day": "2026-10-26",
+                    "title": "Slow Down",
+                    "artist": "Whats Gud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/slow_down/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b38eb32a817ba778",
+                    "score": 91.71,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 330057,
+                    "day": "2026-05-24",
+                    "title": "222|SWING|[lv.02] MONODY",
+                    "artist": "TheFatRat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/222-swing-lv.02_monody/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a2d99ebf7375c22",
+                    "score": 91.66,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "RH",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 311584,
+                    "day": "2026-05-14",
+                    "title": "File Select",
+                    "artist": "Mykah",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/file_select/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2df066aef2cdeb58",
+                    "score": 89.24,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  },
+                  {
+                    "id": 243242,
+                    "day": "2026-04-11",
+                    "title": "[2288] [08] Butterflies (Medium)",
+                    "artist": "Skrillex, Starrah, & Four Tet",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_butterflies_sm_dimo/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd20fa5462ea1345",
+                    "score": 87.12,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 2,
+            "charts": 1,
+            "stepsHit": 314,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295240,
+                    "day": "2026-05-05",
+                    "title": "ヒミツダイヤル",
+                    "artist": "ここなつ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766365689437_gpop-s_pack_of_original_pad_sims_iv/himitsu_dial/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "234d15be55e50eed",
+                    "score": 98.97,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295240,
+                    "day": "2026-05-05",
+                    "title": "ヒミツダイヤル",
+                    "artist": "ここなつ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766365689437_gpop-s_pack_of_original_pad_sims_iv/himitsu_dial/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "234d15be55e50eed",
+                    "score": 95.84,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295240,
+                    "day": "2026-05-05",
+                    "title": "ヒミツダイヤル",
+                    "artist": "ここなつ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1766365689437_gpop-s_pack_of_original_pad_sims_iv/himitsu_dial/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "234d15be55e50eed",
+                    "score": 91.94,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "RH"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BU",
@@ -4193,7 +11685,919 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 12,
+            "charts": 5,
+            "stepsHit": 4109,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 502281,
+                    "day": "2026-09-18",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 88.69,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 243412,
+                    "day": "2026-04-11",
+                    "title": "[6205] [12] Darkside (Hard)",
+                    "artist": "Dropgun, Do It Big, Arikakito",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b8ef4218002520e5",
+                    "score": 84.3,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 84.15,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 295357,
+                    "day": "2026-05-05",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 82.92,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 243412,
+                    "day": "2026-04-11",
+                    "title": "[6205] [12] Darkside (Hard)",
+                    "artist": "Dropgun, Do It Big, Arikakito",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b8ef4218002520e5",
+                    "score": 81.44,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 80.86,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 295357,
+                    "day": "2026-05-05",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 74.19,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 243412,
+                    "day": "2026-04-11",
+                    "title": "[6205] [12] Darkside (Hard)",
+                    "artist": "Dropgun, Do It Big, Arikakito",
+                    "banner": "https://assets.arrowcloud.dance/packs/1779629114672_itl_online_2026/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b8ef4218002520e5",
+                    "score": 71.57,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 71.27,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 12,
+            "charts": 8,
+            "stepsHit": 5215,
+            "scoring": {
+              "ITG": {
+                "clears": 8,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 574607,
+                    "day": "2026-11-04",
+                    "title": "Kotake & Koume's Theme",
+                    "artist": "Vector U",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/kotake_-_koume-s_theme/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d8af9e16da4e23a",
+                    "score": 94.88,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 94.75,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 92.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 92.71,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  },
+                  {
+                    "id": 375190,
+                    "day": "2026-06-19",
+                    "title": "[5717] [11] All Yours",
+                    "artist": "Tennyson",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_all_yours_sx_benpai/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc0c095cde9eb3e2",
+                    "score": 91.95,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "BU",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 8,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 574607,
+                    "day": "2026-11-04",
+                    "title": "Kotake & Koume's Theme",
+                    "artist": "Vector U",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/kotake_-_koume-s_theme/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d8af9e16da4e23a",
+                    "score": 92.04,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375190,
+                    "day": "2026-06-19",
+                    "title": "[5717] [11] All Yours",
+                    "artist": "Tennyson",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_all_yours_sx_benpai/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc0c095cde9eb3e2",
+                    "score": 90.23,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 88.05,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 87.86,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 86.36,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 8,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 574607,
+                    "day": "2026-11-04",
+                    "title": "Kotake & Koume's Theme",
+                    "artist": "Vector U",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/kotake_-_koume-s_theme/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d8af9e16da4e23a",
+                    "score": 86.59,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375190,
+                    "day": "2026-06-19",
+                    "title": "[5717] [11] All Yours",
+                    "artist": "Tennyson",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_all_yours_sx_benpai/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc0c095cde9eb3e2",
+                    "score": 84.48,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "BU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 80.65,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 79.73,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 78,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 14,
+            "charts": 8,
+            "stepsHit": 5652,
+            "scoring": {
+              "ITG": {
+                "clears": 11,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 97.42,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 339326,
+                    "day": "2026-05-29",
+                    "title": "[4711] [10] being torn the sky",
+                    "artist": "猫叉Master+ feat.JUNE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753240313991_itl_online_2025/10_being_torn_the_sky_sx_rakkiicb/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "bedafbfbe5fab053",
+                    "score": 93.4,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 92.31,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 285569,
+                    "day": "2026-04-30",
+                    "title": "[4591] [10] 唱",
+                    "artist": "Ado",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_show_sx_valex/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e84b8d1d011ed2f3",
+                    "score": 92.28,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 11,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 96.07,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 93.78,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 89.87,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 507511,
+                    "day": "2026-09-22",
+                    "title": "Momentum",
+                    "artist": "Northern Born",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d42814781ad5f1b6",
+                    "score": 88.92,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BU",
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 285569,
+                    "day": "2026-04-30",
+                    "title": "[4591] [10] 唱",
+                    "artist": "Ado",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_show_sx_valex/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e84b8d1d011ed2f3",
+                    "score": 87.95,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 11,
+                "clearedCharts": 7,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 92.35,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 88.84,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 624031,
+                    "day": "2026-12-03",
+                    "title": "The Visitors",
+                    "artist": "Earthcry",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f7c6331e9fad6cec",
+                    "score": 83.56,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "SS",
+                      "BU",
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 507511,
+                    "day": "2026-09-22",
+                    "title": "Momentum",
+                    "artist": "Northern Born",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d42814781ad5f1b6",
+                    "score": 82,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BU",
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 285569,
+                    "day": "2026-04-30",
+                    "title": "[4591] [10] 唱",
+                    "artist": "Ado",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_show_sx_valex/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e84b8d1d011ed2f3",
+                    "score": 80.49,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 430,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 326419,
+                    "day": "2026-05-22",
+                    "title": "[2648] [08] Snow White",
+                    "artist": "Roughsketch",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_snow_white_sx_d0omsday/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a98d361e86267c40",
+                    "score": 96.18,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 326419,
+                    "day": "2026-05-22",
+                    "title": "[2648] [08] Snow White",
+                    "artist": "Roughsketch",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_snow_white_sx_d0omsday/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a98d361e86267c40",
+                    "score": 91.47,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 326419,
+                    "day": "2026-05-22",
+                    "title": "[2648] [08] Snow White",
+                    "artist": "Roughsketch",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/08_snow_white_sx_d0omsday/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a98d361e86267c40",
+                    "score": 85.34,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BT",
@@ -4377,7 +12781,1005 @@ export default {
               "count": 3
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 7,
+            "charts": 3,
+            "stepsHit": 4963,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 94.63,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 635175,
+                    "day": "2026-12-08",
+                    "title": "Godspeed",
+                    "artist": "BT, Grum",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903009833_everlasting_memories/godspeed/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "596b42ed8317d9b8",
+                    "score": 90.48,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 86.33,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 93.51,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 635175,
+                    "day": "2026-12-08",
+                    "title": "Godspeed",
+                    "artist": "BT, Grum",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903009833_everlasting_memories/godspeed/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "596b42ed8317d9b8",
+                    "score": 89.53,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 83.16,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 89.07,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 635175,
+                    "day": "2026-12-08",
+                    "title": "Godspeed",
+                    "artist": "BT, Grum",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903009833_everlasting_memories/godspeed/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "596b42ed8317d9b8",
+                    "score": 83.95,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 635128,
+                    "day": "2026-12-08",
+                    "title": "[6642] [12] Escape",
+                    "artist": "Au5",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_escape_sx_a._astral/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "11d286c2635f7d33",
+                    "score": 74.31,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 20,
+            "charts": 9,
+            "stepsHit": 7617,
+            "scoring": {
+              "ITG": {
+                "clears": 11,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 98.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 96.02,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612710,
+                    "day": "2026-11-26",
+                    "title": "Beneath The Surface",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/beneath_the_surface/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e11ef5ff48600337",
+                    "score": 94.68,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 91.99,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 419820,
+                    "day": "2026-07-21",
+                    "title": "With u",
+                    "artist": "moyu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239045957_egg_carton_2/with_u/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "95239d856bc7f043",
+                    "score": 89.33,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 11,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 95.65,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 93.84,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 91.34,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612710,
+                    "day": "2026-11-26",
+                    "title": "Beneath The Surface",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/beneath_the_surface/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e11ef5ff48600337",
+                    "score": 90.3,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 419820,
+                    "day": "2026-07-21",
+                    "title": "With u",
+                    "artist": "moyu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239045957_egg_carton_2/with_u/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "95239d856bc7f043",
+                    "score": 85.25,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 11,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 563109,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "997ba8aa0578ef85",
+                    "score": 92.12,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 88.95,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 85.96,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612710,
+                    "day": "2026-11-26",
+                    "title": "Beneath The Surface",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/beneath_the_surface/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e11ef5ff48600337",
+                    "score": 84.05,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 419820,
+                    "day": "2026-07-21",
+                    "title": "With u",
+                    "artist": "moyu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239045957_egg_carton_2/with_u/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "95239d856bc7f043",
+                    "score": 76.89,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 10,
+            "charts": 3,
+            "stepsHit": 6331,
+            "scoring": {
+              "ITG": {
+                "clears": 7,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 99.65,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 495939,
+                    "day": "2026-09-13",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "206e009fa9918ef4",
+                    "score": 93.47,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 295437,
+                    "day": "2026-05-05",
+                    "title": "[5250] [10] Exquisite",
+                    "artist": "MrKoolTrix",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_exquisite_sx_shpadoinkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1d90542e3aa079a7",
+                    "score": 85.55,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 7,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 98.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 495939,
+                    "day": "2026-09-13",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "206e009fa9918ef4",
+                    "score": 91.48,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 295437,
+                    "day": "2026-05-05",
+                    "title": "[5250] [10] Exquisite",
+                    "artist": "MrKoolTrix",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_exquisite_sx_shpadoinkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1d90542e3aa079a7",
+                    "score": 81.98,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 7,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 495939,
+                    "day": "2026-09-13",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "206e009fa9918ef4",
+                    "score": 86.31,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 295437,
+                    "day": "2026-05-05",
+                    "title": "[5250] [10] Exquisite",
+                    "artist": "MrKoolTrix",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_exquisite_sx_shpadoinkle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1d90542e3aa079a7",
+                    "score": 72.74,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 75,
+            "charts": 8,
+            "stepsHit": 13105,
+            "scoring": {
+              "ITG": {
+                "clears": 26,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 594939,
+                    "day": "2026-11-16",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 531016,
+                    "day": "2026-10-07",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "41485551bf3b614a",
+                    "score": 99.64,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 563035,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "fd516ffd19aed29e",
+                    "score": 99.34,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 612367,
+                    "day": "2026-11-26",
+                    "title": "ETERNITY",
+                    "artist": "RXMALIAN · Scxrpi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/eternity/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "0ce1831863b63978",
+                    "score": 99.28,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 613470,
+                    "day": "2026-11-27",
+                    "title": "Beneath The Surface",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/beneath_the_surface/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "bd9fc3234730a8be",
+                    "score": 96.35,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 26,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 588143,
+                    "day": "2026-11-12",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 99.25,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 634967,
+                    "day": "2026-12-08",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "41485551bf3b614a",
+                    "score": 98.77,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 610431,
+                    "day": "2026-11-25",
+                    "title": "ETERNITY",
+                    "artist": "RXMALIAN · Scxrpi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/eternity/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "0ce1831863b63978",
+                    "score": 97.64,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 563035,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "fd516ffd19aed29e",
+                    "score": 96.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 559999,
+                    "day": "2026-10-26",
+                    "title": "Don't Do It",
+                    "artist": "longstoryshort",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/don-t_do_it/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "5ffb21fa754bc584",
+                    "score": 94.99,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BT"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 26,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 594939,
+                    "day": "2026-11-16",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4672e202388a5fec",
+                    "score": 97.29,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 634967,
+                    "day": "2026-12-08",
+                    "title": "u-know",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/u-know/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "41485551bf3b614a",
+                    "score": 96.51,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 610431,
+                    "day": "2026-11-25",
+                    "title": "ETERNITY",
+                    "artist": "RXMALIAN · Scxrpi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/eternity/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "0ce1831863b63978",
+                    "score": 94.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 563035,
+                    "day": "2026-10-28",
+                    "title": "THE CREATURE",
+                    "artist": "euphee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/the_creature/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "fd516ffd19aed29e",
+                    "score": 94.04,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "BT"
+                    ]
+                  },
+                  {
+                    "id": 559999,
+                    "day": "2026-10-26",
+                    "title": "Don't Do It",
+                    "artist": "longstoryshort",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/don-t_do_it/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "5ffb21fa754bc584",
+                    "score": 91.82,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BT"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BXF",
@@ -4560,7 +13962,1107 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 7,
+            "charts": 5,
+            "stepsHit": 5179,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 87.22,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 86.1,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 420052,
+                    "day": "2026-07-21",
+                    "title": "Rude Buster",
+                    "artist": "Lufus",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "71e8f8702425f8e5",
+                    "score": 85.44,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 84.15,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 84.13,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 83.91,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 420052,
+                    "day": "2026-07-21",
+                    "title": "Rude Buster",
+                    "artist": "Lufus",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "71e8f8702425f8e5",
+                    "score": 81.19,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 80.86,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 76.33,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 76.07,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 420052,
+                    "day": "2026-07-21",
+                    "title": "Rude Buster",
+                    "artist": "Lufus",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "71e8f8702425f8e5",
+                    "score": 71.47,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 71.27,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 42,
+            "charts": 6,
+            "stepsHit": 11726,
+            "scoring": {
+              "ITG": {
+                "clears": 21,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 444345,
+                    "day": "2026-08-08",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b9d6ea3b9016184e",
+                    "score": 98.07,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478176,
+                    "day": "2026-08-31",
+                    "title": "High",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764160703102_kommunism/high/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "13266a502147ed98",
+                    "score": 97.24,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 90.83,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 507517,
+                    "day": "2026-09-22",
+                    "title": "Sleepless",
+                    "artist": "Pixel Terror, Chime, Teminite",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d22f694cfa70c80a",
+                    "score": 86.77,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 78.79,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 21,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 478176,
+                    "day": "2026-08-31",
+                    "title": "High",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764160703102_kommunism/high/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "13266a502147ed98",
+                    "score": 94.8,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 444345,
+                    "day": "2026-08-08",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b9d6ea3b9016184e",
+                    "score": 93.96,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 88.49,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 624019,
+                    "day": "2026-12-03",
+                    "title": "Sleepless",
+                    "artist": "Pixel Terror, Chime, Teminite",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d22f694cfa70c80a",
+                    "score": 85.64,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 80.02,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 21,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 478176,
+                    "day": "2026-08-31",
+                    "title": "High",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764160703102_kommunism/high/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "13266a502147ed98",
+                    "score": 90.46,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 444345,
+                    "day": "2026-08-08",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b9d6ea3b9016184e",
+                    "score": 89.01,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 81.7,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 624019,
+                    "day": "2026-12-03",
+                    "title": "Sleepless",
+                    "artist": "Pixel Terror, Chime, Teminite",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d22f694cfa70c80a",
+                    "score": 78.66,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 70.7,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 69,
+            "charts": 14,
+            "stepsHit": 24990,
+            "scoring": {
+              "ITG": {
+                "clears": 46,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 511072,
+                    "day": "2026-09-24",
+                    "title": "Get Lucky",
+                    "artist": "Loi",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "468090a73af8a09a",
+                    "score": 98.09,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 98.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  },
+                  {
+                    "id": 574697,
+                    "day": "2026-11-04",
+                    "title": "Safe & Sound",
+                    "artist": "Mesto",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247478133_wafles_tech_frenzy/safe_-_sound/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f07b623a9324570d",
+                    "score": 98.02,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 507521,
+                    "day": "2026-09-22",
+                    "title": "Catch The Fire",
+                    "artist": "Ferris Pier, JUNG",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "484b9a5ade50984c",
+                    "score": 95.94,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BXF",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 507504,
+                    "day": "2026-09-22",
+                    "title": "Arc",
+                    "artist": "Savant",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c4b7b9e54a4fedd8",
+                    "score": 93.76,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 46,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 509019,
+                    "day": "2026-09-23",
+                    "title": "Get Lucky",
+                    "artist": "Loi",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "468090a73af8a09a",
+                    "score": 95.42,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 574697,
+                    "day": "2026-11-04",
+                    "title": "Safe & Sound",
+                    "artist": "Mesto",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247478133_wafles_tech_frenzy/safe_-_sound/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f07b623a9324570d",
+                    "score": 95.12,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 95.03,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  },
+                  {
+                    "id": 507521,
+                    "day": "2026-09-22",
+                    "title": "Catch The Fire",
+                    "artist": "Ferris Pier, JUNG",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "484b9a5ade50984c",
+                    "score": 93,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BXF",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 507513,
+                    "day": "2026-09-22",
+                    "title": "Papi",
+                    "artist": "Meneo",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c434ea969418a8af",
+                    "score": 92.21,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 46,
+                "clearedCharts": 12,
+                "topClears": [
+                  {
+                    "id": 509019,
+                    "day": "2026-09-23",
+                    "title": "Get Lucky",
+                    "artist": "Loi",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "468090a73af8a09a",
+                    "score": 91.51,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 574697,
+                    "day": "2026-11-04",
+                    "title": "Safe & Sound",
+                    "artist": "Mesto",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247478133_wafles_tech_frenzy/safe_-_sound/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f07b623a9324570d",
+                    "score": 91.15,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 90.96,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  },
+                  {
+                    "id": 507521,
+                    "day": "2026-09-22",
+                    "title": "Catch The Fire",
+                    "artist": "Ferris Pier, JUNG",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "484b9a5ade50984c",
+                    "score": 88.02,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BXF",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 507513,
+                    "day": "2026-09-22",
+                    "title": "Papi",
+                    "artist": "Meneo",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c434ea969418a8af",
+                    "score": 86.87,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 30,
+            "charts": 4,
+            "stepsHit": 11952,
+            "scoring": {
+              "ITG": {
+                "clears": 22,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 509075,
+                    "day": "2026-09-23",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 99.78,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 330128,
+                    "day": "2026-05-24",
+                    "title": "Let Me Go",
+                    "artist": "Chime, Franky Nuts, Oliverse",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a4c110b8d1d72d4a",
+                    "score": 97.7,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 622556,
+                    "day": "2026-12-02",
+                    "title": "Bring Back The Summer",
+                    "artist": "Rat City, JIM",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d40f49275761e438",
+                    "score": 94.64,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BT",
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 507524,
+                    "day": "2026-09-22",
+                    "title": "Sweet N' Psycho",
+                    "artist": "SCARLET",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3ba556caad9458c2",
+                    "score": 85.35,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 22,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 511067,
+                    "day": "2026-09-24",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 98.39,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 527795,
+                    "day": "2026-10-05",
+                    "title": "Let Me Go",
+                    "artist": "Chime, Franky Nuts, Oliverse",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a4c110b8d1d72d4a",
+                    "score": 96.29,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 622556,
+                    "day": "2026-12-02",
+                    "title": "Bring Back The Summer",
+                    "artist": "Rat City, JIM",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d40f49275761e438",
+                    "score": 94.47,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BT",
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 507524,
+                    "day": "2026-09-22",
+                    "title": "Sweet N' Psycho",
+                    "artist": "SCARLET",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3ba556caad9458c2",
+                    "score": 87.13,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 22,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 509075,
+                    "day": "2026-09-23",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 95.9,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 527795,
+                    "day": "2026-10-05",
+                    "title": "Let Me Go",
+                    "artist": "Chime, Franky Nuts, Oliverse",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "a4c110b8d1d72d4a",
+                    "score": 93.14,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF"
+                    ]
+                  },
+                  {
+                    "id": 622556,
+                    "day": "2026-12-02",
+                    "title": "Bring Back The Summer",
+                    "artist": "Rat City, JIM",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d40f49275761e438",
+                    "score": 91.04,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BT",
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 507524,
+                    "day": "2026-09-22",
+                    "title": "Sweet N' Psycho",
+                    "artist": "SCARLET",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3ba556caad9458c2",
+                    "score": 80.75,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BRFS",
@@ -4744,7 +15246,89 @@ export default {
               "count": 4
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 10,
+            "plays": 8,
+            "charts": 1,
+            "stepsHit": 2542,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 87.39,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 84.64,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 623995,
+                    "day": "2026-12-03",
+                    "title": "Tulum",
+                    "artist": "Deep Chills",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/tulum/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "81788fcdcee67983",
+                    "score": 76.18,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "RH",
+                      "BRFS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "JU",
@@ -4926,7 +15510,850 @@ export default {
               "count": 4
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 7,
+            "charts": 3,
+            "stepsHit": 3385,
+            "scoring": {
+              "ITG": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 98.21,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 93.41,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 635036,
+                    "day": "2026-12-08",
+                    "title": "[5996] [11] Speed Dating (Hard)",
+                    "artist": "DJ Sugarush, Jai Piccone, Hotel Rubio",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_speed_dating_sh_midtown/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f112b9a710726b1e",
+                    "score": 90.32,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 95.99,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 635036,
+                    "day": "2026-12-08",
+                    "title": "[5996] [11] Speed Dating (Hard)",
+                    "artist": "DJ Sugarush, Jai Piccone, Hotel Rubio",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_speed_dating_sh_midtown/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f112b9a710726b1e",
+                    "score": 91.16,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 88.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 6,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 635028,
+                    "day": "2026-12-08",
+                    "title": "Stupid (can't run from the urge)",
+                    "artist": "underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/stupid_cant_run_from_the_urge_starunderscore/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088706b3f8e93f4d",
+                    "score": 91.96,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 635036,
+                    "day": "2026-12-08",
+                    "title": "[5996] [11] Speed Dating (Hard)",
+                    "artist": "DJ Sugarush, Jai Piccone, Hotel Rubio",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_speed_dating_sh_midtown/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f112b9a710726b1e",
+                    "score": 86.32,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 81.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 14,
+            "charts": 6,
+            "stepsHit": 2748,
+            "scoring": {
+              "ITG": {
+                "clears": 6,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 353610,
+                    "day": "2026-06-06",
+                    "title": "[4491] [10] Ska Cha Cha",
+                    "artist": "Hideki Naganuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_ska_cha_cha_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd68766059b3123d",
+                    "score": 95.59,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 93.71,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 44869,
+                    "day": "2025-12-18",
+                    "title": "Your Body",
+                    "artist": "Valentino Khan & Nitti Gritti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/your_body/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "212a71f4eb1f8409",
+                    "score": 93.58,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 527837,
+                    "day": "2026-10-05",
+                    "title": "[4801] [10] More",
+                    "artist": "The Haunt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_more_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ce58f53eb25f4c8a",
+                    "score": 91.69,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 6,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 96.07,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 527837,
+                    "day": "2026-10-05",
+                    "title": "[4801] [10] More",
+                    "artist": "The Haunt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_more_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ce58f53eb25f4c8a",
+                    "score": 92.62,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 353610,
+                    "day": "2026-06-06",
+                    "title": "[4491] [10] Ska Cha Cha",
+                    "artist": "Hideki Naganuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_ska_cha_cha_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd68766059b3123d",
+                    "score": 92.17,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 90.45,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 44869,
+                    "day": "2025-12-18",
+                    "title": "Your Body",
+                    "artist": "Valentino Khan & Nitti Gritti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/your_body/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "212a71f4eb1f8409",
+                    "score": 87.55,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 6,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 92.35,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 527837,
+                    "day": "2026-10-05",
+                    "title": "[4801] [10] More",
+                    "artist": "The Haunt",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_more_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ce58f53eb25f4c8a",
+                    "score": 88.67,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 353610,
+                    "day": "2026-06-06",
+                    "title": "[4491] [10] Ska Cha Cha",
+                    "artist": "Hideki Naganuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_ska_cha_cha_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cd68766059b3123d",
+                    "score": 87.28,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 353554,
+                    "day": "2026-06-06",
+                    "title": "[7801] [10] Springbloom",
+                    "artist": "Spehs",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/10_springbloom_sx_telperion/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e0f41cfe962b09d1",
+                    "score": 84.31,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "RH",
+                      "JU",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 44869,
+                    "day": "2025-12-18",
+                    "title": "Your Body",
+                    "artist": "Valentino Khan & Nitti Gritti",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753237597576_tech_heavy_charts_2/your_body/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "212a71f4eb1f8409",
+                    "score": 80.02,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BR",
+                      "JU"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 3,
+            "charts": 2,
+            "stepsHit": 1210,
+            "scoring": {
+              "ITG": {
+                "clears": 3,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 210175,
+                    "day": "2026-03-29",
+                    "title": "[3199] [09] イェイ！イェイ！イェイ！",
+                    "artist": "吉田仁美",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_yay_yay_yay_sx_create/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3bb3a7be5b32b69a",
+                    "score": 97.86,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 95.49,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 3,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 295286,
+                    "day": "2026-05-05",
+                    "title": "[3199] [09] イェイ！イェイ！イェイ！",
+                    "artist": "吉田仁美",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_yay_yay_yay_sx_create/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3bb3a7be5b32b69a",
+                    "score": 94.66,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 93.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 3,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 295286,
+                    "day": "2026-05-05",
+                    "title": "[3199] [09] イェイ！イェイ！イェイ！",
+                    "artist": "吉田仁美",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_yay_yay_yay_sx_create/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3bb3a7be5b32b69a",
+                    "score": 90.34,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 88.76,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 3,
+            "charts": 2,
+            "stepsHit": 306,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 260920,
+                    "day": "2026-04-18",
+                    "title": "151|JU|Jump[lv.01] By My Side",
+                    "artist": "Synthion feat. Nini Yuuna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/151-ju-jumplv.01_by_my_side/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "480e9d8d2577d764",
+                    "score": 97.02,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 260920,
+                    "day": "2026-04-18",
+                    "title": "151|JU|Jump[lv.01] By My Side",
+                    "artist": "Synthion feat. Nini Yuuna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/151-ju-jumplv.01_by_my_side/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "480e9d8d2577d764",
+                    "score": 93.79,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 260920,
+                    "day": "2026-04-18",
+                    "title": "151|JU|Jump[lv.01] By My Side",
+                    "artist": "Synthion feat. Nini Yuuna",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/151-ju-jumplv.01_by_my_side/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "480e9d8d2577d764",
+                    "score": 89.39,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 4,
+            "charts": 2,
+            "stepsHit": 1202,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 437619,
+                    "day": "2026-08-03",
+                    "title": "[1406] [07] Your Idol (Hard)",
+                    "artist": "Saja Boys",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_your_idol_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "63f72efab9887458",
+                    "score": 99.61,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 326335,
+                    "day": "2026-05-22",
+                    "title": "[1460] [07] シカ色デイズ (Hard)",
+                    "artist": "シカ部",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_shikairo_days_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c9a9e2985140cd5c",
+                    "score": 99.24,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 437619,
+                    "day": "2026-08-03",
+                    "title": "[1406] [07] Your Idol (Hard)",
+                    "artist": "Saja Boys",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_your_idol_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "63f72efab9887458",
+                    "score": 97.29,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 326335,
+                    "day": "2026-05-22",
+                    "title": "[1460] [07] シカ色デイズ (Hard)",
+                    "artist": "シカ部",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_shikairo_days_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c9a9e2985140cd5c",
+                    "score": 96.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 437619,
+                    "day": "2026-08-03",
+                    "title": "[1406] [07] Your Idol (Hard)",
+                    "artist": "Saja Boys",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_your_idol_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "63f72efab9887458",
+                    "score": 93.62,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  },
+                  {
+                    "id": 326335,
+                    "day": "2026-05-22",
+                    "title": "[1460] [07] シカ色デイズ (Hard)",
+                    "artist": "シカ部",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_shikairo_days_sh_lisek/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c9a9e2985140cd5c",
+                    "score": 92.42,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JU"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "SJ",
@@ -5112,7 +16539,843 @@ export default {
               "count": 3
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 4,
+            "charts": 4,
+            "stepsHit": 1591,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 88.39,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 84.15,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 82.82,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 80.86,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 72.96,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 71.27,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 5,
+            "charts": 3,
+            "stepsHit": 2451,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 295463,
+                    "day": "2026-05-05",
+                    "title": "Alxaid",
+                    "artist": "Renpul",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247803025_c-s_mildly_malevolent_files/alxaid_v2/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e48f9c243e7fdc7",
+                    "score": 87.28,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 86.45,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 86.26,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 295463,
+                    "day": "2026-05-05",
+                    "title": "Alxaid",
+                    "artist": "Renpul",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247803025_c-s_mildly_malevolent_files/alxaid_v2/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e48f9c243e7fdc7",
+                    "score": 83.7,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 82.45,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 81.8,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 295463,
+                    "day": "2026-05-05",
+                    "title": "Alxaid",
+                    "artist": "Renpul",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247803025_c-s_mildly_malevolent_files/alxaid_v2/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8e48f9c243e7fdc7",
+                    "score": 74.77,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 375352,
+                    "day": "2026-06-19",
+                    "title": "Insides",
+                    "artist": "Virtual Riot",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1754049463002_beat_-_flow/insides/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "00a47771c2c47f3a",
+                    "score": 72.88,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "RH",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 72.37,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 2,
+            "charts": 2,
+            "stepsHit": 1141,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 260654,
+                    "day": "2026-04-18",
+                    "title": "イガク",
+                    "artist": "原口沙輔 ft. Kasane Teto",
+                    "banner": "https://assets.arrowcloud.dance/packs/1764116844254_pack.dat.3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "df115cf485fc76d6",
+                    "score": 88.96,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 503297,
+                    "day": "2026-09-19",
+                    "title": "CDXOTA",
+                    "artist": "Boys Noize, Locked Club, Me Jesmay",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/cdxota/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dc69af99a03fff67",
+                    "score": 81.73,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 260654,
+                    "day": "2026-04-18",
+                    "title": "イガク",
+                    "artist": "原口沙輔 ft. Kasane Teto",
+                    "banner": "https://assets.arrowcloud.dance/packs/1764116844254_pack.dat.3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "df115cf485fc76d6",
+                    "score": 87.64,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 503297,
+                    "day": "2026-09-19",
+                    "title": "CDXOTA",
+                    "artist": "Boys Noize, Locked Club, Me Jesmay",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/cdxota/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dc69af99a03fff67",
+                    "score": 82.06,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 260654,
+                    "day": "2026-04-18",
+                    "title": "イガク",
+                    "artist": "原口沙輔 ft. Kasane Teto",
+                    "banner": "https://assets.arrowcloud.dance/packs/1764116844254_pack.dat.3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "df115cf485fc76d6",
+                    "score": 80.82,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 503297,
+                    "day": "2026-09-19",
+                    "title": "CDXOTA",
+                    "artist": "Boys Noize, Locked Club, Me Jesmay",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/cdxota/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dc69af99a03fff67",
+                    "score": 73.47,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 3,
+            "charts": 1,
+            "stepsHit": 895,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 99.53,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 98.16,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625631,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9e51fa53972ddadc",
+                    "score": 94.76,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 41,
+            "charts": 3,
+            "stepsHit": 8392,
+            "scoring": {
+              "ITG": {
+                "clears": 19,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 594909,
+                    "day": "2026-11-16",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 19,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 99.47,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.38,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 594909,
+                    "day": "2026-11-16",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 99.33,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 19,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 98.04,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571403,
+                    "day": "2026-11-02",
+                    "title": "Vitalize",
+                    "artist": "sponzi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7387fa52ab9e7340",
+                    "score": 97.45,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 97.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 3,
+            "charts": 1,
+            "stepsHit": 1329,
+            "scoring": {
+              "ITG": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 99.55,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 97.71,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 3,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 94.68,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "SW",
@@ -5300,7 +17563,312 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 2,
+            "charts": 1,
+            "stepsHit": 1391,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 98.37,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 94.79,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 625665,
+                    "day": "2026-12-04",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "95fbb97863f06739",
+                    "score": 90.26,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 4,
+            "charts": 1,
+            "stepsHit": 1075,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 612571,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "23d99f2bc1503670",
+                    "score": 97.14,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 612571,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "23d99f2bc1503670",
+                    "score": 94.04,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 612571,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "23d99f2bc1503670",
+                    "score": 89.41,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SW"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 23,
+            "charts": 2,
+            "stepsHit": 2569,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 543348,
+                    "day": "2026-10-15",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ce2a5946c0e793ad",
+                    "score": 99.24,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 612542,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "414ddc58eb8f6871",
+                    "score": 98.35,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "SW",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 543348,
+                    "day": "2026-10-15",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ce2a5946c0e793ad",
+                    "score": 97.36,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 612542,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "414ddc58eb8f6871",
+                    "score": 95.2,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "SW",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 543348,
+                    "day": "2026-10-15",
+                    "title": "Give It To Me",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/give_it_to_me/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ce2a5946c0e793ad",
+                    "score": 94.43,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SW"
+                    ]
+                  },
+                  {
+                    "id": 612542,
+                    "day": "2026-11-26",
+                    "title": "PERO PERO CANDY",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/pero_pero_candy/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "414ddc58eb8f6871",
+                    "score": 91.13,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "SW",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "FL",
@@ -5491,7 +18059,381 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 3,
+            "charts": 3,
+            "stepsHit": 1990,
+            "scoring": {
+              "ITG": {
+                "clears": 3,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 94.75,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 92.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 92.71,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 3,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 88.05,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 87.86,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 86.36,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 3,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 375347,
+                    "day": "2026-06-19",
+                    "title": "Wagering Lights",
+                    "artist": "Disasterpeace feat. Derris-Kharlan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771574997208_mute_sims_x2/wagering_lights/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e554c824a9c9f839",
+                    "score": 80.65,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 79.73,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 375276,
+                    "day": "2026-06-19",
+                    "title": "[5998] [11] Dependencia",
+                    "artist": "Halv",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_dependencia_sx_hubert/banner.jpg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a9bc419389df4ca7",
+                    "score": 78,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "BU",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 7,
+            "charts": 1,
+            "stepsHit": 1069,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 122035,
+                    "day": "2026-02-07",
+                    "title": "128|BXF|BR+XO+FS[lv.08] NO",
+                    "artist": "Meghan Trainor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/128-bxf-brxofslv.08_no/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "50ef60206a5f1109",
+                    "score": 85.42,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "FL"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 122035,
+                    "day": "2026-02-07",
+                    "title": "128|BXF|BR+XO+FS[lv.08] NO",
+                    "artist": "Meghan Trainor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/128-bxf-brxofslv.08_no/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "50ef60206a5f1109",
+                    "score": 82.7,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "FL"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 122035,
+                    "day": "2026-02-07",
+                    "title": "128|BXF|BR+XO+FS[lv.08] NO",
+                    "artist": "Meghan Trainor",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/128-bxf-brxofslv.08_no/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "50ef60206a5f1109",
+                    "score": 73.96,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "FL"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 503,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 121962,
+                    "day": "2026-02-07",
+                    "title": "[3749] [09] Chatterbox",
+                    "artist": "Complexive",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238031697_itl_online_2024/09_chatterbox_sx_benpai/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849836dbdfca1c02",
+                    "score": 90.18,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 121962,
+                    "day": "2026-02-07",
+                    "title": "[3749] [09] Chatterbox",
+                    "artist": "Complexive",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238031697_itl_online_2024/09_chatterbox_sx_benpai/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849836dbdfca1c02",
+                    "score": 85.56,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 121962,
+                    "day": "2026-02-07",
+                    "title": "[3749] [09] Chatterbox",
+                    "artist": "Complexive",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753238031697_itl_online_2024/09_chatterbox_sx_benpai/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "849836dbdfca1c02",
+                    "score": 77.19,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "XO",
+                      "FL",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "DS",
@@ -5674,7 +18616,1889 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 6,
+            "charts": 4,
+            "stepsHit": 788,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 80.2,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 79.78,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 70.46,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 20,
+            "charts": 14,
+            "stepsHit": 10838,
+            "scoring": {
+              "ITG": {
+                "clears": 12,
+                "clearedCharts": 10,
+                "topClears": [
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 94.03,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 89.74,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 89.28,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 88.39,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 87.22,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 12,
+                "clearedCharts": 10,
+                "topClears": [
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 87.01,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 85.5,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 84.93,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 84.13,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 83.91,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 12,
+                "clearedCharts": 10,
+                "topClears": [
+                  {
+                    "id": 243429,
+                    "day": "2026-04-11",
+                    "title": "[6558] [12] Multiverse (Hard)",
+                    "artist": "BEMANI Sound Team \"Coyaan\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_multiverse_sh_chronon/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "b81c4f484577e17b",
+                    "score": 78.89,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 77.45,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 295365,
+                    "day": "2026-05-05",
+                    "title": "[6614] [12] Hyper Bass With You",
+                    "artist": "Srezcat & Shinonome Interface",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_hyper_bass_with_you_sx_tidek/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2d45e1529df7bcbb",
+                    "score": 76.73,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 624025,
+                    "day": "2026-12-03",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "31009934665296c3",
+                    "score": 76.33,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 76.07,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 90,
+            "charts": 30,
+            "stepsHit": 36849,
+            "scoring": {
+              "ITG": {
+                "clears": 57,
+                "clearedCharts": 29,
+                "topClears": [
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 98.13,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 444345,
+                    "day": "2026-08-08",
+                    "title": "Let Us Be",
+                    "artist": "Xilent",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "b9d6ea3b9016184e",
+                    "score": 98.07,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 285171,
+                    "day": "2026-04-30",
+                    "title": "2015",
+                    "artist": "Habstrakt & Elmyx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/2015/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "04baccec4b07019a",
+                    "score": 97.16,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 586470,
+                    "day": "2026-11-11",
+                    "title": "[5253] [11] MAKE IT FUNKY NOW",
+                    "artist": "DOT96",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764157721484_itl_online_2025_unlocks/11_make_it_funky_now_sx_scrypts/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ea8816b63ee75f4e",
+                    "score": 96.87,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 550369,
+                    "day": "2026-10-20",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 96.41,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 57,
+                "clearedCharts": 29,
+                "topClears": [
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 94.52,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635105,
+                    "day": "2026-12-08",
+                    "title": "[5612] [11] Aseptiqa",
+                    "artist": "Reku Mochizuki",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_aseptiqa_sx_telperion/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8bdf7ffb7975f2b5",
+                    "score": 94.5,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635114,
+                    "day": "2026-12-08",
+                    "title": "Whipdash",
+                    "artist": "Sixtroke",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/whipdash/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8f93575938869b9d",
+                    "score": 94.36,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635124,
+                    "day": "2026-12-08",
+                    "title": "[5792] [11] SMSOU",
+                    "artist": "Eliminate feat. Frost Children",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_smsou_sx_highflyer/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3223908cab003f0a",
+                    "score": 94.23,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585053,
+                    "day": "2026-11-10",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 94.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 57,
+                "clearedCharts": 29,
+                "topClears": [
+                  {
+                    "id": 635105,
+                    "day": "2026-12-08",
+                    "title": "[5612] [11] Aseptiqa",
+                    "artist": "Reku Mochizuki",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_aseptiqa_sx_telperion/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8bdf7ffb7975f2b5",
+                    "score": 90.57,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635114,
+                    "day": "2026-12-08",
+                    "title": "Whipdash",
+                    "artist": "Sixtroke",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/whipdash/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8f93575938869b9d",
+                    "score": 90.41,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612492,
+                    "day": "2026-11-26",
+                    "title": "Here We Go",
+                    "artist": "3R2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/here_we_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "06274eebc3c1a1cd",
+                    "score": 90.32,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 585053,
+                    "day": "2026-11-10",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "f47f52dba36716c7",
+                    "score": 90.15,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "SS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 635124,
+                    "day": "2026-12-08",
+                    "title": "[5792] [11] SMSOU",
+                    "artist": "Eliminate feat. Frost Children",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_smsou_sx_highflyer/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3223908cab003f0a",
+                    "score": 89.93,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 196,
+            "charts": 36,
+            "stepsHit": 62409,
+            "scoring": {
+              "ITG": {
+                "clears": 93,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 99.65,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 99.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 526511,
+                    "day": "2026-10-04",
+                    "title": "[4435] [10] Friday, I'm In Luv",
+                    "artist": "Alok, Alan Fitzpatrick, bbyclose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_friday_i-m_in_luv_sx_g._rosewood/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eb9b02ae94ce0bc8",
+                    "score": 99,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 494338,
+                    "day": "2026-09-12",
+                    "title": "Impact",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/impact/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f21c34ed871d6d09",
+                    "score": 98.7,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 478129,
+                    "day": "2026-08-31",
+                    "title": "[4097] [10] ミラクルっと♥Link Ring！",
+                    "artist": "Machico",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_miracle_link_ring_sx_create/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "fc01df123247b4cc",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "JU",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 93,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 98.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 97.02,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 526511,
+                    "day": "2026-10-04",
+                    "title": "[4435] [10] Friday, I'm In Luv",
+                    "artist": "Alok, Alan Fitzpatrick, bbyclose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_friday_i-m_in_luv_sx_g._rosewood/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eb9b02ae94ce0bc8",
+                    "score": 96.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612403,
+                    "day": "2026-11-26",
+                    "title": "Anagram",
+                    "artist": "Tokyo den nou · Denonbu · Pure 100% · ESAI · Neneruneru · Yanami Rain · Kanou Hikari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/anagram/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "538a6489c5e25b8e",
+                    "score": 96.56,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571483,
+                    "day": "2026-11-02",
+                    "title": "Impact",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/impact/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f21c34ed871d6d09",
+                    "score": 96.35,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 93,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 571423,
+                    "day": "2026-11-02",
+                    "title": "NERF THIS!",
+                    "artist": "splitter",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/nerf_this/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0d741835a0d6f86f",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 610497,
+                    "day": "2026-11-25",
+                    "title": "ALL MY LADIES",
+                    "artist": "Zachz Winner",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/all_my_ladies/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d97e03b9092b1c3e",
+                    "score": 93.68,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 612403,
+                    "day": "2026-11-26",
+                    "title": "Anagram",
+                    "artist": "Tokyo den nou · Denonbu · Pure 100% · ESAI · Neneruneru · Yanami Rain · Kanou Hikari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/anagram/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "538a6489c5e25b8e",
+                    "score": 93.3,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571483,
+                    "day": "2026-11-02",
+                    "title": "Impact",
+                    "artist": "Mewnlight Rose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/impact/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f21c34ed871d6d09",
+                    "score": 93.06,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 526511,
+                    "day": "2026-10-04",
+                    "title": "[4435] [10] Friday, I'm In Luv",
+                    "artist": "Alok, Alan Fitzpatrick, bbyclose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_friday_i-m_in_luv_sx_g._rosewood/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "eb9b02ae94ce0bc8",
+                    "score": 92.95,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 244,
+            "charts": 35,
+            "stepsHit": 59620,
+            "scoring": {
+              "ITG": {
+                "clears": 112,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 595006,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 99.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563350,
+                    "day": "2026-10-28",
+                    "title": "Amaterasu",
+                    "artist": "Xomu, Konet & Unari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "3e46e133d976948c",
+                    "score": 99.82,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 509075,
+                    "day": "2026-09-23",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 99.78,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571408,
+                    "day": "2026-11-02",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ac625097811a7dee",
+                    "score": 99.73,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 112,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 99.42,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 98.94,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571408,
+                    "day": "2026-11-02",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ac625097811a7dee",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563370,
+                    "day": "2026-10-28",
+                    "title": "Amaterasu",
+                    "artist": "Xomu, Konet & Unari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "3e46e133d976948c",
+                    "score": 98.42,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 511067,
+                    "day": "2026-09-24",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 98.39,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 112,
+                "clearedCharts": 35,
+                "topClears": [
+                  {
+                    "id": 588258,
+                    "day": "2026-11-12",
+                    "title": "Splash Island",
+                    "artist": "Kroonser",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/splash_island/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8666c53a46b5c399",
+                    "score": 97.76,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 595011,
+                    "day": "2026-11-16",
+                    "title": "closer",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/closer/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ec147a69d24e54c4",
+                    "score": 96.67,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 571408,
+                    "day": "2026-11-02",
+                    "title": "The Difference Between Us And The Aliens",
+                    "artist": "Stephen Walking",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/the_difference_between_us_and_the_aliens/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "ac625097811a7dee",
+                    "score": 96.54,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563370,
+                    "day": "2026-10-28",
+                    "title": "Amaterasu",
+                    "artist": "Xomu, Konet & Unari",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/amaterasu/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "3e46e133d976948c",
+                    "score": 96.01,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 509075,
+                    "day": "2026-09-23",
+                    "title": "Never Look Back",
+                    "artist": "Tom Gregory",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0eb5b80517be486e",
+                    "score": 95.9,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BXF",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 132,
+            "charts": 26,
+            "stepsHit": 26972,
+            "scoring": {
+              "ITG": {
+                "clears": 57,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625441,
+                    "day": "2026-12-04",
+                    "title": "my love",
+                    "artist": "PAXNKOXD",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/my_love/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dba2d80f26eed50d",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 559966,
+                    "day": "2026-10-26",
+                    "title": "What You Want",
+                    "artist": "Bo Bensdorp",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/what_you_want/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "285ed5b70ddf3d0e",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 594983,
+                    "day": "2026-11-16",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 99.93,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 57,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 625441,
+                    "day": "2026-12-04",
+                    "title": "my love",
+                    "artist": "PAXNKOXD",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/my_love/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dba2d80f26eed50d",
+                    "score": 99.62,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 99.47,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 99.38,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625410,
+                    "day": "2026-12-04",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 99.33,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 559966,
+                    "day": "2026-10-26",
+                    "title": "What You Want",
+                    "artist": "Bo Bensdorp",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/what_you_want/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "285ed5b70ddf3d0e",
+                    "score": 99.22,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 57,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 625441,
+                    "day": "2026-12-04",
+                    "title": "my love",
+                    "artist": "PAXNKOXD",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/my_love/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "dba2d80f26eed50d",
+                    "score": 98.13,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625424,
+                    "day": "2026-12-04",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "af354bd5423815d4",
+                    "score": 98.04,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 543393,
+                    "day": "2026-10-15",
+                    "title": "Sunshine",
+                    "artist": "Gelow & BPRTS",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/sunshine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6f9c1321a2e57fe4",
+                    "score": 97.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "SJ",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 625410,
+                    "day": "2026-12-04",
+                    "title": "confuse urself",
+                    "artist": "runThis, Electric Dad",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/confuse_urself/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "7799e0297b4d3c69",
+                    "score": 97.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 595164,
+                    "day": "2026-11-16",
+                    "title": "Beast Call",
+                    "artist": "Similar Outskirts",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/beast_call/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "bfdbe3d95328ea7f",
+                    "score": 97.12,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 67,
+            "charts": 8,
+            "stepsHit": 8859,
+            "scoring": {
+              "ITG": {
+                "clears": 22,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 535854,
+                    "day": "2026-10-10",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "abab5829bb3e1dbf",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 535832,
+                    "day": "2026-10-10",
+                    "title": "Cloud Surfing",
+                    "artist": "Wave Meow, Zentra",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8355e1fbfbf1cbc0",
+                    "score": 99.95,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563152,
+                    "day": "2026-10-28",
+                    "title": "RATATA",
+                    "artist": "Skrillex, Missy Elliott & Mr. Oizo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ratata/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4a3a12624d819d72",
+                    "score": 99.95,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 243661,
+                    "day": "2026-04-11",
+                    "title": "Goron City",
+                    "artist": "Vector U, Player2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149640067_tech-bit_adventures_4/goron_city/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9b52e3edafd654dd",
+                    "score": 99.48,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 22,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 634941,
+                    "day": "2026-12-08",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "abab5829bb3e1dbf",
+                    "score": 99.78,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 99.63,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563152,
+                    "day": "2026-10-28",
+                    "title": "RATATA",
+                    "artist": "Skrillex, Missy Elliott & Mr. Oizo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ratata/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4a3a12624d819d72",
+                    "score": 98.85,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 535832,
+                    "day": "2026-10-10",
+                    "title": "Cloud Surfing",
+                    "artist": "Wave Meow, Zentra",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8355e1fbfbf1cbc0",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 243661,
+                    "day": "2026-04-11",
+                    "title": "Goron City",
+                    "artist": "Vector U, Player2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149640067_tech-bit_adventures_4/goron_city/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9b52e3edafd654dd",
+                    "score": 96.65,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 22,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 535854,
+                    "day": "2026-10-10",
+                    "title": "Yozakura",
+                    "artist": "RoaNn, Felox",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/yozakura/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "abab5829bb3e1dbf",
+                    "score": 98.28,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 598865,
+                    "day": "2026-11-18",
+                    "title": "Gloxinia",
+                    "artist": "Xomu, Hyurin & Mitsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/gloxinia/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "a41bf6d6b496bd10",
+                    "score": 98.28,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "FS",
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 563152,
+                    "day": "2026-10-28",
+                    "title": "RATATA",
+                    "artist": "Skrillex, Missy Elliott & Mr. Oizo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/ratata/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "4a3a12624d819d72",
+                    "score": 97.1,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 531105,
+                    "day": "2026-10-07",
+                    "title": "Cloud Surfing",
+                    "artist": "Wave Meow, Zentra",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/cloud_surfing/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "8355e1fbfbf1cbc0",
+                    "score": 96.63,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  },
+                  {
+                    "id": 243661,
+                    "day": "2026-04-11",
+                    "title": "Goron City",
+                    "artist": "Vector U, Player2",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149640067_tech-bit_adventures_4/goron_city/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9b52e3edafd654dd",
+                    "score": 93.14,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "DS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "JA",
@@ -5856,7 +20680,1340 @@ export default {
               "count": 6
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 14,
+            "charts": 5,
+            "stepsHit": 4880,
+            "scoring": {
+              "ITG": {
+                "clears": 6,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 89.28,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 502281,
+                    "day": "2026-09-18",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 88.69,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 88.39,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 82.84,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 6,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 85.5,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 295357,
+                    "day": "2026-05-05",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 82.92,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 82.82,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 81.89,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 6,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 635194,
+                    "day": "2026-12-08",
+                    "title": "[6758] [12] Express Yourself",
+                    "artist": "Diplo ft. Nicky Da B",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/12_express_yourself_sx_valgrind/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9faa16b53ebf36f2",
+                    "score": 77.45,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 295357,
+                    "day": "2026-05-05",
+                    "title": "[6528] [12] Drinksu Drinksu Drinksu",
+                    "artist": "Rahul Sipligunj, Sri Vasanth, Chandra Bose",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_drinksu_drinksu_drinksu_sx_dddaaa/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1a36bd259f94e20b",
+                    "score": 74.19,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "FS",
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 73.47,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 497048,
+                    "day": "2026-09-14",
+                    "title": "[6872] [12] Ievan Polkka",
+                    "artist": "Miku Hatsune",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_ievan_polkka_sx_acegik/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "3afdccf3304b2bfa",
+                    "score": 72.96,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 11,
+            "charts": 4,
+            "stepsHit": 4901,
+            "scoring": {
+              "ITG": {
+                "clears": 8,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 94.75,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 90.83,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 86.45,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 496579,
+                    "day": "2026-09-14",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "962c225c30ae087f",
+                    "score": 81.97,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 8,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 88.49,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 87.86,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 81.8,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 496579,
+                    "day": "2026-09-14",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "962c225c30ae087f",
+                    "score": 80.91,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 8,
+                "clearedCharts": 4,
+                "topClears": [
+                  {
+                    "id": 478192,
+                    "day": "2026-08-31",
+                    "title": "[5909] [11] Together",
+                    "artist": "Stessie",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_together_sx_kheirn/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4f646ac49f8386e5",
+                    "score": 81.7,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "SS",
+                      "BXF",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 419877,
+                    "day": "2026-07-21",
+                    "title": "Clear the Way!",
+                    "artist": "sincx",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "74ff631ae3341718",
+                    "score": 79.73,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "BU",
+                      "FL",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 260514,
+                    "day": "2026-04-18",
+                    "title": "[5708] [11] Krack Your Soul",
+                    "artist": "Daisuke Ohnuma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_krack_your_soul_sx_valgrind/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b311123d3e03f7d",
+                    "score": 72.37,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "SJ",
+                      "DS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 496579,
+                    "day": "2026-09-14",
+                    "title": "let you go",
+                    "artist": "Glitch Cat, RXMALIAN, TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/let_you_go/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "962c225c30ae087f",
+                    "score": 71.36,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 21,
+            "charts": 12,
+            "stepsHit": 9188,
+            "scoring": {
+              "ITG": {
+                "clears": 15,
+                "clearedCharts": 11,
+                "topClears": [
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 98.94,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 97.8,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 97.42,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 625428,
+                    "day": "2026-12-04",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "19c92de626352ca0",
+                    "score": 97.27,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 284940,
+                    "day": "2026-04-30",
+                    "title": "Sick Beat",
+                    "artist": "Kero Kero Bonito",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1757272942553_global_namespace_hello_world/sick_beat/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "034a909a72dc717d",
+                    "score": 92.93,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 15,
+                "clearedCharts": 11,
+                "topClears": [
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 96.05,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 95.28,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 625428,
+                    "day": "2026-12-04",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "19c92de626352ca0",
+                    "score": 95.19,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 93.78,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 284940,
+                    "day": "2026-04-30",
+                    "title": "Sick Beat",
+                    "artist": "Kero Kero Bonito",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1757272942553_global_namespace_hello_world/sick_beat/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "034a909a72dc717d",
+                    "score": 89.19,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 15,
+                "clearedCharts": 11,
+                "topClears": [
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 92.41,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 502171,
+                    "day": "2026-09-18",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "19c92de626352ca0",
+                    "score": 91.42,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 91.39,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 285578,
+                    "day": "2026-04-30",
+                    "title": "Dream of Memories",
+                    "artist": "Abel & Inu",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769543114289_electron_shells/dream_of_memories/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d8c9b4c0a42cbca7",
+                    "score": 88.84,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BU",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 284940,
+                    "day": "2026-04-30",
+                    "title": "Sick Beat",
+                    "artist": "Kero Kero Bonito",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1757272942553_global_namespace_hello_world/sick_beat/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "034a909a72dc717d",
+                    "score": 82.72,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 31,
+            "charts": 9,
+            "stepsHit": 9905,
+            "scoring": {
+              "ITG": {
+                "clears": 19,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 612716,
+                    "day": "2026-11-26",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c5f12905d45309a5",
+                    "score": 99.72,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 387337,
+                    "day": "2026-06-26",
+                    "title": "[3189] [09] Bee My Honey (Medium)",
+                    "artist": "Masayoshi Soken",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_bee_my_honey_sm_dddaaa/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "58eb500bf3a6d7b3",
+                    "score": 99.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 99.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 613446,
+                    "day": "2026-11-27",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d842aa23d15091f1",
+                    "score": 99,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 379441,
+                    "day": "2026-06-21",
+                    "title": "[3245] [09] Baddie",
+                    "artist": "IVE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_baddie_sx_teejusb/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ba088d9d77c45936",
+                    "score": 98.73,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 19,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 612716,
+                    "day": "2026-11-26",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c5f12905d45309a5",
+                    "score": 98.75,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 97.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 387337,
+                    "day": "2026-06-26",
+                    "title": "[3189] [09] Bee My Honey (Medium)",
+                    "artist": "Masayoshi Soken",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_bee_my_honey_sm_dddaaa/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "58eb500bf3a6d7b3",
+                    "score": 97.62,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613500,
+                    "day": "2026-11-27",
+                    "title": "GOOD TIME",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/good_time/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d174bc7f4c46e18c",
+                    "score": 97.22,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613446,
+                    "day": "2026-11-27",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d842aa23d15091f1",
+                    "score": 97.05,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 19,
+                "clearedCharts": 9,
+                "topClears": [
+                  {
+                    "id": 612716,
+                    "day": "2026-11-26",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "c5f12905d45309a5",
+                    "score": 96.43,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 613500,
+                    "day": "2026-11-27",
+                    "title": "GOOD TIME",
+                    "artist": "KAYLLY",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/good_time/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d174bc7f4c46e18c",
+                    "score": 94.39,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 387337,
+                    "day": "2026-06-26",
+                    "title": "[3189] [09] Bee My Honey (Medium)",
+                    "artist": "Masayoshi Soken",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_bee_my_honey_sm_dddaaa/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "58eb500bf3a6d7b3",
+                    "score": 94.37,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 613446,
+                    "day": "2026-11-27",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d842aa23d15091f1",
+                    "score": 93.64,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 2,
+            "charts": 1,
+            "stepsHit": 454,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 613426,
+                    "day": "2026-11-27",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2934ec474bc7148b",
+                    "score": 99.87,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 613426,
+                    "day": "2026-11-27",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2934ec474bc7148b",
+                    "score": 99,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 613426,
+                    "day": "2026-11-27",
+                    "title": "calc",
+                    "artist": "amylasee",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/calc/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2934ec474bc7148b",
+                    "score": 96.82,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 28,
+            "charts": 2,
+            "stepsHit": 5413,
+            "scoring": {
+              "ITG": {
+                "clears": 12,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 544741,
+                    "day": "2026-10-16",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f7dc0b1a67956302",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 99.55,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 12,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 544741,
+                    "day": "2026-10-16",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f7dc0b1a67956302",
+                    "score": 98.69,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 97.71,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 12,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 484018,
+                    "day": "2026-09-04",
+                    "title": "Koto Overdrive",
+                    "artist": "Alesda!",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/koto_overdrive/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "f7dc0b1a67956302",
+                    "score": 96.33,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "JA"
+                    ]
+                  },
+                  {
+                    "id": 437614,
+                    "day": "2026-08-03",
+                    "title": "Waluigi Pinball",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902853514_tech-bit_adventures_5/waluigi_pinball/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5b8ab927e198ebc1",
+                    "score": 94.68,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "SJ",
+                      "JA"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "KS",
@@ -6041,7 +22198,1242 @@ export default {
               "count": 17
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 16,
+            "charts": 8,
+            "stepsHit": 9404,
+            "scoring": {
+              "ITG": {
+                "clears": 7,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 95.38,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 94.63,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 624001,
+                    "day": "2026-12-03",
+                    "title": "GIGA OMEGA VIP",
+                    "artist": "Blacklolita",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/giga_omega_vip/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a6374794e15c125e",
+                    "score": 94.3,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 84.15,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 82.84,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 7,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 93.51,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 92.96,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 624001,
+                    "day": "2026-12-03",
+                    "title": "GIGA OMEGA VIP",
+                    "artist": "Blacklolita",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/giga_omega_vip/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a6374794e15c125e",
+                    "score": 88.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 81.89,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 80.86,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 7,
+                "clearedCharts": 5,
+                "topClears": [
+                  {
+                    "id": 610538,
+                    "day": "2026-11-25",
+                    "title": "Invert",
+                    "artist": "Geoplex",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invert/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "182d332ac03eddb5",
+                    "score": 89.07,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612698,
+                    "day": "2026-11-26",
+                    "title": "[Mix] Complex Axis",
+                    "artist": "kawashiii, MashiroAmane, Game-i, Lactar1uz, Surya Hearts, NAMV, Nekomanma",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/mix_complex_axis/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d6388a892ebe10cc",
+                    "score": 87.87,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "FS",
+                      "SS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 624001,
+                    "day": "2026-12-03",
+                    "title": "GIGA OMEGA VIP",
+                    "artist": "Blacklolita",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753239071693_egg_carton_3/giga_omega_vip/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a6374794e15c125e",
+                    "score": 81.67,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585309,
+                    "day": "2026-11-10",
+                    "title": "Deca Dance",
+                    "artist": "Yooh",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249293133_frumbletek/deca_dance/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "43f3729b5f077052",
+                    "score": 73.47,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585324,
+                    "day": "2026-11-10",
+                    "title": "[6776] [12] GOODRAGE",
+                    "artist": "EBIMAYO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_goodrage_sx_tidek_x_djfipu/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8184a822274e2288",
+                    "score": 71.27,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "BU",
+                      "BXF",
+                      "SJ",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 23,
+            "charts": 6,
+            "stepsHit": 10774,
+            "scoring": {
+              "ITG": {
+                "clears": 15,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610611,
+                    "day": "2026-11-25",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "bea2f8a1459980f8",
+                    "score": 97.18,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 586460,
+                    "day": "2026-11-11",
+                    "title": "[5339] [11] saving flowers (with Rina Sawayama)",
+                    "artist": "salute",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_saving_flowers_with_rina_sawayama_sx_ritz/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5079e735fb508098",
+                    "score": 96.18,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 96.02,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612511,
+                    "day": "2026-11-26",
+                    "title": "Never wanna say",
+                    "artist": "kawashiii",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/never_wanna_say/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f40ec198b2624e9e",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 91.99,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 15,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610551,
+                    "day": "2026-11-25",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "bea2f8a1459980f8",
+                    "score": 94.37,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 93.84,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 586460,
+                    "day": "2026-11-11",
+                    "title": "[5339] [11] saving flowers (with Rina Sawayama)",
+                    "artist": "salute",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_saving_flowers_with_rina_sawayama_sx_ritz/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5079e735fb508098",
+                    "score": 92.91,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612658,
+                    "day": "2026-11-26",
+                    "title": "Never wanna say",
+                    "artist": "kawashiii",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/never_wanna_say/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f40ec198b2624e9e",
+                    "score": 92.45,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 91.34,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 15,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 610611,
+                    "day": "2026-11-25",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "bea2f8a1459980f8",
+                    "score": 90.01,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 585029,
+                    "day": "2026-11-10",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d8b1113f3f905771",
+                    "score": 88.95,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 586460,
+                    "day": "2026-11-11",
+                    "title": "[5339] [11] saving flowers (with Rina Sawayama)",
+                    "artist": "salute",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629147492_itl_online_2026_unlocks/11_saving_flowers_with_rina_sawayama_sx_ritz/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5079e735fb508098",
+                    "score": 87.69,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612658,
+                    "day": "2026-11-26",
+                    "title": "Never wanna say",
+                    "artist": "kawashiii",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/never_wanna_say/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "f40ec198b2624e9e",
+                    "score": 87.46,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 625626,
+                    "day": "2026-12-04",
+                    "title": "Wild West",
+                    "artist": "Mo Falk",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/wild_west/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cddf3339985b61e1",
+                    "score": 85.96,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": [
+                      "FS",
+                      "BT",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 56,
+            "charts": 13,
+            "stepsHit": 26574,
+            "scoring": {
+              "ITG": {
+                "clears": 38,
+                "clearedCharts": 13,
+                "topClears": [
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 99.28,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612521,
+                    "day": "2026-11-26",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 99.23,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 98.94,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612707,
+                    "day": "2026-11-26",
+                    "title": "Ultraviolet",
+                    "artist": "Matthew Parker",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/ultraviolet/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "57da38c9eda673cc",
+                    "score": 98.62,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 531130,
+                    "day": "2026-10-07",
+                    "title": "[Mix] Schmoovement has 2 O's",
+                    "artist": "meganeko, Kastor, litmus*, Infowler, MDK, bobawhale",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zzmix_schmoovement_has_2_o-s/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "feb2eddd99acd658",
+                    "score": 98.21,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 38,
+                "clearedCharts": 13,
+                "topClears": [
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 96.98,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612521,
+                    "day": "2026-11-26",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 96.75,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 96.05,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612707,
+                    "day": "2026-11-26",
+                    "title": "Ultraviolet",
+                    "artist": "Matthew Parker",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/ultraviolet/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "57da38c9eda673cc",
+                    "score": 95.69,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 531130,
+                    "day": "2026-10-07",
+                    "title": "[Mix] Schmoovement has 2 O's",
+                    "artist": "meganeko, Kastor, litmus*, Infowler, MDK, bobawhale",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zzmix_schmoovement_has_2_o-s/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "feb2eddd99acd658",
+                    "score": 95.6,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 38,
+                "clearedCharts": 13,
+                "topClears": [
+                  {
+                    "id": 612664,
+                    "day": "2026-11-26",
+                    "title": "shuffle",
+                    "artist": "renia",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/shuffle/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "1fdc0e937ebd7700",
+                    "score": 93.67,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 610451,
+                    "day": "2026-11-25",
+                    "title": "Invaders",
+                    "artist": "HYPER POTIONS & CL04K",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/invaders/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fb05b74742732262",
+                    "score": 93.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612388,
+                    "day": "2026-11-26",
+                    "title": "WARP",
+                    "artist": "TSVNEO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/warp/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "18dc44f54331e32f",
+                    "score": 92.41,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "JA",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 531130,
+                    "day": "2026-10-07",
+                    "title": "[Mix] Schmoovement has 2 O's",
+                    "artist": "meganeko, Kastor, litmus*, Infowler, MDK, bobawhale",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/zzmix_schmoovement_has_2_o-s/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "feb2eddd99acd658",
+                    "score": 91.77,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 509019,
+                    "day": "2026-09-23",
+                    "title": "Get Lucky",
+                    "artist": "Loi",
+                    "banner": "https://assets.arrowcloud.dance/packs/1789860122023_shpadoinkle-s_techsterity_4/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "468090a73af8a09a",
+                    "score": 91.51,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 40,
+            "charts": 14,
+            "stepsHit": 15082,
+            "scoring": {
+              "ITG": {
+                "clears": 27,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 613462,
+                    "day": "2026-11-27",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "519bb238c4a6aea4",
+                    "score": 99.71,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612549,
+                    "day": "2026-11-26",
+                    "title": "NightAttack",
+                    "artist": "Para Dot.",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/nightattack/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6b34aab328017178",
+                    "score": 99.6,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 613509,
+                    "day": "2026-11-27",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2b04801d9635ba3a",
+                    "score": 99.51,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 571382,
+                    "day": "2026-11-02",
+                    "title": "MODERATE TALKING",
+                    "artist": "eccentric, Distayne, Infowler, Marcix & Sample Bandit",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/moderate_talking/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "13db76db1041b956",
+                    "score": 99.37,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 613489,
+                    "day": "2026-11-27",
+                    "title": "Ultraviolet",
+                    "artist": "Matthew Parker",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/ultraviolet/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "18c069586073a33c",
+                    "score": 99.31,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 27,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 613462,
+                    "day": "2026-11-27",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "519bb238c4a6aea4",
+                    "score": 98.18,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612549,
+                    "day": "2026-11-26",
+                    "title": "NightAttack",
+                    "artist": "Para Dot.",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/nightattack/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6b34aab328017178",
+                    "score": 98.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 613509,
+                    "day": "2026-11-27",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2b04801d9635ba3a",
+                    "score": 98.1,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 571382,
+                    "day": "2026-11-02",
+                    "title": "MODERATE TALKING",
+                    "artist": "eccentric, Distayne, Infowler, Marcix & Sample Bandit",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/moderate_talking/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "13db76db1041b956",
+                    "score": 98.04,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 543309,
+                    "day": "2026-10-15",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "fdf49859b42d8352",
+                    "score": 97.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 27,
+                "clearedCharts": 14,
+                "topClears": [
+                  {
+                    "id": 543309,
+                    "day": "2026-10-15",
+                    "title": "Game Over",
+                    "artist": "Zayah B & Jonzo",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/game_over/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "fdf49859b42d8352",
+                    "score": 95.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 613509,
+                    "day": "2026-11-27",
+                    "title": "Bad Pitch For You",
+                    "artist": "ruindkid",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/bad_pitch_for_you/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2b04801d9635ba3a",
+                    "score": 95.8,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 613462,
+                    "day": "2026-11-27",
+                    "title": "Enigma",
+                    "artist": "Pixel Terror & Aviella",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/enigma/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "519bb238c4a6aea4",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 571382,
+                    "day": "2026-11-02",
+                    "title": "MODERATE TALKING",
+                    "artist": "eccentric, Distayne, Infowler, Marcix & Sample Bandit",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/moderate_talking/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "13db76db1041b956",
+                    "score": 95.39,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "KS"
+                    ]
+                  },
+                  {
+                    "id": 612549,
+                    "day": "2026-11-26",
+                    "title": "NightAttack",
+                    "artist": "Para Dot.",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/nightattack/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "6b34aab328017178",
+                    "score": 95.34,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "BR",
+                      "KS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "XMOD",
@@ -6223,7 +23615,637 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 12,
+            "plays": 4,
+            "charts": 2,
+            "stepsHit": 3052,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 86.1,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 83.91,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 585300,
+                    "day": "2026-11-10",
+                    "title": "[7300] [12] τ (tau) exτended",
+                    "artist": "Wooden",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_tau_extended_sx_eclipse/banner.jpg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "626ef70144eb4c09",
+                    "score": 76.07,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "BXF",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 563,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295329,
+                    "day": "2026-05-05",
+                    "title": "266|XMOD|[lv.06] ZZuck ZZuck GRoove",
+                    "artist": "Paul Bazooka",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/266-xmod-lv.06_zzuck_zzuck_groove/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "572642ecc647ceac",
+                    "score": 84.45,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295329,
+                    "day": "2026-05-05",
+                    "title": "266|XMOD|[lv.06] ZZuck ZZuck GRoove",
+                    "artist": "Paul Bazooka",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/266-xmod-lv.06_zzuck_zzuck_groove/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "572642ecc647ceac",
+                    "score": 79.54,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 295329,
+                    "day": "2026-05-05",
+                    "title": "266|XMOD|[lv.06] ZZuck ZZuck GRoove",
+                    "artist": "Paul Bazooka",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/266-xmod-lv.06_zzuck_zzuck_groove/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "572642ecc647ceac",
+                    "score": 68.55,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "XO",
+                      "BR",
+                      "FS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 12,
+            "charts": 3,
+            "stepsHit": 2750,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 284958,
+                    "day": "2026-04-30",
+                    "title": "[4520] [10] -Final Sigma-",
+                    "artist": "Reol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_-final_sigma-_sx_highflyer/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1cae76865bebcf9",
+                    "score": 95.9,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 586487,
+                    "day": "2026-11-11",
+                    "title": "ULTRA SYNERGY MATRIX",
+                    "artist": "Tanchiky",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/ultra_synergy_matrix_myukke._remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d0ee6c126ac9c710",
+                    "score": 94.84,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 285017,
+                    "day": "2026-04-30",
+                    "title": "[4692] [10] Canvas",
+                    "artist": "Sekai",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_canvas_sx_benpai/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d47018c31cc5ee2b",
+                    "score": 94.72,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 586487,
+                    "day": "2026-11-11",
+                    "title": "ULTRA SYNERGY MATRIX",
+                    "artist": "Tanchiky",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/ultra_synergy_matrix_myukke._remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d0ee6c126ac9c710",
+                    "score": 93.06,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 284958,
+                    "day": "2026-04-30",
+                    "title": "[4520] [10] -Final Sigma-",
+                    "artist": "Reol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_-final_sigma-_sx_highflyer/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1cae76865bebcf9",
+                    "score": 91.77,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 285017,
+                    "day": "2026-04-30",
+                    "title": "[4692] [10] Canvas",
+                    "artist": "Sekai",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_canvas_sx_benpai/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d47018c31cc5ee2b",
+                    "score": 91.68,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 3,
+                "topClears": [
+                  {
+                    "id": 586487,
+                    "day": "2026-11-11",
+                    "title": "ULTRA SYNERGY MATRIX",
+                    "artist": "Tanchiky",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/ultra_synergy_matrix_myukke._remix/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d0ee6c126ac9c710",
+                    "score": 88.29,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 285017,
+                    "day": "2026-04-30",
+                    "title": "[4692] [10] Canvas",
+                    "artist": "Sekai",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_canvas_sx_benpai/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d47018c31cc5ee2b",
+                    "score": 86.79,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 284958,
+                    "day": "2026-04-30",
+                    "title": "[4520] [10] -Final Sigma-",
+                    "artist": "Reol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_-final_sigma-_sx_highflyer/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a1cae76865bebcf9",
+                    "score": 85.41,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 6,
+            "charts": 2,
+            "stepsHit": 2311,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 574575,
+                    "day": "2026-11-04",
+                    "title": "Do My Thing",
+                    "artist": "KNSRK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c663d1fc786101b5",
+                    "score": 97.63,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 95.49,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 585238,
+                    "day": "2026-11-10",
+                    "title": "Do My Thing",
+                    "artist": "KNSRK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c663d1fc786101b5",
+                    "score": 94.83,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 93.4,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 585238,
+                    "day": "2026-11-10",
+                    "title": "Do My Thing",
+                    "artist": "KNSRK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247850345_everyone_ascended/do_my_thing/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c663d1fc786101b5",
+                    "score": 90.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "XO",
+                      "DS",
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 339122,
+                    "day": "2026-05-29",
+                    "title": "モミアゲヲシャカアゲヲ",
+                    "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765249018299_takbook_air/momiagewo_shakaagewo/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "cafab1dc699c6a28",
+                    "score": 88.76,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": [
+                      "XO",
+                      "JU",
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 7,
+            "charts": 2,
+            "stepsHit": 2106,
+            "scoring": {
+              "ITG": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 574713,
+                    "day": "2026-11-04",
+                    "title": "Stratoliner",
+                    "artist": "C-Show",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771430398772_sorae-s_stax_2/stratoliner/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1dc29ef7904a58b1",
+                    "score": 99.7,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 329827,
+                    "day": "2026-05-24",
+                    "title": "Timewarp",
+                    "artist": "Sub Focus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/timewarp_dimension_remix/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0ebeef236dfec0df",
+                    "score": 98.04,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 574713,
+                    "day": "2026-11-04",
+                    "title": "Stratoliner",
+                    "artist": "C-Show",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771430398772_sorae-s_stax_2/stratoliner/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1dc29ef7904a58b1",
+                    "score": 97.9,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 329827,
+                    "day": "2026-05-24",
+                    "title": "Timewarp",
+                    "artist": "Sub Focus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/timewarp_dimension_remix/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0ebeef236dfec0df",
+                    "score": 94.82,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 5,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 574713,
+                    "day": "2026-11-04",
+                    "title": "Stratoliner",
+                    "artist": "C-Show",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1771430398772_sorae-s_stax_2/stratoliner/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1dc29ef7904a58b1",
+                    "score": 94.73,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  },
+                  {
+                    "id": 329827,
+                    "day": "2026-05-24",
+                    "title": "Timewarp",
+                    "artist": "Sub Focus",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765247873446_flow_actualized/timewarp_dimension_remix/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "0ebeef236dfec0df",
+                    "score": 90.85,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "XMOD"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "RO",
@@ -6412,7 +24434,597 @@ export default {
               "count": 2
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 2,
+            "charts": 2,
+            "stepsHit": 1184,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 93.41,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 78.79,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 88.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 80.02,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 379479,
+                    "day": "2026-06-21",
+                    "title": "b-b-BASS DOWN LOW",
+                    "artist": "russelbuck",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/b-b-bass_down_low_valex/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1b80d5a678449b39",
+                    "score": 81.75,
+                    "rate": 1,
+                    "grade": "S",
+                    "tags": [
+                      "FS",
+                      "JU",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 419865,
+                    "day": "2026-07-21",
+                    "title": "September",
+                    "artist": "Earth, Wind & Fire",
+                    "banner": "https://assets.arrowcloud.dance/packs/1773906770020_technical_proficiency_exam_3/pack-banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "088825c59d510a92",
+                    "score": 70.7,
+                    "rate": 1,
+                    "grade": "B+",
+                    "tags": [
+                      "SS",
+                      "BT",
+                      "BXF",
+                      "DS",
+                      "RO"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 11,
+            "charts": 6,
+            "stepsHit": 4210,
+            "scoring": {
+              "ITG": {
+                "clears": 8,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 612397,
+                    "day": "2026-11-26",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "89a77d13db1b448a",
+                    "score": 99.05,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560008,
+                    "day": "2026-10-26",
+                    "title": "One Time",
+                    "artist": "Viperactive, Strobez, Vel Nine",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/one_time/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d7360c191168f1d9",
+                    "score": 97.85,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 97.8,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 612649,
+                    "day": "2026-11-26",
+                    "title": "S.C.S.K.",
+                    "artist": "Desx · MRSHLMusic · Mangle · Ranipla · dawncat · [GENES!S.] · stimkitten",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/scsk/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "9690b870183da049",
+                    "score": 97.76,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560015,
+                    "day": "2026-10-26",
+                    "title": "Phantoms",
+                    "artist": "Posij ft. Liza Dries",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/phantoms/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e15abd82d360f560",
+                    "score": 97.05,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 8,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 612397,
+                    "day": "2026-11-26",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "89a77d13db1b448a",
+                    "score": 95.62,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 95.28,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560015,
+                    "day": "2026-10-26",
+                    "title": "Phantoms",
+                    "artist": "Posij ft. Liza Dries",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/phantoms/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e15abd82d360f560",
+                    "score": 95.19,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560008,
+                    "day": "2026-10-26",
+                    "title": "One Time",
+                    "artist": "Viperactive, Strobez, Vel Nine",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/one_time/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d7360c191168f1d9",
+                    "score": 95.06,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 612649,
+                    "day": "2026-11-26",
+                    "title": "S.C.S.K.",
+                    "artist": "Desx · MRSHLMusic · Mangle · Ranipla · dawncat · [GENES!S.] · stimkitten",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/scsk/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "9690b870183da049",
+                    "score": 94.31,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 8,
+                "clearedCharts": 6,
+                "topClears": [
+                  {
+                    "id": 612397,
+                    "day": "2026-11-26",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "89a77d13db1b448a",
+                    "score": 92.06,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560015,
+                    "day": "2026-10-26",
+                    "title": "Phantoms",
+                    "artist": "Posij ft. Liza Dries",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/phantoms/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "e15abd82d360f560",
+                    "score": 91.86,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 610483,
+                    "day": "2026-11-25",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "fc1151c672ed5ea6",
+                    "score": 91.39,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 560008,
+                    "day": "2026-10-26",
+                    "title": "One Time",
+                    "artist": "Viperactive, Strobez, Vel Nine",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1792182703146_altruism2/one_time/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d7360c191168f1d9",
+                    "score": 90.63,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 612649,
+                    "day": "2026-11-26",
+                    "title": "S.C.S.K.",
+                    "artist": "Desx · MRSHLMusic · Mangle · Ranipla · dawncat · [GENES!S.] · stimkitten",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/scsk/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "9690b870183da049",
+                    "score": 89.73,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "RO"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 2,
+            "charts": 2,
+            "stepsHit": 933,
+            "scoring": {
+              "ITG": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 99.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 613449,
+                    "day": "2026-11-27",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "338ef67c8d6cd056",
+                    "score": 98.47,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 97.92,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 613449,
+                    "day": "2026-11-27",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "338ef67c8d6cd056",
+                    "score": 97.65,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 2,
+                "clearedCharts": 2,
+                "topClears": [
+                  {
+                    "id": 613496,
+                    "day": "2026-11-27",
+                    "title": "once more",
+                    "artist": "Glitch Cat, prodBigMike",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/once_more/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "2d636638ea2a350f",
+                    "score": 95.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": [
+                      "FS",
+                      "DS",
+                      "JA",
+                      "RO"
+                    ]
+                  },
+                  {
+                    "id": 613449,
+                    "day": "2026-11-27",
+                    "title": "year of complextro",
+                    "artist": "Glitch Cat",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794801206883_snap-s_schmooovement_saga_3/year_of_complextro/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "338ef67c8d6cd056",
+                    "score": 95.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "FS",
+                      "RO"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "STR",
@@ -6503,7 +25115,175 @@ export default {
             },
             "gain": null
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 3,
+            "charts": 1,
+            "stepsHit": 788,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 80.2,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 79.78,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379454,
+                    "day": "2026-06-21",
+                    "title": "shake!the!city!",
+                    "artist": "Knock2 & Naliya",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1770345997417_kiwi/shakethecity/banner.png",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "34d9dc31f7ddfae9",
+                    "score": 70.46,
+                    "rate": 1,
+                    "grade": "A-",
+                    "tags": [
+                      "BR",
+                      "FS",
+                      "SS",
+                      "DS",
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 1053,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379537,
+                    "day": "2026-06-21",
+                    "title": "Infohazard",
+                    "artist": "Ninajirachi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1767376288145_watermelon/infohazard/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "25d387bf5674e9d6",
+                    "score": 88.4,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379537,
+                    "day": "2026-06-21",
+                    "title": "Infohazard",
+                    "artist": "Ninajirachi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1767376288145_watermelon/infohazard/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "25d387bf5674e9d6",
+                    "score": 84.02,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "STR"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379537,
+                    "day": "2026-06-21",
+                    "title": "Infohazard",
+                    "artist": "Ninajirachi",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1767376288145_watermelon/infohazard/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "25d387bf5674e9d6",
+                    "score": 75.04,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "STR"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "HS",
@@ -6590,7 +25370,86 @@ export default {
             },
             "gain": null
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 10,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 659,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 419815,
+                    "day": "2026-07-21",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "edit",
+                    "hash": "b67c89c3909f15b5",
+                    "score": 87.51,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "HS"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 419815,
+                    "day": "2026-07-21",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "edit",
+                    "hash": "b67c89c3909f15b5",
+                    "score": 80.25,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "HS"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 419815,
+                    "day": "2026-07-21",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "edit",
+                    "hash": "b67c89c3909f15b5",
+                    "score": 71.04,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "HS"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "BRSS",
@@ -6632,7 +25491,8 @@ export default {
             "best": null,
             "gain": null
           }
-        }
+        },
+        "levels": []
       },
       {
         "code": "GA",
@@ -6812,7 +25672,86 @@ export default {
               "count": 4
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 10,
+            "plays": 5,
+            "charts": 1,
+            "stepsHit": 2352,
+            "scoring": {
+              "ITG": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 498669,
+                    "day": "2026-09-15",
+                    "title": "[4194] [10] B2b",
+                    "artist": "Charli XCX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "bfabc6a6df7ea6f5",
+                    "score": 98.92,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "GA"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 498669,
+                    "day": "2026-09-15",
+                    "title": "[4194] [10] B2b",
+                    "artist": "Charli XCX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "bfabc6a6df7ea6f5",
+                    "score": 95.56,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "GA"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 4,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 285585,
+                    "day": "2026-04-30",
+                    "title": "[4194] [10] B2b",
+                    "artist": "Charli XCX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "bfabc6a6df7ea6f5",
+                    "score": 91.13,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "GA"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "JUFS",
@@ -6837,7 +25776,8 @@ export default {
             "best": null,
             "gain": null
           }
-        }
+        },
+        "levels": []
       },
       {
         "code": "MI",
@@ -6924,7 +25864,86 @@ export default {
             },
             "gain": null
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 535,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 375625,
+                    "day": "2026-06-19",
+                    "title": "238|MINES|[lv.08] Explosive Engineering",
+                    "artist": "wrsw as \"Shock Wave\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "6a548f70711eda29",
+                    "score": 87.12,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "MI"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 375625,
+                    "day": "2026-06-19",
+                    "title": "238|MINES|[lv.08] Explosive Engineering",
+                    "artist": "wrsw as \"Shock Wave\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "6a548f70711eda29",
+                    "score": 84.53,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "MI"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 375625,
+                    "day": "2026-06-19",
+                    "title": "238|MINES|[lv.08] Explosive Engineering",
+                    "artist": "wrsw as \"Shock Wave\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "6a548f70711eda29",
+                    "score": 75.96,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": [
+                      "MI"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "SC",
@@ -7108,7 +26127,89 @@ export default {
               "count": 10
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 10,
+            "plays": 12,
+            "charts": 1,
+            "stepsHit": 4547,
+            "scoring": {
+              "ITG": {
+                "clears": 10,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 98.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 10,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 95.03,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 10,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 444287,
+                    "day": "2026-08-08",
+                    "title": "HEATSEEKER",
+                    "artist": "$werve, Ethan Ross, CAIRO!",
+                    "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "2974e1edb9c7373b",
+                    "score": 90.96,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": [
+                      "BXF",
+                      "SC"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "XOJU",
@@ -7199,7 +26300,89 @@ export default {
             },
             "gain": null
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 11,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 640,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 581464,
+                    "day": "2026-11-08",
+                    "title": "PUPPYPLAY!",
+                    "artist": "MAILPUP feat. femtanyl & salv the dog",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "197283d94c141696",
+                    "score": 85.28,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "XOJU"
+                    ]
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 581464,
+                    "day": "2026-11-08",
+                    "title": "PUPPYPLAY!",
+                    "artist": "MAILPUP feat. femtanyl & salv the dog",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "197283d94c141696",
+                    "score": 82.77,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "XOJU"
+                    ]
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 581464,
+                    "day": "2026-11-08",
+                    "title": "PUPPYPLAY!",
+                    "artist": "MAILPUP feat. femtanyl & salv the dog",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "197283d94c141696",
+                    "score": 73.63,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": [
+                      "SS",
+                      "XOJU"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "code": "none",
@@ -7371,7 +26554,1908 @@ export default {
               "count": 4
             }
           }
-        }
+        },
+        "levels": [
+          {
+            "meter": 13,
+            "plays": 3,
+            "charts": 3,
+            "stepsHit": 2663,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379407,
+                    "day": "2026-06-21",
+                    "title": "[Mix] FREQUENCY VOID",
+                    "artist": "Various Artists",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/mix_frequency_void/banner_md.jpeg",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "193f4c2e06a5d0bb",
+                    "score": 86.82,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379407,
+                    "day": "2026-06-21",
+                    "title": "[Mix] FREQUENCY VOID",
+                    "artist": "Various Artists",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/mix_frequency_void/banner_md.jpeg",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "193f4c2e06a5d0bb",
+                    "score": 82.3,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 379407,
+                    "day": "2026-06-21",
+                    "title": "[Mix] FREQUENCY VOID",
+                    "artist": "Various Artists",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/mix_frequency_void/banner_md.jpeg",
+                    "meter": 13,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "193f4c2e06a5d0bb",
+                    "score": 72.97,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 12,
+            "plays": 23,
+            "charts": 11,
+            "stepsHit": 10486,
+            "scoring": {
+              "ITG": {
+                "clears": 13,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 515322,
+                    "day": "2026-09-27",
+                    "title": "Don't Go",
+                    "artist": "Dustycloud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149981846_maxx_simz_2/don-t_go/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "499ea68e50ec7da0",
+                    "score": 96.1,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 375358,
+                    "day": "2026-06-19",
+                    "title": "[6514] [12] Roar of Chronos",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_roar_of_chronos_sx_kaystar/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "85ae6566cb9b0645",
+                    "score": 89.74,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 295348,
+                    "day": "2026-05-05",
+                    "title": "[6036] [12] Kamaitachi",
+                    "artist": "DJ Technorch fw. Guhroovy",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_kamaitachi_sx_mudkyp/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1e1bcdf595ea2bb0",
+                    "score": 89.47,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 419962,
+                    "day": "2026-07-21",
+                    "title": "[2014] Down",
+                    "artist": "Jay Sean",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902951162_itg_hall_of_fame/2014_down_nbcrescendo/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "af15f1d598442468",
+                    "score": 88.82,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  },
+                  {
+                    "id": 502289,
+                    "day": "2026-09-18",
+                    "title": "[6894] [12] Expanded!!",
+                    "artist": "Expander",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_expanded_sx_warpdrive/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "9660e761e5045cbf",
+                    "score": 84.96,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 13,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 515336,
+                    "day": "2026-09-27",
+                    "title": "Don't Go",
+                    "artist": "Dustycloud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149981846_maxx_simz_2/don-t_go/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "499ea68e50ec7da0",
+                    "score": 91.3,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": []
+                  },
+                  {
+                    "id": 419962,
+                    "day": "2026-07-21",
+                    "title": "[2014] Down",
+                    "artist": "Jay Sean",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902951162_itg_hall_of_fame/2014_down_nbcrescendo/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "af15f1d598442468",
+                    "score": 84.42,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  },
+                  {
+                    "id": 295348,
+                    "day": "2026-05-05",
+                    "title": "[6036] [12] Kamaitachi",
+                    "artist": "DJ Technorch fw. Guhroovy",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_kamaitachi_sx_mudkyp/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1e1bcdf595ea2bb0",
+                    "score": 84.03,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 375358,
+                    "day": "2026-06-19",
+                    "title": "[6514] [12] Roar of Chronos",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_roar_of_chronos_sx_kaystar/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "85ae6566cb9b0645",
+                    "score": 83.72,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 166811,
+                    "day": "2026-03-08",
+                    "title": "Satellite",
+                    "artist": "Valentino Khan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149981846_maxx_simz_2/satellite/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "dfcaa88122ad6ac5",
+                    "score": 81.1,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 13,
+                "clearedCharts": 8,
+                "topClears": [
+                  {
+                    "id": 515336,
+                    "day": "2026-09-27",
+                    "title": "Don't Go",
+                    "artist": "Dustycloud",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149981846_maxx_simz_2/don-t_go/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "499ea68e50ec7da0",
+                    "score": 85.15,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": []
+                  },
+                  {
+                    "id": 419962,
+                    "day": "2026-07-21",
+                    "title": "[2014] Down",
+                    "artist": "Jay Sean",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1756902951162_itg_hall_of_fame/2014_down_nbcrescendo/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "af15f1d598442468",
+                    "score": 75.6,
+                    "rate": 1,
+                    "grade": "A+",
+                    "tags": []
+                  },
+                  {
+                    "id": 295348,
+                    "day": "2026-05-05",
+                    "title": "[6036] [12] Kamaitachi",
+                    "artist": "DJ Technorch fw. Guhroovy",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_kamaitachi_sx_mudkyp/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "1e1bcdf595ea2bb0",
+                    "score": 74.72,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 375358,
+                    "day": "2026-06-19",
+                    "title": "[6514] [12] Roar of Chronos",
+                    "artist": "BEMANI Sound Team \"KE!JU\"",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/12_roar_of_chronos_sx_kaystar/banner.png",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "85ae6566cb9b0645",
+                    "score": 74.16,
+                    "rate": 1,
+                    "grade": "S-",
+                    "tags": []
+                  },
+                  {
+                    "id": 166811,
+                    "day": "2026-03-08",
+                    "title": "Satellite",
+                    "artist": "Valentino Khan",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753149981846_maxx_simz_2/satellite/banner_md.jpeg",
+                    "meter": 12,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "dfcaa88122ad6ac5",
+                    "score": 71.73,
+                    "rate": 1,
+                    "grade": "A",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 11,
+            "plays": 55,
+            "charts": 27,
+            "stepsHit": 26947,
+            "scoring": {
+              "ITG": {
+                "clears": 39,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 585097,
+                    "day": "2026-11-10",
+                    "title": "FFFFFF ft. vally.exe",
+                    "artist": "Pretty Patterns",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1783944613975_ritz-s_polaris/ffffff_ft._vally.exe/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e09cc8341a3590a0",
+                    "score": 98.36,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 586472,
+                    "day": "2026-11-11",
+                    "title": "[5354] [11] Cosmic Groove",
+                    "artist": "Speechrezz",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753240313991_itl_online_2025/11_cosmic_groove_sx_tev/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "503b1cb089c4aef8",
+                    "score": 97.57,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 526553,
+                    "day": "2026-10-04",
+                    "title": "[5182] [11] f0rbiidden l0ve$tory",
+                    "artist": "horsegiirL",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_f0rbiidden_l0vetory_sx/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8da25eaf1df5e99b",
+                    "score": 96.73,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 585107,
+                    "day": "2026-11-10",
+                    "title": "bitchslap!",
+                    "artist": "Tanger",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/bitchslap/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4dcbbf9f0b350210",
+                    "score": 96.56,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 353521,
+                    "day": "2026-06-06",
+                    "title": "me & u",
+                    "artist": "succducc",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/me_-_u/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "421f68d56e47de19",
+                    "score": 94.79,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 39,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 585097,
+                    "day": "2026-11-10",
+                    "title": "FFFFFF ft. vally.exe",
+                    "artist": "Pretty Patterns",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1783944613975_ritz-s_polaris/ffffff_ft._vally.exe/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e09cc8341a3590a0",
+                    "score": 95.53,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 585107,
+                    "day": "2026-11-10",
+                    "title": "bitchslap!",
+                    "artist": "Tanger",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/bitchslap/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4dcbbf9f0b350210",
+                    "score": 93.98,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 586472,
+                    "day": "2026-11-11",
+                    "title": "[5354] [11] Cosmic Groove",
+                    "artist": "Speechrezz",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753240313991_itl_online_2025/11_cosmic_groove_sx_tev/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "503b1cb089c4aef8",
+                    "score": 93.27,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 526553,
+                    "day": "2026-10-04",
+                    "title": "[5182] [11] f0rbiidden l0ve$tory",
+                    "artist": "horsegiirL",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_f0rbiidden_l0vetory_sx/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8da25eaf1df5e99b",
+                    "score": 92.91,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 586469,
+                    "day": "2026-11-11",
+                    "title": "Kingdom",
+                    "artist": "rejection, CHOMPO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/kingdom/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "12d366ca74da0514",
+                    "score": 92.71,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 39,
+                "clearedCharts": 26,
+                "topClears": [
+                  {
+                    "id": 585097,
+                    "day": "2026-11-10",
+                    "title": "FFFFFF ft. vally.exe",
+                    "artist": "Pretty Patterns",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1783944613975_ritz-s_polaris/ffffff_ft._vally.exe/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "e09cc8341a3590a0",
+                    "score": 92.04,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 585107,
+                    "day": "2026-11-10",
+                    "title": "bitchslap!",
+                    "artist": "Tanger",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/bitchslap/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4dcbbf9f0b350210",
+                    "score": 89.56,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 586472,
+                    "day": "2026-11-11",
+                    "title": "[5354] [11] Cosmic Groove",
+                    "artist": "Speechrezz",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753240313991_itl_online_2025/11_cosmic_groove_sx_tev/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "503b1cb089c4aef8",
+                    "score": 88.3,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 585058,
+                    "day": "2026-11-10",
+                    "title": "Kingdom",
+                    "artist": "rejection, CHOMPO",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/kingdom/banner_md.jpeg",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "12d366ca74da0514",
+                    "score": 87.91,
+                    "rate": 1,
+                    "grade": "S+",
+                    "tags": []
+                  },
+                  {
+                    "id": 526553,
+                    "day": "2026-10-04",
+                    "title": "[5182] [11] f0rbiidden l0ve$tory",
+                    "artist": "horsegiirL",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779629114672_itl_online_2026/11_f0rbiidden_l0vetory_sx/banner.png",
+                    "meter": 11,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "8da25eaf1df5e99b",
+                    "score": 87.81,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 10,
+            "plays": 36,
+            "charts": 20,
+            "stepsHit": 17106,
+            "scoring": {
+              "ITG": {
+                "clears": 28,
+                "clearedCharts": 19,
+                "topClears": [
+                  {
+                    "id": 623971,
+                    "day": "2026-12-03",
+                    "title": "Sparrow",
+                    "artist": "Alex Martian",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/sparrow/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "392c3b9b12e031cc",
+                    "score": 98.89,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 353620,
+                    "day": "2026-06-06",
+                    "title": "Satisfy",
+                    "artist": "YUNG BAE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764114469593_notice_me_benpai_2/satisfy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c951b196e570f30",
+                    "score": 97.67,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 166642,
+                    "day": "2026-03-08",
+                    "title": "Bring Em Back",
+                    "artist": "Jauz & TYNAN",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/bring_em_back/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "26fd54e28dde76d2",
+                    "score": 97.44,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 284911,
+                    "day": "2026-04-30",
+                    "title": "[4396] [10] Folded (Hard)",
+                    "artist": "Kehlani",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_folded_sh_feraligatr/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cac9800285e7c8a3",
+                    "score": 97.2,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 284889,
+                    "day": "2026-04-30",
+                    "title": "PRISM",
+                    "artist": "PRAYROOM feat.重音テト & 花隈千冬",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1769807758011_recyclables/prism/banner.jpg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "aa85830042938025",
+                    "score": 96.98,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 28,
+                "clearedCharts": 19,
+                "topClears": [
+                  {
+                    "id": 623971,
+                    "day": "2026-12-03",
+                    "title": "Sparrow",
+                    "artist": "Alex Martian",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/sparrow/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "392c3b9b12e031cc",
+                    "score": 97.08,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 284833,
+                    "day": "2026-04-30",
+                    "title": "media offline",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/media_offline/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c9e45c5e534f058d",
+                    "score": 93.97,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 284911,
+                    "day": "2026-04-30",
+                    "title": "[4396] [10] Folded (Hard)",
+                    "artist": "Kehlani",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_folded_sh_feraligatr/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cac9800285e7c8a3",
+                    "score": 93.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 353620,
+                    "day": "2026-06-06",
+                    "title": "Satisfy",
+                    "artist": "YUNG BAE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764114469593_notice_me_benpai_2/satisfy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c951b196e570f30",
+                    "score": 92.99,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 166642,
+                    "day": "2026-03-08",
+                    "title": "Bring Em Back",
+                    "artist": "Jauz & TYNAN",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/bring_em_back/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "26fd54e28dde76d2",
+                    "score": 92.66,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 28,
+                "clearedCharts": 19,
+                "topClears": [
+                  {
+                    "id": 623971,
+                    "day": "2026-12-03",
+                    "title": "Sparrow",
+                    "artist": "Alex Martian",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/sparrow/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "392c3b9b12e031cc",
+                    "score": 93.22,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 284833,
+                    "day": "2026-04-30",
+                    "title": "media offline",
+                    "artist": "ariiol",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765565547678_snap-s_burfus_bonanza_2/media_offline/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "c9e45c5e534f058d",
+                    "score": 89.17,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 353620,
+                    "day": "2026-06-06",
+                    "title": "Satisfy",
+                    "artist": "YUNG BAE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1764114469593_notice_me_benpai_2/satisfy/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "4c951b196e570f30",
+                    "score": 88.21,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 284911,
+                    "day": "2026-04-30",
+                    "title": "[4396] [10] Folded (Hard)",
+                    "artist": "Kehlani",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_folded_sh_feraligatr/banner.png",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "cac9800285e7c8a3",
+                    "score": 88.08,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  },
+                  {
+                    "id": 166642,
+                    "day": "2026-03-08",
+                    "title": "Bring Em Back",
+                    "artist": "Jauz & TYNAN",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/bring_em_back/banner_md.jpeg",
+                    "meter": 10,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "26fd54e28dde76d2",
+                    "score": 87.12,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 9,
+            "plays": 59,
+            "charts": 23,
+            "stepsHit": 19241,
+            "scoring": {
+              "ITG": {
+                "clears": 40,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 478125,
+                    "day": "2026-08-31",
+                    "title": "ECHO",
+                    "artist": "Crusher-P",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960866674_5guys1pack/echo_the_living_tombstone_remix/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0d8c37cdb0b7d0f6",
+                    "score": 99.39,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 387345,
+                    "day": "2026-06-26",
+                    "title": "[3233] [09] LEMON MELON COOKIE",
+                    "artist": "TAK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_lemon_melon_cookie_sx_flicks/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7c3c061a2d8989b6",
+                    "score": 99.2,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 375595,
+                    "day": "2026-06-19",
+                    "title": "[3122] [09] DIFFERENT",
+                    "artist": "LE SSERAFIM",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_different_sx_teejusb/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d6b4344ffe88c57c",
+                    "score": 99.08,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 526466,
+                    "day": "2026-10-04",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "93c9bd3c86c90dd3",
+                    "score": 99.02,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 379358,
+                    "day": "2026-06-21",
+                    "title": "On Brand",
+                    "artist": "DLMT & No Thanks & Halogen",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248112701_altruism/on_brand/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "da6662eac672175b",
+                    "score": 98.65,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 40,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 478125,
+                    "day": "2026-08-31",
+                    "title": "ECHO",
+                    "artist": "Crusher-P",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960866674_5guys1pack/echo_the_living_tombstone_remix/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0d8c37cdb0b7d0f6",
+                    "score": 97.69,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 387345,
+                    "day": "2026-06-26",
+                    "title": "[3233] [09] LEMON MELON COOKIE",
+                    "artist": "TAK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_lemon_melon_cookie_sx_flicks/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7c3c061a2d8989b6",
+                    "score": 97.05,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 375595,
+                    "day": "2026-06-19",
+                    "title": "[3122] [09] DIFFERENT",
+                    "artist": "LE SSERAFIM",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_different_sx_teejusb/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d6b4344ffe88c57c",
+                    "score": 96.87,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 526466,
+                    "day": "2026-10-04",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "93c9bd3c86c90dd3",
+                    "score": 96.34,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 526477,
+                    "day": "2026-10-04",
+                    "title": "[3357] [09] MOTEUR ACTION",
+                    "artist": "Yelle",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_moteur_action_sx_rootreducer/banner.jpg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "309defc7aac501e6",
+                    "score": 96.07,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 40,
+                "clearedCharts": 20,
+                "topClears": [
+                  {
+                    "id": 478125,
+                    "day": "2026-08-31",
+                    "title": "ECHO",
+                    "artist": "Crusher-P",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960866674_5guys1pack/echo_the_living_tombstone_remix/banner_md.jpeg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0d8c37cdb0b7d0f6",
+                    "score": 94.5,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 387345,
+                    "day": "2026-06-26",
+                    "title": "[3233] [09] LEMON MELON COOKIE",
+                    "artist": "TAK",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_lemon_melon_cookie_sx_flicks/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "7c3c061a2d8989b6",
+                    "score": 94.1,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 375595,
+                    "day": "2026-06-19",
+                    "title": "[3122] [09] DIFFERENT",
+                    "artist": "LE SSERAFIM",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_different_sx_teejusb/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "d6b4344ffe88c57c",
+                    "score": 93.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 526466,
+                    "day": "2026-10-04",
+                    "title": "Poplife",
+                    "artist": "umru & underscores",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "93c9bd3c86c90dd3",
+                    "score": 92.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 526477,
+                    "day": "2026-10-04",
+                    "title": "[3357] [09] MOTEUR ACTION",
+                    "artist": "Yelle",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/09_moteur_action_sx_rootreducer/banner.jpg",
+                    "meter": 9,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "309defc7aac501e6",
+                    "score": 92.24,
+                    "rate": 1,
+                    "grade": "Star",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 8,
+            "plays": 101,
+            "charts": 19,
+            "stepsHit": 23852,
+            "scoring": {
+              "ITG": {
+                "clears": 57,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 511045,
+                    "day": "2026-09-24",
+                    "title": "Ravergirl",
+                    "artist": "Blümchen",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248899180_33_rpm/ravergirl/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5bc79b095c4b46df",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 511137,
+                    "day": "2026-09-24",
+                    "title": "Abracadabra",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/packs/1756903537528_15gays2pack/pack-banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a38f0395c94f5962",
+                    "score": 99.96,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 437781,
+                    "day": "2026-08-03",
+                    "title": "ALONE",
+                    "artist": "DXFZ & FZCPHRXX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/alone/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d7dcafa1b8c8c0f6",
+                    "score": 99.91,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 585221,
+                    "day": "2026-11-10",
+                    "title": "Illuzion",
+                    "artist": "Shirobon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1788092840021_highflyer-s_tech_trails_5/illuzion/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "20416aedbdd59653",
+                    "score": 99.91,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 563418,
+                    "day": "2026-10-28",
+                    "title": "make you mine",
+                    "artist": "Madison Beer",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794798837368_in_the_golf_-_beta_pines/make_you_mine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ba6a606e74c8ee00",
+                    "score": 99.84,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 57,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 511045,
+                    "day": "2026-09-24",
+                    "title": "Ravergirl",
+                    "artist": "Blümchen",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248899180_33_rpm/ravergirl/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5bc79b095c4b46df",
+                    "score": 99.19,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 585221,
+                    "day": "2026-11-10",
+                    "title": "Illuzion",
+                    "artist": "Shirobon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1788092840021_highflyer-s_tech_trails_5/illuzion/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "20416aedbdd59653",
+                    "score": 99.19,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 437775,
+                    "day": "2026-08-03",
+                    "title": "ALONE",
+                    "artist": "DXFZ & FZCPHRXX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/alone/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d7dcafa1b8c8c0f6",
+                    "score": 99.11,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 511137,
+                    "day": "2026-09-24",
+                    "title": "Abracadabra",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/packs/1756903537528_15gays2pack/pack-banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a38f0395c94f5962",
+                    "score": 99.04,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 586455,
+                    "day": "2026-11-11",
+                    "title": "make you mine",
+                    "artist": "Madison Beer",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794798837368_in_the_golf_-_beta_pines/make_you_mine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ba6a606e74c8ee00",
+                    "score": 98.51,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 57,
+                "clearedCharts": 18,
+                "topClears": [
+                  {
+                    "id": 585221,
+                    "day": "2026-11-10",
+                    "title": "Illuzion",
+                    "artist": "Shirobon",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1788092840021_highflyer-s_tech_trails_5/illuzion/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "20416aedbdd59653",
+                    "score": 97.71,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 511137,
+                    "day": "2026-09-24",
+                    "title": "Abracadabra",
+                    "artist": "Lady Gaga",
+                    "banner": "https://assets.arrowcloud.dance/packs/1756903537528_15gays2pack/pack-banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "a38f0395c94f5962",
+                    "score": 96.91,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 478229,
+                    "day": "2026-08-31",
+                    "title": "Ravergirl",
+                    "artist": "Blümchen",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1765248899180_33_rpm/ravergirl/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "5bc79b095c4b46df",
+                    "score": 96.86,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 437775,
+                    "day": "2026-08-03",
+                    "title": "ALONE",
+                    "artist": "DXFZ & FZCPHRXX",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/alone/banner_md.jpeg",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "medium",
+                    "hash": "d7dcafa1b8c8c0f6",
+                    "score": 96.84,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 586455,
+                    "day": "2026-11-11",
+                    "title": "make you mine",
+                    "artist": "Madison Beer",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1794798837368_in_the_golf_-_beta_pines/make_you_mine/banner.png",
+                    "meter": 8,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ba6a606e74c8ee00",
+                    "score": 96.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 7,
+            "plays": 95,
+            "charts": 17,
+            "stepsHit": 26212,
+            "scoring": {
+              "ITG": {
+                "clears": 66,
+                "clearedCharts": 17,
+                "topClears": [
+                  {
+                    "id": 512596,
+                    "day": "2026-09-25",
+                    "title": "Disco Pop",
+                    "artist": "Max Styler",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/disco_pop/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "05cc04f8e57e7dac",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 444380,
+                    "day": "2026-08-08",
+                    "title": "FLY",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/fly/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0092bb246527b2ec",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 511128,
+                    "day": "2026-09-24",
+                    "title": "[1072] [07] XOXO",
+                    "artist": "Repezen Foxx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_xoxo_sx_puyo/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca022620bb1ab1d3",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 379686,
+                    "day": "2026-06-21",
+                    "title": "[1146] [07] classix (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_classix_sh_gpop/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "728b5736af846a44",
+                    "score": 100,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 478226,
+                    "day": "2026-08-31",
+                    "title": "Lost Woods",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753144900394_tech-bit_adventures_3/lost_woods_from_legend_of_zelda_ocarina_of_time/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "860c5ee1b937fb8e",
+                    "score": 99.91,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 66,
+                "clearedCharts": 17,
+                "topClears": [
+                  {
+                    "id": 512596,
+                    "day": "2026-09-25",
+                    "title": "Disco Pop",
+                    "artist": "Max Styler",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/disco_pop/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "05cc04f8e57e7dac",
+                    "score": 99.71,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 444392,
+                    "day": "2026-08-08",
+                    "title": "[1072] [07] XOXO",
+                    "artist": "Repezen Foxx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_xoxo_sx_puyo/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca022620bb1ab1d3",
+                    "score": 99.29,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 478226,
+                    "day": "2026-08-31",
+                    "title": "Lost Woods",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753144900394_tech-bit_adventures_3/lost_woods_from_legend_of_zelda_ocarina_of_time/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "860c5ee1b937fb8e",
+                    "score": 99.24,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 444380,
+                    "day": "2026-08-08",
+                    "title": "FLY",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/fly/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0092bb246527b2ec",
+                    "score": 99.07,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 379686,
+                    "day": "2026-06-21",
+                    "title": "[1146] [07] classix (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_classix_sh_gpop/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "728b5736af846a44",
+                    "score": 99.02,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 66,
+                "clearedCharts": 17,
+                "topClears": [
+                  {
+                    "id": 512596,
+                    "day": "2026-09-25",
+                    "title": "Disco Pop",
+                    "artist": "Max Styler",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1752960908190_7guys1pack/disco_pop/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "05cc04f8e57e7dac",
+                    "score": 97.91,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 511128,
+                    "day": "2026-09-24",
+                    "title": "[1072] [07] XOXO",
+                    "artist": "Repezen Foxx",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_xoxo_sx_puyo/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "ca022620bb1ab1d3",
+                    "score": 97.59,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 444380,
+                    "day": "2026-08-08",
+                    "title": "FLY",
+                    "artist": "SPORTMODE",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753359276718_maxx_simz_3/fly/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "0092bb246527b2ec",
+                    "score": 97.29,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 379686,
+                    "day": "2026-06-21",
+                    "title": "[1146] [07] classix (Hard)",
+                    "artist": "she",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/07_classix_sh_gpop/banner.png",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "728b5736af846a44",
+                    "score": 97.24,
+                    "rate": 1,
+                    "grade": "Quad",
+                    "tags": []
+                  },
+                  {
+                    "id": 478226,
+                    "day": "2026-08-31",
+                    "title": "Lost Woods",
+                    "artist": "VGR",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1753144900394_tech-bit_adventures_3/lost_woods_from_legend_of_zelda_ocarina_of_time/banner_md.jpeg",
+                    "meter": 7,
+                    "style": "dance-single",
+                    "difficulty": "challenge",
+                    "hash": "860c5ee1b937fb8e",
+                    "score": 97.09,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": 6,
+            "plays": 1,
+            "charts": 1,
+            "stepsHit": 359,
+            "scoring": {
+              "ITG": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 503287,
+                    "day": "2026-09-19",
+                    "title": "市民薄明",
+                    "artist": "sanmal feat. 重音テト",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/shimin_hakumei/banner.png",
+                    "meter": 6,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d83048264a29a69d",
+                    "score": 98.77,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 503287,
+                    "day": "2026-09-19",
+                    "title": "市民薄明",
+                    "artist": "sanmal feat. 重音テト",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/shimin_hakumei/banner.png",
+                    "meter": 6,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d83048264a29a69d",
+                    "score": 95.74,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 1,
+                "clearedCharts": 1,
+                "topClears": [
+                  {
+                    "id": 503287,
+                    "day": "2026-09-19",
+                    "title": "市民薄明",
+                    "artist": "sanmal feat. 重音テト",
+                    "banner": "https://assets.arrowcloud.dance/simfiles/1789747290939_tech_heavy_charts_4/shimin_hakumei/banner.png",
+                    "meter": 6,
+                    "style": "dance-single",
+                    "difficulty": "hard",
+                    "hash": "d83048264a29a69d",
+                    "score": 91.48,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "meter": null,
+            "plays": 228,
+            "charts": 108,
+            "stepsHit": 73674,
+            "scoring": {
+              "ITG": {
+                "clears": 138,
+                "clearedCharts": 79,
+                "topClears": [
+                  {
+                    "id": 581549,
+                    "day": "2026-11-08",
+                    "title": "Friesenjung [8.8]",
+                    "artist": "Joost, Ski Aggu & Otto Waalkes",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0e8f20cea04fa8bd",
+                    "score": 99.86,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 512546,
+                    "day": "2026-09-25",
+                    "title": "Make it work",
+                    "artist": "bradeazy, TyriqueOrDie",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "88fcc330842ab7b9",
+                    "score": 99.81,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 623930,
+                    "day": "2026-12-03",
+                    "title": "Let's Play (Squid Game)",
+                    "artist": "Alok",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0388969313fd0d86",
+                    "score": 99.64,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 285156,
+                    "day": "2026-04-30",
+                    "title": "One, two, three",
+                    "artist": "Ch!pz",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "14fba7328cf921ac",
+                    "score": 99.58,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 387133,
+                    "day": "2026-06-26",
+                    "title": "KICK THE CAN",
+                    "artist": "BUS STOP",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "9de835f15bf5bcba",
+                    "score": 99.55,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              },
+              "EX": {
+                "clears": 138,
+                "clearedCharts": 79,
+                "topClears": [
+                  {
+                    "id": 581549,
+                    "day": "2026-11-08",
+                    "title": "Friesenjung [8.8]",
+                    "artist": "Joost, Ski Aggu & Otto Waalkes",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0e8f20cea04fa8bd",
+                    "score": 99.02,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 512546,
+                    "day": "2026-09-25",
+                    "title": "Make it work",
+                    "artist": "bradeazy, TyriqueOrDie",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "88fcc330842ab7b9",
+                    "score": 98.49,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 623930,
+                    "day": "2026-12-03",
+                    "title": "Let's Play (Squid Game)",
+                    "artist": "Alok",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0388969313fd0d86",
+                    "score": 97.76,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 285156,
+                    "day": "2026-04-30",
+                    "title": "One, two, three",
+                    "artist": "Ch!pz",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "14fba7328cf921ac",
+                    "score": 97.75,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 623934,
+                    "day": "2026-12-03",
+                    "title": "everything u wanna be (feat. w6lker)",
+                    "artist": "xofilo",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "cc221a5d3dc7d46b",
+                    "score": 97.49,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  }
+                ]
+              },
+              "HardEX": {
+                "clears": 138,
+                "clearedCharts": 79,
+                "topClears": [
+                  {
+                    "id": 581549,
+                    "day": "2026-11-08",
+                    "title": "Friesenjung [8.8]",
+                    "artist": "Joost, Ski Aggu & Otto Waalkes",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0e8f20cea04fa8bd",
+                    "score": 96.3,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 512546,
+                    "day": "2026-09-25",
+                    "title": "Make it work",
+                    "artist": "bradeazy, TyriqueOrDie",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "88fcc330842ab7b9",
+                    "score": 96.24,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 623930,
+                    "day": "2026-12-03",
+                    "title": "Let's Play (Squid Game)",
+                    "artist": "Alok",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "0388969313fd0d86",
+                    "score": 94.88,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  },
+                  {
+                    "id": 623934,
+                    "day": "2026-12-03",
+                    "title": "everything u wanna be (feat. w6lker)",
+                    "artist": "xofilo",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "cc221a5d3dc7d46b",
+                    "score": 94.81,
+                    "rate": 1,
+                    "grade": "Twostar",
+                    "tags": []
+                  },
+                  {
+                    "id": 550211,
+                    "day": "2026-10-20",
+                    "title": "Elysium Plus (I Go Crazy)",
+                    "artist": "Plus System vs Ultrabeat",
+                    "banner": null,
+                    "meter": null,
+                    "style": null,
+                    "difficulty": null,
+                    "hash": "c1eae4a31e289916",
+                    "score": 94.44,
+                    "rate": 1,
+                    "grade": "Tristar",
+                    "tags": []
+                  }
+                ]
+              }
+            }
+          }
+        ]
       }
     ]
   },

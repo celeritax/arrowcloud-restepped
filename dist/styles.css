@@ -245,6 +245,13 @@ h2 { font: 800 clamp(2.5rem, 5.2vw, 4.6rem)/.95 var(--display); letter-spacing: 
 .tech-type:hover { border-color: var(--lime); }
 .tech-type[aria-pressed="true"] { background: var(--lime); color: var(--bg); border-color: var(--lime); }
 .tech-type-detail { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.tech-level-breakdown { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .55rem; }
+.tech-level-breakdown summary { cursor: pointer; font-weight: 700; padding-block: .45rem; }
+.tech-level-breakdown summary::marker { color: var(--orange); }
+.tech-level-breakdown summary:hover, .tech-level-breakdown[open] > summary { color: var(--lime); }
+.tech-level-breakdown .level-table-panel, .tech-level-empty { margin-top: .65rem; }
+.tech-level-breakdown .level-detail-title { margin-top: 0; }
+.level-score .tech-badges { grid-column: 1 / -1; margin-top: .15rem; }
 .tech-type-title { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; font: 800 clamp(2rem, 4vw, 3rem)/1 var(--display); }
 .tech-type-title .tech-badges { margin: 0; }
 .tech-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: .75rem 0; }

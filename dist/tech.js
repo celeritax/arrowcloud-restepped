@@ -1,4 +1,5 @@
 import { $, bindScoringControls, chartMeta, chartUrl, defaultMode, image, link, node, number, percent, playUrl, speed } from './recap-ui.js';
+import { renderDifficultyRows } from './difficulty.js';
 
 function badgeList(codes, names) {
   const list = node('span', 'tech-badges');
@@ -90,6 +91,7 @@ function renderTypeDetail(type, mode, names) {
   const detail = $('#tech-type-detail');
   const { clears, best, gain } = type.scoring[mode];
   const heading = node('h4', 'tech-type-title', type.name);
+  heading.id = 'tech-type-title';
   if (type.code !== 'none') heading.append(badgeList([type.code], names));
   const stats = node('dl', 'tech-stats');
   for (const [label, value] of [['Plays', type.plays], ['Charts', type.charts], [`${mode} clears`, clears], ['Steps hit', type.stepsHit]]) {
@@ -159,18 +161,35 @@ export function renderTechSection(tech) {
 
   let activeType = leader ?? tech.breakdown[0];
   let mode = defaultMode;
+  const levelPanel = $('#tech-level-table-panel');
+  const levelTable = levelPanel.querySelector('table');
+  const emptyLevels = $('#tech-level-empty');
+  function renderTypeLevels() {
+    const levels = activeType.levels ?? [];
+    levelPanel.hidden = levels.length === 0;
+    emptyLevels.hidden = levels.length > 0;
+    return renderDifficultyRows(levelTable, levels, {
+      prefix: 'tech-level',
+      detailHeading: 'h5',
+      renderTags: (tags) => badgeList(tags, names),
+    });
+  }
+  let updateLevelScoring = renderTypeLevels();
   const options = [];
   for (const type of tech.breakdown) {
     const button = node('button', 'tech-type', type.code === 'none' ? type.name : type.code);
     button.type = 'button';
     button.title = type.name;
     button.setAttribute('aria-label', type.name);
-    button.setAttribute('aria-controls', 'tech-type-detail');
+    button.setAttribute('aria-controls', 'tech-type-detail tech-level-breakdown');
     button.setAttribute('aria-pressed', String(type === activeType));
     button.addEventListener('click', () => {
+      if (type === activeType) return;
       activeType = type;
       for (const choice of options) choice.setAttribute('aria-pressed', String(choice === button));
       renderTypeDetail(activeType, mode, names);
+      updateLevelScoring = renderTypeLevels();
+      updateLevelScoring(mode);
     });
     options.push(button);
     $('#tech-types').append(button);
@@ -191,5 +210,6 @@ export function renderTechSection(tech) {
       if (meta) row.append(node('p', 'muted', meta));
     });
     renderTypeDetail(activeType, mode, names);
+    updateLevelScoring(mode);
   });
 }

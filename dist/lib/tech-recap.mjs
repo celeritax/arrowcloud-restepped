@@ -1,3 +1,4 @@
+import { buildDifficultyLevels } from './difficulty-recap.mjs';
 import { isScoredClear, modeNames, rankedGains, scoreCard } from './score-summary.mjs';
 
 const techTypes = new Map([
@@ -113,6 +114,7 @@ export function buildTechRecap(plays, descriptions) {
       code, name, plays: matching.length, charts: new Set(matching.map(({ hash }) => hash)).size,
       stepsHit: matching.reduce((sum, play) => sum + play.stepsHit, 0),
       favorite: rankPlayedCharts(matching, tagsByChart, 1)[0] ?? null, scoring,
+      levels: buildDifficultyLevels(matching, tagsByChart).filter(({ stepsHit }) => stepsHit > 0),
     };
   });
   const mostPlayedType = breakdown.filter(({ code, plays }) => code !== 'none' && plays > 0)

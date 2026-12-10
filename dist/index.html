@@ -135,7 +135,7 @@
                 <th scope="col">Level</th>
                 <th scope="col">Plays</th>
                 <th scope="col">Charts</th>
-                <th scope="col" id="level-clears-heading">EX clears</th>
+                <th scope="col" id="level-clears-heading" data-clears-heading>EX clears</th>
                 <th scope="col">Steps hit</th>
               </tr>
             </thead>
@@ -171,6 +171,24 @@
             <h3 class="tech-subtitle">Browse by tech type</h3>
             <div class="tech-types" id="tech-types" role="group" aria-label="Tech type"></div>
             <div class="tech-type-detail" id="tech-type-detail" aria-live="polite"></div>
+            <details class="tech-level-breakdown" id="tech-level-breakdown">
+              <summary id="tech-levels-title">Difficulty level breakdown by tech type</summary>
+              <p class="muted tech-level-empty" id="tech-level-empty" hidden>No levels with recorded steps for this tech type.</p>
+              <div class="panel level-table-panel" id="tech-level-table-panel">
+                <table class="level-table" aria-labelledby="tech-levels-title tech-type-title">
+                  <thead>
+                    <tr>
+                      <th scope="col">Level</th>
+                      <th scope="col">Plays</th>
+                      <th scope="col">Charts</th>
+                      <th scope="col" data-clears-heading>EX clears</th>
+                      <th scope="col">Steps hit</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </details>
           </div>
         </div>
       </section>
