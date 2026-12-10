@@ -2465,7 +2465,7 @@ export default {
       "plays": 263,
       "charts": 25
     },
-    "unclassifiedPlays": 355,
+    "unclassifiedPlays": 347,
     "scoring": {
       "ITG": {
         "bestMulti": {
@@ -3936,8 +3936,8 @@ export default {
       {
         "code": "BXF",
         "name": "Bracket crossovers",
-        "plays": 149,
-        "charts": 30,
+        "plays": 153,
+        "charts": 34,
         "stepsHit": 53847,
         "favorite": {
           "id": 509108,
@@ -6053,6 +6053,702 @@ export default {
               "grade": "A+",
               "tags": [
                 "STR"
+              ]
+            },
+            "gain": null
+          }
+        }
+      },
+      {
+        "code": "HS",
+        "name": "Holdswitches",
+        "plays": 1,
+        "charts": 1,
+        "stepsHit": 659,
+        "favorite": {
+          "id": 419815,
+          "day": "2026-07-21",
+          "title": "Poplife",
+          "artist": "umru & underscores",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "edit",
+          "hash": "b67c89c3909f15b5",
+          "count": 1,
+          "tags": [
+            "HS"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 1,
+            "best": {
+              "id": 419815,
+              "day": "2026-07-21",
+              "title": "Poplife",
+              "artist": "umru & underscores",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "edit",
+              "hash": "b67c89c3909f15b5",
+              "score": 87.51,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "HS"
+              ]
+            },
+            "gain": null
+          },
+          "EX": {
+            "clears": 1,
+            "best": {
+              "id": 419815,
+              "day": "2026-07-21",
+              "title": "Poplife",
+              "artist": "umru & underscores",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "edit",
+              "hash": "b67c89c3909f15b5",
+              "score": 80.25,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "HS"
+              ]
+            },
+            "gain": null
+          },
+          "HardEX": {
+            "clears": 1,
+            "best": {
+              "id": 419815,
+              "day": "2026-07-21",
+              "title": "Poplife",
+              "artist": "umru & underscores",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1765248924580_egg_carton_4/poplife/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "edit",
+              "hash": "b67c89c3909f15b5",
+              "score": 71.04,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "HS"
+              ]
+            },
+            "gain": null
+          }
+        }
+      },
+      {
+        "code": "BRSS",
+        "name": "Bracket sideswitches",
+        "plays": 1,
+        "charts": 1,
+        "stepsHit": 0,
+        "favorite": {
+          "id": 607049,
+          "day": "2026-11-23",
+          "title": "Vitalize",
+          "artist": "sponzi",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1786317614867_snap-s_schmoovement_saga_2/vitalize/banner.png",
+          "meter": 12,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "625ccbe559130628",
+          "count": 1,
+          "tags": [
+            "XO",
+            "BR",
+            "FS",
+            "BRSS"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          },
+          "EX": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          },
+          "HardEX": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          }
+        }
+      },
+      {
+        "code": "GA",
+        "name": "Gallops",
+        "plays": 5,
+        "charts": 1,
+        "stepsHit": 2352,
+        "favorite": {
+          "id": 498669,
+          "day": "2026-09-15",
+          "title": "[4194] [10] B2b",
+          "artist": "Charli XCX",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "bfabc6a6df7ea6f5",
+          "count": 5,
+          "tags": [
+            "GA"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 4,
+            "best": {
+              "id": 498669,
+              "day": "2026-09-15",
+              "title": "[4194] [10] B2b",
+              "artist": "Charli XCX",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "bfabc6a6df7ea6f5",
+              "score": 98.92,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "GA"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 210282,
+                "day": "2026-03-29",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 95.82,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 498669,
+                "day": "2026-09-15",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 98.92,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 3.1,
+              "count": 4
+            }
+          },
+          "EX": {
+            "clears": 4,
+            "best": {
+              "id": 498669,
+              "day": "2026-09-15",
+              "title": "[4194] [10] B2b",
+              "artist": "Charli XCX",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "bfabc6a6df7ea6f5",
+              "score": 95.56,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "GA"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 210282,
+                "day": "2026-03-29",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 92.74,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 498669,
+                "day": "2026-09-15",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 95.56,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 2.82,
+              "count": 4
+            }
+          },
+          "HardEX": {
+            "clears": 4,
+            "best": {
+              "id": 285585,
+              "day": "2026-04-30",
+              "title": "[4194] [10] B2b",
+              "artist": "Charli XCX",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "bfabc6a6df7ea6f5",
+              "score": 91.13,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "GA"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 210282,
+                "day": "2026-03-29",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 87.67,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 285585,
+                "day": "2026-04-30",
+                "title": "[4194] [10] B2b",
+                "artist": "Charli XCX",
+                "banner": "https://assets.arrowcloud.dance/simfiles/1779628819180_itl_online_2026/10_b2b_sx_valgrind/banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "bfabc6a6df7ea6f5",
+                "score": 91.13,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 3.46,
+              "count": 4
+            }
+          }
+        }
+      },
+      {
+        "code": "JUFS",
+        "name": "Jump footswitches",
+        "plays": 0,
+        "charts": 0,
+        "stepsHit": 0,
+        "favorite": null,
+        "scoring": {
+          "ITG": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          },
+          "EX": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          },
+          "HardEX": {
+            "clears": 0,
+            "best": null,
+            "gain": null
+          }
+        }
+      },
+      {
+        "code": "MI",
+        "name": "Mines",
+        "plays": 1,
+        "charts": 1,
+        "stepsHit": 535,
+        "favorite": {
+          "id": 375625,
+          "day": "2026-06-19",
+          "title": "238|MINES|[lv.08] Explosive Engineering",
+          "artist": "wrsw as \"Shock Wave\"",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+          "meter": 11,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "6a548f70711eda29",
+          "count": 1,
+          "tags": [
+            "MI"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 1,
+            "best": {
+              "id": 375625,
+              "day": "2026-06-19",
+              "title": "238|MINES|[lv.08] Explosive Engineering",
+              "artist": "wrsw as \"Shock Wave\"",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "6a548f70711eda29",
+              "score": 87.12,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "MI"
+              ]
+            },
+            "gain": null
+          },
+          "EX": {
+            "clears": 1,
+            "best": {
+              "id": 375625,
+              "day": "2026-06-19",
+              "title": "238|MINES|[lv.08] Explosive Engineering",
+              "artist": "wrsw as \"Shock Wave\"",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "6a548f70711eda29",
+              "score": 84.53,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "MI"
+              ]
+            },
+            "gain": null
+          },
+          "HardEX": {
+            "clears": 1,
+            "best": {
+              "id": 375625,
+              "day": "2026-06-19",
+              "title": "238|MINES|[lv.08] Explosive Engineering",
+              "artist": "wrsw as \"Shock Wave\"",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1753241110612_tech_spectrum_super/238-mines-lv.08_explosive_engineering/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "6a548f70711eda29",
+              "score": 75.96,
+              "rate": 1,
+              "grade": "A+",
+              "tags": [
+                "MI"
+              ]
+            },
+            "gain": null
+          }
+        }
+      },
+      {
+        "code": "SC",
+        "name": "Scoobies",
+        "plays": 12,
+        "charts": 1,
+        "stepsHit": 4547,
+        "favorite": {
+          "id": 509048,
+          "day": "2026-09-23",
+          "title": "HEATSEEKER",
+          "artist": "$werve, Ethan Ross, CAIRO!",
+          "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+          "meter": 10,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "2974e1edb9c7373b",
+          "count": 12,
+          "tags": [
+            "BXF",
+            "SC"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 10,
+            "best": {
+              "id": 444287,
+              "day": "2026-08-08",
+              "title": "HEATSEEKER",
+              "artist": "$werve, Ethan Ross, CAIRO!",
+              "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "2974e1edb9c7373b",
+              "score": 98.08,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "BXF",
+                "SC"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 420030,
+                "day": "2026-07-21",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 95.82,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 444287,
+                "day": "2026-08-08",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 98.08,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 2.26,
+              "count": 10
+            }
+          },
+          "EX": {
+            "clears": 10,
+            "best": {
+              "id": 444287,
+              "day": "2026-08-08",
+              "title": "HEATSEEKER",
+              "artist": "$werve, Ethan Ross, CAIRO!",
+              "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "2974e1edb9c7373b",
+              "score": 95.03,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "BXF",
+                "SC"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 420030,
+                "day": "2026-07-21",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 91.52,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 444287,
+                "day": "2026-08-08",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 95.03,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 3.51,
+              "count": 10
+            }
+          },
+          "HardEX": {
+            "clears": 10,
+            "best": {
+              "id": 444287,
+              "day": "2026-08-08",
+              "title": "HEATSEEKER",
+              "artist": "$werve, Ethan Ross, CAIRO!",
+              "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+              "meter": 10,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "2974e1edb9c7373b",
+              "score": 90.96,
+              "rate": 1,
+              "grade": "Twostar",
+              "tags": [
+                "BXF",
+                "SC"
+              ]
+            },
+            "gain": {
+              "opening": {
+                "id": 420030,
+                "day": "2026-07-21",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 85.49,
+                "rate": 1,
+                "grade": "S+"
+              },
+              "best": {
+                "id": 444287,
+                "day": "2026-08-08",
+                "title": "HEATSEEKER",
+                "artist": "$werve, Ethan Ross, CAIRO!",
+                "banner": "https://assets.arrowcloud.dance/packs/1784729552968_shpadoinkle-s_techsterity_3/pack-banner.png",
+                "meter": 10,
+                "style": "dance-single",
+                "difficulty": "challenge",
+                "hash": "2974e1edb9c7373b",
+                "score": 90.96,
+                "rate": 1,
+                "grade": "Twostar"
+              },
+              "gain": 5.47,
+              "count": 10
+            }
+          }
+        }
+      },
+      {
+        "code": "XOJU",
+        "name": "Crossover jumps",
+        "plays": 1,
+        "charts": 1,
+        "stepsHit": 640,
+        "favorite": {
+          "id": 581464,
+          "day": "2026-11-08",
+          "title": "PUPPYPLAY!",
+          "artist": "MAILPUP feat. femtanyl & salv the dog",
+          "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+          "meter": 11,
+          "style": "dance-single",
+          "difficulty": "challenge",
+          "hash": "197283d94c141696",
+          "count": 1,
+          "tags": [
+            "SS",
+            "XOJU"
+          ]
+        },
+        "scoring": {
+          "ITG": {
+            "clears": 1,
+            "best": {
+              "id": 581464,
+              "day": "2026-11-08",
+              "title": "PUPPYPLAY!",
+              "artist": "MAILPUP feat. femtanyl & salv the dog",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "197283d94c141696",
+              "score": 85.28,
+              "rate": 1,
+              "grade": "A",
+              "tags": [
+                "SS",
+                "XOJU"
+              ]
+            },
+            "gain": null
+          },
+          "EX": {
+            "clears": 1,
+            "best": {
+              "id": 581464,
+              "day": "2026-11-08",
+              "title": "PUPPYPLAY!",
+              "artist": "MAILPUP feat. femtanyl & salv the dog",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "197283d94c141696",
+              "score": 82.77,
+              "rate": 1,
+              "grade": "A",
+              "tags": [
+                "SS",
+                "XOJU"
+              ]
+            },
+            "gain": null
+          },
+          "HardEX": {
+            "clears": 1,
+            "best": {
+              "id": 581464,
+              "day": "2026-11-08",
+              "title": "PUPPYPLAY!",
+              "artist": "MAILPUP feat. femtanyl & salv the dog",
+              "banner": "https://assets.arrowcloud.dance/simfiles/1756903537528_15gays2pack/puppyplay_valgrind/banner_md.jpeg",
+              "meter": 11,
+              "style": "dance-single",
+              "difficulty": "challenge",
+              "hash": "197283d94c141696",
+              "score": 73.63,
+              "rate": 1,
+              "grade": "A",
+              "tags": [
+                "SS",
+                "XOJU"
               ]
             },
             "gain": null

@@ -20,6 +20,19 @@ const techTypes = new Map([
   ['XMOD', 'No CMOD'],
   ['RO', 'Rolls'],
   ['STR', 'Stamina'],
+  ['HS', 'Holdswitches'],
+  ['BRSS', 'Bracket sideswitches'],
+  ['GA', 'Gallops'],
+  ['JUFS', 'Jump footswitches'],
+  ['MI', 'Mines'],
+  ['SC', 'Scoobies'],
+  ['XOJU', 'Crossover jumps'],
+]);
+
+const techAliases = new Map([
+  ['BFX', 'BXF'],
+  ['MINES', 'MI'],
+  ['ROLLS', 'RO'],
 ]);
 
 const isNoTechBadge = (description) =>
@@ -30,10 +43,11 @@ export function parseTechTags(description) {
   const tags = new Set();
   const badge = description.normalize('NFKC')
     .replace(/(?<![\p{L}\p{N}])no[\s_-]*cmod(?![\p{L}\p{N}])/giu, 'XMOD')
-    .replace(/(?<![\p{L}\p{N}])rolls(?![\p{L}\p{N}])/giu, 'RO');
+    .replace(/(?<![\p{L}\p{N}])bx[+\-−–—]f(?![\p{L}\p{N}])/giu, 'BXF');
   const tokens = badge.matchAll(/(?<![\p{L}\p{N}])([a-z]+)(?![\p{L}\p{N}])(?:[ \t]*([+\-−–—]+))?/giu);
   for (const [, token, modifiers = ''] of tokens) {
-    const code = token.toUpperCase();
+    const upper = token.toUpperCase();
+    const code = techAliases.get(upper) ?? upper;
     if (techTypes.has(code) && !/[\-−–—]/u.test(modifiers)) tags.add(code);
   }
   return [...techTypes.keys()].filter((code) => tags.has(code));
