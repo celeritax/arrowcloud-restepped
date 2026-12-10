@@ -4,13 +4,16 @@ import { renderPackSection } from './packs.js';
 import { setupPlayerSearch } from './player-search.js';
 import { loadPlayerSections } from './player-recap.js';
 import { defaultPlayerId, isPlayerId } from './lib/arrowcloud.mjs';
-import { loadRecapData } from './lib/recap-data.mjs';
+import { difficultyBucket, loadRecapData } from './lib/recap-data.mjs';
 
 const shortDate = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC' });
 const monthYear = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const dateWithYear = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const fullDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+const levelLabel = (meter) => meter == null ? 'Unrated' : `Level ${meter}`;
+const levelId = (meter) => `level-${meter ?? 'unrated'}`;
+
 function fitScoreboard(scoreboard) {
   const values = scoreboard.querySelectorAll('.total-value');
   function fit() {
@@ -165,8 +168,9 @@ function renderRecap(recap, playerData) {
       peak.append(node('strong', 'highlight-number orange', `Level ${hardest.meter}`), node('h3', '', hardest.title ?? 'Untitled chart'),
         link(`${percent(hardest.score)} ${mode} · ${hardest.grade}`, playUrl(hardest), 'score-link'),
         node('p', 'muted', [speed(hardest), dateWithYear.format(new Date(hardest.day))].filter(Boolean).join(' · ')));
-      if (visibleLevels.some(({ meter }) => meter === hardest.meter)) {
-        const breakdown = link(`Level ${hardest.meter} breakdown`, `#level-${hardest.meter}`, 'level-jump');
+      const bucket = difficultyBucket(hardest.meter);
+      if (visibleLevels.some(({ meter }) => meter === bucket)) {
+        const breakdown = link(`${levelLabel(bucket)} breakdown`, `#${levelId(bucket)}`, 'level-jump');
         breakdown.addEventListener('click', () => revealLevel(breakdown.hash));
         peak.append(breakdown);
       }
@@ -199,16 +203,15 @@ function renderRecap(recap, playerData) {
     content.append(node('p', 'muted', `Top ${mode} clears by chart`), scores);
   }
 
-  const defaultLevel = recap.highlights[defaultMode].hardest?.meter;
+  const defaultLevel = difficultyBucket(recap.highlights[defaultMode].hardest?.meter);
   const levelViews = [];
   for (const level of visibleLevels) {
-    const id = `level-${level.meter ?? 'unrated'}`;
-    const label = level.meter == null ? 'Unrated' : `Level ${level.meter}`;
+    const id = levelId(level.meter);
     const row = node('tr', 'level-row');
     row.id = id;
     const heading = node('th');
     heading.scope = 'row';
-    const toggle = node('button', 'level-toggle', label);
+    const toggle = node('button', 'level-toggle', levelLabel(level.meter));
     toggle.type = 'button';
     toggle.setAttribute('aria-controls', `${id}-details`);
     heading.append(toggle);

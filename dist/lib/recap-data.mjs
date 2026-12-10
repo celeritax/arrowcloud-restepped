@@ -9,6 +9,7 @@ const localDay = new Intl.DateTimeFormat('sv-SE', {
 });
 const dayOf = (date) => localDay.format(new Date(date));
 export const inPeriod = (day) => day >= startDay && day < endDay;
+export const difficultyBucket = (meter) => meter > 30 ? null : meter;
 const validRate = (rate) => Number(rate) > 0 && Number.isFinite(Number(rate));
 
 function compact(play) {
@@ -134,8 +135,9 @@ function summarize(plays, perfectCharts, user, playerId) {
 
   const byLevel = new Map();
   for (const play of plays) {
-    if (!byLevel.has(play.meter)) byLevel.set(play.meter, []);
-    byLevel.get(play.meter).push(play);
+    const meter = difficultyBucket(play.meter);
+    if (!byLevel.has(meter)) byLevel.set(meter, []);
+    byLevel.get(meter).push(play);
   }
   const levels = Array.from(byLevel, ([meter, attempts]) => {
     const scoring = {};
@@ -149,7 +151,7 @@ function summarize(plays, perfectCharts, user, playerId) {
         }
       }
       const topClears = [...bestByChart.values()].sort((a, b) => b.scores[mode].score - a.scores[mode].score)
-        .slice(0, 5).map((play) => scoreCard(play, mode));
+        .slice(0, 5).map((play) => ({ ...scoreCard(play, mode), meter }));
       scoring[mode] = { clears: clears.length, clearedCharts: bestByChart.size, topClears };
     }
     return {
