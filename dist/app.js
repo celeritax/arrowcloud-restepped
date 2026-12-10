@@ -4,7 +4,7 @@ import { renderPackSection } from './packs.js';
 import { setupPlayerSearch } from './player-search.js';
 import { loadPlayerSections } from './player-recap.js';
 import { defaultPlayerId, isPlayerId } from './lib/arrowcloud.mjs';
-import { difficultyBucket, loadRecapData } from './lib/recap-data.mjs';
+import { loadRecapData } from './lib/recap-data.mjs';
 
 const shortDate = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthName = new Intl.DateTimeFormat('en', { month: 'long', timeZone: 'UTC' });
@@ -168,14 +168,13 @@ function renderRecap(recap, playerData) {
       peak.append(node('strong', 'highlight-number orange', `Level ${hardest.meter}`), node('h3', '', hardest.title ?? 'Untitled chart'),
         link(`${percent(hardest.score)} ${mode} · ${hardest.grade}`, playUrl(hardest), 'score-link'),
         node('p', 'muted', [speed(hardest), dateWithYear.format(new Date(hardest.day))].filter(Boolean).join(' · ')));
-      const bucket = difficultyBucket(hardest.meter);
-      if (visibleLevels.some(({ meter }) => meter === bucket)) {
-        const breakdown = link(`${levelLabel(bucket)} breakdown`, `#${levelId(bucket)}`, 'level-jump');
+      if (visibleLevels.some(({ meter }) => meter === hardest.meter)) {
+        const breakdown = link(`${levelLabel(hardest.meter)} breakdown`, `#${levelId(hardest.meter)}`, 'level-jump');
         breakdown.addEventListener('click', () => revealLevel(breakdown.hash));
         peak.append(breakdown);
       }
     } else {
-      peak.append(node('p', 'muted', 'No qualifying clear in this scoring system.'));
+      peak.append(node('p', 'muted', 'No scored clear at level 30 or below in this scoring system.'));
     }
     $('#highlight-cards').replaceChildren(progress, peak);
   }
@@ -203,7 +202,7 @@ function renderRecap(recap, playerData) {
     content.append(node('p', 'muted', `Top ${mode} clears by chart`), scores);
   }
 
-  const defaultLevel = difficultyBucket(recap.highlights[defaultMode].hardest?.meter);
+  const defaultLevel = recap.highlights[defaultMode].hardest?.meter;
   const levelViews = [];
   for (const level of visibleLevels) {
     const id = levelId(level.meter);

@@ -9,7 +9,7 @@ const localDay = new Intl.DateTimeFormat('sv-SE', {
 });
 const dayOf = (date) => localDay.format(new Date(date));
 export const inPeriod = (day) => day >= startDay && day < endDay;
-export const difficultyBucket = (meter) => meter > 30 ? null : meter;
+const difficultyBucket = (meter) => meter > 30 ? null : meter;
 const validRate = (rate) => Number(rate) > 0 && Number.isFinite(Number(rate));
 
 function compact(play) {
@@ -128,7 +128,7 @@ function summarize(plays, perfectCharts, user, playerId) {
   for (const mode of modeNames) {
     const clears = plays.filter((play) => isScoredClear(play.scores[mode]));
     const [gain] = rankedGains(clears, mode, 5);
-    const hardest = clears.filter(({ meter }) => meter !== null)
+    const hardest = clears.filter(({ meter }) => difficultyBucket(meter) !== null)
       .sort((a, b) => b.meter - a.meter || b.scores[mode].score - a.scores[mode].score)[0];
     highlights[mode] = { gain: gain ?? null, hardest: hardest ? scoreCard(hardest, mode) : null };
   }
